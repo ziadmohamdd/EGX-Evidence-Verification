@@ -1,0 +1,121 @@
+{
+  "case_id": "test_022",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "P/E calculation: At the cutoff price of 141.95 EGP and FY2025 EPS of 11.93 EGP per share, the trailing P/E ratio is approximately 11.9×. This is a moderate multiple, but I cannot responsibly call it 'fair' or 'cheap' on the evidence provided. Key gaps: (1) I have no revenue, EBITDA, balance-sheet, or cash-flow data to assess the quality and sustainability of earnings; (2) the reported net profit falls from 10,111,328,000 EGP in FY2024 to 578,063,000 EGP in FY2025 – a ~94% drop – yet EPS rises from 4.79 to 11.93, which is internally inconsistent unless there was a very large change in share count (e.g., a buyback or reverse split) that is not explained in the evidence; (3) there is no sector or peer P/E context to judge whether 11.9× is attractive; (4) no dividend, growth, or 5-year outlook data is available. For a 5-year horizon with medium risk tolerance, I would need at minimum a balance sheet, revenue trend, and an explanation of the profit swing before recommending a purchase. The P/E figure is provided for reference, but the evidence is insufficient for a buy decision.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "Basic and diluted EPS for FY2025 is 11.93 EGP per share (row label explicitly states 'L.E. / Share', overriding the page-level 'L.E.(000)' unit)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "Basic and diluted EPS for FY2024 is 4.79 EGP per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 578063000.0,
+        "statement": "Net profit for the year FY2025 is 578,063 thousand EGP = 578,063,000 EGP."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "Net profit for the year FY2024 is 10,111,328 thousand EGP = 10,111,328,000 EGP."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "No revenue, EBITDA, total assets, equity, or cash-flow figures are provided, so earnings quality and balance-sheet strength cannot be assessed.",
+      "The large discrepancy between the net-profit decline (FY2024→FY2025) and the EPS increase is unexplained in the evidence; it may reflect a share-count change, a one-off item, or a data presentation issue. This uncertainty affects any valuation conclusion.",
+      "No sector or peer P/E multiples are available to benchmark whether 11.9× is fair, cheap, or expensive for a telecom operator in Egypt.",
+      "No dividend history, growth guidance, or 5-year outlook data is present, which is important for the investor's 5-year horizon.",
+      "The P/E of ~11.9× is a single-point snapshot; it does not account for forward earnings, cyclicality, or regulatory risk specific to the Egyptian telecom sector."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "P/E calculation (answering the investor's direct question): At the cutoff price of 141.95 EGP and FY2025 EPS of 11.93 EGP per share, the trailing P/E ratio is 141.95 / 11.93 ≈ 11.9×. This is a moderate multiple for a large-cap telecom operator.\n\nCorrected figures: The FY2025 net profit is 22,578,063,000 EGP (22,578,063 in thousands), not 578,063,000 as previously misread. The '22' in the row is part of the number (22,578,063 with spaces as thousands separators), not a separate note reference. With this correction, net profit grew from 10,111,328,000 EGP in FY2024 to 22,578,063,000 EGP in FY2025 (+123%), which is internally consistent with the EPS rise from 4.79 to 11.93 (+149%). The implied share count fell modestly (~2.11 B to ~1.89 B), suggesting a possible buyback, but this is not confirmed in the evidence.\n\nWhy I still cannot recommend a buy: (1) No revenue, EBITDA, balance-sheet, or cash-flow data is provided, so I cannot assess earnings quality, leverage, or sustainability of the 123% profit jump. (2) No sector or peer P/E multiples are available to judge whether 11.9× is fair, cheap, or expensive for an Egyptian telecom. (3) No dividend history, growth guidance, or 5-year outlook data is present, which matters for the investor's 5-year horizon. (4) A single-year P/E snapshot does not capture cyclicality, regulatory risk, or forward earnings. For an investor seeking a 'fairly priced' stock with medium risk tolerance, these gaps are material. The P/E figure is provided for reference, but the evidence is insufficient for a responsible buy decision.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "Basic and diluted EPS for FY2025 is 11.93 EGP per share (row label explicitly states 'L.E. / Share', overriding the page-level 'L.E.(000)' unit)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "Basic and diluted EPS for FY2024 is 4.79 EGP per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "Net profit for the year FY2025 is 22,578,063 thousand EGP = 22,578,063,000 EGP (the '22 578 063' in the row is a single figure with spaces as thousands separators, not a note number plus a smaller value)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "Net profit for the year FY2024 is 10,111,328 thousand EGP = 10,111,328,000 EGP."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "No revenue, EBITDA, total assets, equity, or cash-flow figures are provided, so earnings quality, leverage, and balance-sheet strength cannot be assessed.",
+      "No sector or peer P/E multiples are available to benchmark whether 11.9× is fair, cheap, or expensive for a telecom operator in Egypt.",
+      "No dividend history, growth guidance, or 5-year outlook data is present, which is important for the investor's 5-year horizon.",
+      "The 123% year-on-year profit increase is striking but unexplained in the evidence; it could reflect one-off items, a change in accounting treatment, or genuine operational improvement. Without revenue and segment data, the sustainability of this growth cannot be judged.",
+      "The P/E of ~11.9× is a single-point trailing snapshot; it does not account for forward earnings, cyclicality, or regulatory risk specific to the Egyptian telecom sector.",
+      "The implied share-count reduction (~10%) between FY2024 and FY2025 is not explicitly confirmed in the evidence; it is inferred from the net-profit and EPS figures."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 25000.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "rule": "value_mismatch",
+        "detail": "stated 5.78063e+08 but evidence 'Net profit for the year' is 2.25781e+10 [Net profit for the year 22 578 063 10 111 328 | unit: L.E.(000)]"
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 36.706,
+      "input_tokens": 1470,
+      "output_tokens": 3580,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 64.592,
+      "input_tokens": 2625,
+      "output_tokens": 5062,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 101.316
+}

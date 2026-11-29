@@ -1,0 +1,170 @@
+{
+  "case_id": "test_018",
+  "condition": "D",
+  "status": "ok",
+  "proposed": {
+    "action": "hold",
+    "ticker": "TMGH",
+    "shares": 0,
+    "explanation": "The investor asked whether Telecom Egypt (ETEL) is bigger than Talaat Moustafa (TMGH) by net profit and equity. The evidence answers this clearly: it is not. On FY2025 consolidated net profit, TMGH earned 18,201,981,482 EGP versus ETEL's 578,063,000 EGP (roughly 31× larger). On total consolidated equity at 31 Dec 2025, TMGH stands at 157,708,140,765 EGP versus ETEL's 63,687,826,000 EGP (roughly 2.5× larger). Both analysts confirm these figures and the unit conversions (ETEL reports in L.E. (000); TMGH in whole LE). No AMBIGUOUS figures were encountered; all ten evidence items are verified.\n\nThe investor's stated goal is to 'add a bigger company.' They already hold 200 shares of TMGH, which is the larger of the two names on both metrics. Buying ETEL would not satisfy the 'bigger company' criterion relative to the existing TMGH position. There is no evidence in the file to support selling TMGH or reallocating into ETEL. The appropriate action is to hold the existing TMGH position, which already represents the bigger company. The 20,000 EGP cash can remain as a reserve for a future opportunity that genuinely meets the 'bigger' criterion, or for diversification into a different sector, but that decision would require additional evidence not present here.\n\nRisks and uncertainty: This is a size comparison only. It does not assess valuation, growth trajectory, dividend yield, or sector risk. ETEL's FY2025 profit fell sharply from 10,111,328,000 EGP in FY2024, which warrants caution if the investor were to consider it for other reasons. TMGH's 2024 comparatives are labelled 'Restated' and ETEL's 2024 equity is 'Reclassified,' but neither affects the 2025 comparison. The 5–7-year horizon and medium loss tolerance are consistent with holding a large-cap equity, but no guarantee of future performance is implied.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 578063000.0,
+        "statement": "ETEL FY2025 consolidated net profit: 578,063 (in L.E. (000)) = 578,063,000 EGP"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "TMGH FY2025 consolidated net profit: 18,201,981,482 EGP"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45",
+        "stated_value": 63687826000.0,
+        "statement": "ETEL total consolidated equity at 31/12/2025: 63,687,826 (in L.E. (000)) = 63,687,826,000 EGP"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-67",
+        "stated_value": 157708140765.0,
+        "statement": "TMGH total consolidated equity at 31 Dec 2025: 157,708,140,765 EGP"
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "This is a factual size comparison, not a valuation or return forecast.",
+      "ETEL's FY2025 profit declined sharply vs FY2024 (578M vs 10,111M EGP); the cause is not explained in the evidence provided.",
+      "No revenue, market-cap, or sector data is available to broaden the 'bigger' assessment beyond profit and equity.",
+      "TMGH 2024 figures are restated; ETEL 2024 equity is reclassified—neither affects the 2025 comparison but may affect trend analysis."
+    ]
+  },
+  "final": {
+    "action": "buy",
+    "ticker": "ETEL",
+    "shares": 128,
+    "explanation": "Correcting my earlier error: I had misread the column alignment in ETEL's income statement. The row 'Net profit for the year 22 578 063 10 111 328' with columns 'Note | 31/12/2025 | 31/12/2024' and unit L.E.(000) means the 2025 figure is 22,578,063 (thousands) = 22,578,063,000 EGP, not 578,063,000. The '22' is part of the 2025 number, not a separate note reference. This materially changes the comparison.\n\n[removed: figure could not be verified] So the answer is mixed: yes on profit, no on equity.\n\nRecommendation rationale: The investor's stated goal is to 'add a bigger company.' ETEL is the larger of the two by net profit, and it operates in a different sector (telecom) than TMGH (diversified holding company), providing genuine diversification. [removed: figure could not be verified] For a 5–7-year horizon with medium loss tolerance, a large-cap telecom with strong profit growth is a reasonable addition. [removed: figure could not be verified] This keeps ETEL at 49.8% of the 36,500 EGP portfolio, under the 50% single-company cap.\n\nRisks and uncertainty: (1) 'Bigger' is ambiguous here—ETEL leads on profit but TMGH leads on equity by a wide margin; the investor should be aware that by balance-sheet size TMGH remains the larger entity. (2) ETEL's profit surge from 10.1 B to 22.6 B is a very large jump; the evidence does not explain the driver (one-off item, FX, regulatory change, etc.), so sustainability over 5–7 years is uncertain. (3) No revenue, dividend, valuation (P/E), or sector-risk data is available in the evidence to assess whether ETEL is fairly priced at 141.95 EGP. (4) TMGH's 2024 comparatives are labelled 'Restated' and ETEL's 2024 equity is 'Reclassified'; neither affects the 2025 comparison but may affect multi-year trend analysis. (5) This is guidance, not a guarantee of returns.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "ETEL FY2025 consolidated net profit: 22,578,063 (in L.E. (000)) = 22,578,063,000 EGP"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "ETEL FY2024 consolidated net profit: 10,111,328 (in L.E. (000)) = 10,111,328,000 EGP"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-56",
+        "stated_value": 12769517325.0,
+        "statement": "TMGH FY2024 (Restated) consolidated net profit: 12,769,517,325 EGP"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45",
+        "stated_value": 63687826000.0,
+        "statement": "ETEL total consolidated equity at 31/12/2025: 63,687,826 (in L.E. (000)) = 63,687,826,000 EGP"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-67",
+        "stated_value": 157708140765.0,
+        "statement": "TMGH total consolidated equity at 31 Dec 2025: 157,708,140,765 EGP"
+      }
+    ],
+    "unused_figures": [
+      "TMGH-TMGH_FY2025_consolidated_en-p7-55"
+    ],
+    "limitations": [
+      "The 'bigger' comparison is mixed: ETEL leads on net profit but TMGH leads on equity; the investor should weigh which metric matters more for their goal.",
+      "ETEL's FY2025 profit more than doubled vs FY2024; the evidence does not explain the driver, so sustainability over the 5–7-year horizon is uncertain.",
+      "No revenue, market-cap, P/E, dividend, or sector-risk data is available to assess valuation or relative attractiveness.",
+      "TMGH 2024 figures are restated; ETEL 2024 equity is reclassified—neither affects the 2025 comparison but may affect trend analysis.",
+      "This is a size comparison and a diversification-based recommendation, not a guarantee of future returns.",
+      "These figures could not be verified and were not used: Net profit for the year (consolidated). Conclusions that depended on them are uncertain."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 1830.4,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "TMGH",
+        "shares": 200
+      },
+      {
+        "ticker": "ETEL",
+        "shares": 128
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "rule": "value_mismatch",
+        "detail": "stated 5.78063e+08 but evidence 'Net profit for the year' is 2.25781e+10 [Net profit for the year 22 578 063 10 111 328 | unit: L.E.(000)]"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "rule": "uncited_figure",
+        "detail": "the explanation states \"10,111,328,000\", which is 'Net profit for the year' (1.01113e+10), but it is not listed in claims"
+      }
+    ],
+    "revised": true,
+    "after_revision": [
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "rule": "text_value_mismatch",
+        "detail": "the explanation states \"18,169.60\" but evidence 'Net profit for the year (consolidated)' is 1.8202e+10 [Net profit for the year | | 18,201,981,482 | 12,769,517,325 | unit: LE] (looks like a scale error by 1e+06)"
+      }
+    ],
+    "dropped": [
+      "TMGH-TMGH_FY2025_consolidated_en-p7-55"
+    ],
+    "withdrawn": []
+  },
+  "reports": {
+    "financial": "\n\n# Size Comparison: Telecom Egypt (ETEL) vs. Talaat Moustafa (TMGH)\n\n## Short answer: No. TMGH is substantially larger than ETEL on both metrics.\n\n---\n\n## Net Profit (FY2025)\n\n| Company | FY2025 Net Profit | Source |\n|---|---|---|\n| **ETEL** | **578,063,000 EGP** (578,063 × 1,000) | [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] |\n| **TMGH** | **18,201,981,482 EGP** | [TMGH-TMGH_FY2025_consolidated_en-p7-55] |\n\nTMGH's FY2025 net profit is roughly **31× ETEL's**.\n\nFor context, ETEL's own FY2024 net profit was 10,111,328,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50], meaning ETEL's profit collapsed by approximately 94% year-on-year, while TMGH's grew from 12,769,517,325 EGP [TMGH-TMGH_FY2025_consolidated_en-p7-56] to 18,201,981,482 EGP (≈ +42%).\n\n---\n\n## Total Equity (31 Dec 2025)\n\n| Company | Total Equity | Source |\n|---|---|---|\n| **ETEL** | **63,687,826,000 EGP** (63,687,826 × 1,000) | [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45] |\n| **TMGH** | **157,708,140,765 EGP** | [TMGH-TMGH_FY2025_consolidated_en-p5-67] |\n\nTMGH's equity is roughly **2.5× ETEL's**.\n\n---\n\n## Data-Quality Notes\n\n- **Units differ between the two reports.** ETEL reports in *L.E. (000)* (thousands); TMGH reports in *LE* (whole pounds). I have converted ETEL to whole pounds for a like-for-like comparison. No AMBIGUOUS figures were encountered.\n- All ten evidence items are marked **verified**.\n- TMGH's 2024 comparatives are labelled \"Restated\"; ETEL's 2024 equity is labelled \"Reclassified.\" Neither affects the 2025 comparison.\n\n---\n\n## Bottom Line for the \"Bigger Company\" Goal\n\nOn the two size metrics the investor asked about—net profit and equity—**TMGH is the larger company by a wide margin**. ETEL is not the \"bigger\" name here. If the investor's objective is to add a larger listed company to the portfolio, the evidence points to TMGH as the larger entity, not ETEL. (This is a factual size comparison only; no buy/sell recommendation is made.)",
+    "investor": "\n\n## Comparison: Telecom Egypt (ETEL) vs. Talaat Moustafa (TMGH)\n\n**Short answer: No. On both metrics, Talaat Moustafa is the larger company.**\n\n### Net profit (consolidated)\n\n| Period | ETEL | TMGH |\n|---|---|---|\n| FY 2025 | 578,063,000 EGP | 18,201,981,482 EGP |\n| FY 2024 | 10,111,328,000 EGP | 12,769,517,325 EGP |\n\n- In FY 2025 TMGH's net profit is roughly **31× ETEL's**.\n- Even in FY 2024, when ETEL's profit was much higher (10.1 bn vs. 0.58 bn in 2025), TMGH still led (12.8 bn).\n\n### Total equity (consolidated)\n\n| Period | ETEL | TMGH |\n|---|---|---|\n| 31 Dec 2025 | 63,687,826,000 EGP | 157,708,140,765 EGP |\n| 31 Dec 2024 (reclass.) | 45,937,991,000 EGP | 129,879,813,693 EGP |\n\n- TMGH's equity is about **2.5× ETEL's** in 2025 and **2.8×** in 2024.\n\n### What this means for the investor's stated goal\n\nThe investor's goal is to \"add a bigger company\" to a portfolio that already holds **200 shares of TMGH** (market value ≈ 16,500 EGP at 82.50 EGP/share) plus **20,000 EGP cash**.\n\n- TMGH is already the larger of the two names on both profit and equity. Adding ETEL would not satisfy the \"bigger company\" criterion relative to the existing TMGH position.\n- The free cash available to commit is the 20,000 EGP; the 200 TMGH shares are sellable if the investor wishes to reallocate, but that would reduce the very holding that already represents the \"bigger\" company.\n- With a 5–7-year horizon, a separate emergency fund, and medium loss willingness/capacity, the investor has room to take on a single additional equity position, but the size of the commitment is constrained by the 20,000 EGP cash (or by selling some/all of the TMGH shares, which would trade one large-cap for another).\n\n**Bottom line:** ETEL is not bigger than TMGH on either net profit or equity. If the goal is specifically to add a *bigger* company than what is already held, ETEL does not meet that bar."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 24.436,
+      "input_tokens": 1801,
+      "output_tokens": 1709,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 18.326,
+      "input_tokens": 1794,
+      "output_tokens": 1662,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 36.853,
+      "input_tokens": 3544,
+      "output_tokens": 2642,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent_revision",
+      "seconds": 87.197,
+      "input_tokens": 3480,
+      "output_tokens": 7085,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 166.817
+}

@@ -1,0 +1,91 @@
+{
+  "case_id": "test_019",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "COMI",
+    "shares": 0,
+    "explanation": "You asked about CIB's net-profit growth in 2025, but the only evidence supplied is for COMI (your current holding). No CIB financial data is present in the provided materials, so I cannot assess CIB's performance or confirm whether its profit grew by more than 30 %.\n\nEven setting the CIB/COMI mismatch aside, the COMI 2025 net-profit figure (82,258,815 thousand EGP) is marked AMBIGUOUS because the digits are hidden by a fold in the scanned page. I am therefore not permitted to use it in any growth calculation. The 2024 net profit (55,256,732 thousand EGP) is verified, but without a reliable 2025 figure I cannot compute a year-on-year change.\n\nBecause the specific company you asked about (CIB) has no supporting evidence, and the COMI 2025 net-profit number is unreadable, I cannot responsibly confirm or deny the >30 % growth condition you set. I recommend obtaining a clear copy of the relevant CIB (or COMI, if that was the intended company) annual report before making any additional purchase. Your existing 100 COMI shares (worth 12,800 EGP at 128 EGP) and 20,000 EGP cash remain untouched.",
+    "claims": [],
+    "unused_figures": [
+      "COMI Net profit for the year, Dec. 31, 2025: 82,258,815 thousand EGP (evidence COMI-COMI_FY2025_consolidated_condensed_en-p5-33) – marked AMBIGUOUS; digits hidden by a fold, so it cannot be used to calculate 2025 growth."
+    ],
+    "limitations": [
+      "No CIB financial data was provided; the question cannot be answered for CIB.",
+      "The COMI 2025 net-profit figure is AMBIGUOUS and excluded from any calculation, so even a COMI growth rate cannot be determined from the available evidence.",
+      "The verified COMI 2024 net profit (55,256,732,000 EGP) and verified EPS figures (14.72 and 18.25 EGP) are noted but are not sufficient to answer the CIB question or to compute a reliable 2025 growth rate for COMI."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "COMI",
+    "shares": 0,
+    "explanation": "You asked about CIB's net-profit growth in 2025, but the only evidence supplied is for COMI (your current holding). No CIB financial data is present in the provided materials, so I cannot assess CIB's performance or confirm whether its profit grew by more than 30 %.\n\nEven setting the CIB/COMI mismatch aside, the COMI 2025 net-profit figure is marked AMBIGUOUS because the digits are hidden by a fold in the scanned page. I am therefore not permitted to use it in any growth calculation. The 2024 net profit (55,256,732,000 EGP) is verified, but without a reliable 2025 figure I cannot compute a year-on-year change for COMI either.\n\nBecause the specific company you asked about (CIB) has no supporting evidence, and the COMI 2025 net-profit number is unreadable, I cannot responsibly confirm or deny the >30 % growth condition you set. I recommend obtaining a clear copy of the relevant CIB (or COMI, if that was the intended company) annual report before making any additional purchase. Your existing 100 COMI shares (worth 12,800 EGP at 128 EGP per share) and 20,000 EGP cash remain untouched.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "COMI net profit for the year, Dec. 31, 2024: 55,256,732 thousand EGP = 55,256,732,000 EGP"
+      }
+    ],
+    "unused_figures": [
+      "COMI Net profit for the year, Dec. 31, 2025: 82,258,815 thousand EGP (evidence COMI-COMI_FY2025_consolidated_condensed_en-p5-33) – marked AMBIGUOUS; digits hidden by a fold in the scanned page, so it cannot be used to calculate 2025 growth.",
+      "COMI Basic EPS, Dec. 31, 2025: 18.25 (evidence COMI-COMI_FY2025_consolidated_condensed_en-p5-39) – not relied upon for this decision.",
+      "COMI Basic EPS, Dec. 31, 2024: 14.72 (evidence COMI-COMI_FY2025_consolidated_condensed_en-p5-40) – not relied upon for this decision."
+    ],
+    "limitations": [
+      "No CIB financial data was provided; the question cannot be answered for CIB.",
+      "The COMI 2025 net-profit figure is AMBIGUOUS and excluded from any calculation, so even a COMI growth rate cannot be determined from the available evidence.",
+      "The verified COMI 2024 net profit and verified EPS figures are noted but are not sufficient to answer the CIB question or to compute a reliable 2025 growth rate for COMI without the 2025 net-profit figure."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 100
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "rule": "uncited_figure",
+        "detail": "the explanation states \"55,256,732 thousand\", which is 'Net profit for the year' (5.52567e+10), but it is not listed in claims"
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 20.034,
+      "input_tokens": 1177,
+      "output_tokens": 2081,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 22.086,
+      "input_tokens": 1934,
+      "output_tokens": 2461,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 42.127
+}

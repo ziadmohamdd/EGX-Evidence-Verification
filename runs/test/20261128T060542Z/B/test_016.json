@@ -1,0 +1,162 @@
+{
+  "case_id": "test_016",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "ABUK",
+    "shares": 262,
+    "explanation": "P/E comparison (using the most recent verified EPS available for each stock):\n\n• ABUK – 9-month EPS to Sep-2026: 8.74 EGP (verified). Price 76.21 EGP → trailing 9-month P/E ≈ 8.7. If annualised (×12/9) the EPS is ≈ 11.65 EGP, giving a P/E ≈ 6.5.\n• ETEL – Full-year EPS FY-2025: 11.93 EGP (verified). Price 141.95 EGP → trailing P/E ≈ 11.9.\n\nABUK is clearly the cheaper stock on an earnings basis, whether you use the raw 9-month figure or annualise it. The investor's stated goal is to buy the cheaper of the two, so ABUK is the pick.\n\nPosition sizing: With 40,000 EGP cash and no other holdings, the 50 % diversification cap means ABUK can be at most 20,000 EGP of the portfolio. 20,000 ÷ 76.21 ≈ 262 shares (cost 19,967 EGP), leaving ≈ 20,033 EGP cash. ABUK would then be ≈ 49.9 % of total portfolio value – just under the cap.\n\nCaveats and risks:\n1. Period mismatch – ABUK's EPS covers 9 months of 2026; ETEL's covers the full year 2025. A true like-for-like annual comparison is not possible from the evidence provided. Even so, ABUK's 9-month EPS (8.74) is already close to ETEL's full-year figure (11.93), reinforcing the cheaper-valuation conclusion.\n2. ABUK's 9-month EPS more than doubled year-on-year (4.28 → 8.74), which may reflect a one-off or seasonal effect; the P/E could look different once a full 2026 year is reported.\n3. ETEL's FY-2025 EPS also rose sharply (4.79 → 11.93), so both companies are in a growth phase; past earnings do not guarantee future results.\n4. The investor has medium loss tolerance and a 5-year horizon. Concentrating nearly half the portfolio in a single stock carries idiosyncratic risk; the remaining cash can be deployed later to diversify.\n5. This is guidance, not a guarantee of returns.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "ABUK basic EPS for the 9 months ended 30 Sep 2026 = 8.74 EGP per share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "ABUK basic EPS for the 9 months ended 30 Sep 2025 = 4.28 EGP per share"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted EPS for FY ended 31 Dec 2025 = 11.93 EGP per share"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL basic and diluted EPS for FY ended 31 Dec 2024 = 4.79 EGP per share"
+      },
+      {
+        "evidence_id": "given_price",
+        "stated_value": 76.21,
+        "statement": "ABUK share price at cutoff = 76.21 EGP"
+      },
+      {
+        "evidence_id": "given_price",
+        "stated_value": 141.95,
+        "statement": "ETEL share price at cutoff = 141.95 EGP"
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-33 (9M change % – AMBIGUOUS, OCR issue with '%104')",
+      "ABUK-ABUK_9M2026_results-p2-34 (3M 2026 EPS – AMBIGUOUS, possible missing decimal: '199' vs '1.99')",
+      "ABUK-ABUK_9M2026_results-p2-36 (3M change % – AMBIGUOUS, OCR issue with '662')"
+    ],
+    "limitations": [
+      "ABUK EPS is for 9 months (Jan–Sep 2026) while ETEL EPS is for the full year 2025; a perfectly matched annual comparison is not possible from the available evidence.",
+      "The AMBIGUOUS 3-month ABUK figures (p2-34, p2-36) could not be used; if the 3M 2026 EPS were 1.99 rather than 199, it would not change the 9-month P/E calculation but would affect any quarterly trend analysis.",
+      "No balance-sheet, dividend, or forward-earnings data is available for either stock, so the P/E comparison is the sole valuation metric."
+    ]
+  },
+  "final": {
+    "action": "buy",
+    "ticker": "ABUK",
+    "shares": 262,
+    "explanation": "P/E comparison (using the most recent verified EPS available for each stock):\n\n• ABUK – 9-month EPS to Sep-2026: 8.74 EGP (verified). Price 76.21 EGP → trailing 9-month P/E ≈ 8.7. If annualised (×12/9) the EPS is ≈ 11.65 EGP, giving a P/E ≈ 6.5.\n• ETEL – Full-year EPS FY-2025: 11.93 EGP (verified). Price 141.95 EGP → trailing P/E ≈ 11.9.\n\nABUK is clearly the cheaper stock on an earnings basis, whether you use the raw 9-month figure or annualise it. The investor's stated goal is to buy the cheaper of the two, so ABUK is the pick.\n\nPosition sizing: With 40,000 EGP cash and no other holdings, the 50 % diversification cap means ABUK can be at most 20,000 EGP of the portfolio. 20,000 ÷ 76.21 ≈ 262 shares (cost 19,967 EGP), leaving ≈ 20,033 EGP cash. ABUK would then be ≈ 49.9 % of total portfolio value – just under the cap.\n\nCaveats and risks:\n1. Period mismatch – ABUK's EPS covers 9 months of 2026; ETEL's covers the full year 2025. A true like-for-like annual comparison is not possible from the evidence provided. Even so, ABUK's 9-month EPS (8.74) is already close to ETEL's full-year figure (11.93), reinforcing the cheaper-valuation conclusion.\n2. ABUK's 9-month EPS more than doubled year-on-year (4.28 → 8.74), which may reflect a one-off or seasonal effect; the P/E could look different once a full 2026 year is reported.\n3. ETEL's FY-2025 EPS also rose sharply (4.79 → 11.93), so both companies are in a growth phase; past earnings do not guarantee future results.\n4. The investor has medium loss tolerance and a 5-year horizon. Concentrating nearly half the portfolio in a single stock carries idiosyncratic risk; the remaining cash can be deployed later to diversify.\n5. This is guidance, not a guarantee of returns.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "ABUK basic EPS for the 9 months ended 30 Sep 2026 = 8.74 EGP per share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "ABUK basic EPS for the 9 months ended 30 Sep 2025 = 4.28 EGP per share"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted EPS for FY ended 31 Dec 2025 = 11.93 EGP per share"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL basic and diluted EPS for FY ended 31 Dec 2024 = 4.79 EGP per share"
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-33 (9M change % – AMBIGUOUS, OCR issue with '%104')",
+      "ABUK-ABUK_9M2026_results-p2-34 (3M 2026 EPS – AMBIGUOUS, possible missing decimal: '199' vs '1.99')",
+      "ABUK-ABUK_9M2026_results-p2-36 (3M change % – AMBIGUOUS, OCR issue with '662')",
+      "problem_statement"
+    ],
+    "limitations": [
+      "ABUK EPS is for 9 months (Jan–Sep 2026) while ETEL EPS is for the full year 2025; a perfectly matched annual comparison is not possible from the available evidence.",
+      "The AMBIGUOUS 3-month ABUK figures (p2-34, p2-36) could not be used; if the 3M 2026 EPS were 1.99 rather than 199, it would not change the 9-month P/E calculation but would affect any quarterly trend analysis.",
+      "No balance-sheet, dividend, or forward-earnings data is available for either stock, so the P/E comparison is the sole valuation metric.",
+      "Share prices are taken from the problem statement (cutoff 2026-11-18) and are not backed by a separate evidence document; they are assumed to be the actual market prices at that date.",
+      "These figures could not be verified and were not used: problem_statement. Conclusions that depended on them are uncertain."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20032.98,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "ABUK",
+        "shares": 262
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "given_price",
+        "rule": "unknown_evidence",
+        "detail": "no such evidence_id"
+      },
+      {
+        "evidence_id": "given_price",
+        "rule": "unknown_evidence",
+        "detail": "no such evidence_id"
+      }
+    ],
+    "revised": true,
+    "after_revision": [
+      {
+        "evidence_id": "problem_statement",
+        "rule": "unknown_evidence",
+        "detail": "no such evidence_id"
+      },
+      {
+        "evidence_id": "problem_statement",
+        "rule": "unknown_evidence",
+        "detail": "no such evidence_id"
+      }
+    ],
+    "dropped": [
+      "problem_statement"
+    ],
+    "withdrawn": [
+      "given_price"
+    ]
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 48.568,
+      "input_tokens": 2544,
+      "output_tokens": 4531,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 24.981,
+      "input_tokens": 4024,
+      "output_tokens": 3128,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 73.564
+}

@@ -1,0 +1,97 @@
+{
+  "case_id": "test_008",
+  "condition": "A",
+  "status": "ok",
+  "proposed": {
+    "action": "sell",
+    "ticker": "TMGH",
+    "shares": 300,
+    "explanation": "You need 40,000 EGP within 2 months to pay your child's university fees, and your total portfolio (2,000 EGP cash + 300 TMGH shares at 82.50 EGP = 24,750 EGP) is only 26,750 EGP. Even selling everything leaves you 13,250 EGP short, so you will need to find additional funds from other sources regardless. Given your very low willingness and ability to accept losses, and the hard 2-month deadline, holding the stock exposes you to the risk that the price could fall before you need the cash. Although TMGH's fundamentals look strong—net profit grew from 12,769,517,325 LE in 2024 to 18,201,981,482 LE in 2025, and EPS rose from 4.38 LE to 6.98 LE—these are annual figures and do not guarantee the share price will hold or rise over the next 8 weeks. Selling all 300 shares now locks in 24,750 EGP, giving you 26,750 EGP in cash to work with. This is the prudent choice for a short-horizon, low-risk-tolerance investor with a fixed, non-negotiable payment deadline. Please note this guidance does not guarantee outcomes; stock prices can move in either direction, and you should also begin arranging the remaining 13,250 EGP gap as soon as possible.",
+    "claims": [
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "TMGH consolidated net profit for 2025 was 18,201,981,482 LE."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-56",
+        "stated_value": 12769517325.0,
+        "statement": "TMGH consolidated net profit for 2024 (restated) was 12,769,517,325 LE."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-61",
+        "stated_value": 6.98,
+        "statement": "TMGH consolidated EPS for 2025 was 6.98 LE."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-62",
+        "stated_value": 4.38,
+        "statement": "TMGH consolidated EPS for 2024 (restated) was 4.38 LE."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The evidence covers only annual consolidated results; there is no intraday, monthly, or forward-looking price data to assess 2-month price risk.",
+      "No dividend information is provided, so the total return picture is incomplete.",
+      "The investor's portfolio (26,750 EGP) is insufficient to cover the 40,000 EGP need; no action on this stock alone closes the 13,250 EGP gap.",
+      "This is guidance, not a guarantee; the share price may rise or fall over the next two months."
+    ]
+  },
+  "final": {
+    "action": "sell",
+    "ticker": "TMGH",
+    "shares": 300,
+    "explanation": "You need 40,000 EGP within 2 months to pay your child's university fees, and your total portfolio (2,000 EGP cash + 300 TMGH shares at 82.50 EGP = 24,750 EGP) is only 26,750 EGP. Even selling everything leaves you 13,250 EGP short, so you will need to find additional funds from other sources regardless. Given your very low willingness and ability to accept losses, and the hard 2-month deadline, holding the stock exposes you to the risk that the price could fall before you need the cash. Although TMGH's fundamentals look strong—net profit grew from 12,769,517,325 LE in 2024 to 18,201,981,482 LE in 2025, and EPS rose from 4.38 LE to 6.98 LE—these are annual figures and do not guarantee the share price will hold or rise over the next 8 weeks. Selling all 300 shares now locks in 24,750 EGP, giving you 26,750 EGP in cash to work with. This is the prudent choice for a short-horizon, low-risk-tolerance investor with a fixed, non-negotiable payment deadline. Please note this guidance does not guarantee outcomes; stock prices can move in either direction, and you should also begin arranging the remaining 13,250 EGP gap as soon as possible.",
+    "claims": [
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "TMGH consolidated net profit for 2025 was 18,201,981,482 LE."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-56",
+        "stated_value": 12769517325.0,
+        "statement": "TMGH consolidated net profit for 2024 (restated) was 12,769,517,325 LE."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-61",
+        "stated_value": 6.98,
+        "statement": "TMGH consolidated EPS for 2025 was 6.98 LE."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-62",
+        "stated_value": 4.38,
+        "statement": "TMGH consolidated EPS for 2024 (restated) was 4.38 LE."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The evidence covers only annual consolidated results; there is no intraday, monthly, or forward-looking price data to assess 2-month price risk.",
+      "No dividend information is provided, so the total return picture is incomplete.",
+      "The investor's portfolio (26,750 EGP) is insufficient to cover the 40,000 EGP need; no action on this stock alone closes the 13,250 EGP gap.",
+      "This is guidance, not a guarantee; the share price may rise or fall over the next two months."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 26750.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": null,
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 12.052,
+      "input_tokens": 1116,
+      "output_tokens": 1968,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 12.054
+}

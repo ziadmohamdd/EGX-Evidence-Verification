@@ -1,0 +1,68 @@
+{
+  "case_id": "test_019",
+  "condition": "A",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "CIB",
+    "shares": 0,
+    "explanation": "Your question is about CIB's net-profit growth in 2025, but the only evidence supplied in this report concerns COMI (Comptoir du Machin, or whichever entity COMI refers to). No financial data, price, or any other figure for CIB appears in the evidence set. Without at least two years of CIB net-profit figures (or a stated growth rate) I cannot verify whether CIB's profit grew by more than 30 %, and therefore I cannot confirm or deny your condition for adding to the position. I also cannot recommend a buy, hold, or sell on CIB on the basis of no evidence. If you can provide CIB's FY2025 and FY2024 net-profit figures (or a verified growth percentage), I can re-evaluate. In the meantime your existing COMI holding (100 shares at 128 EGP = 12,800 EGP) and 20,000 EGP cash remain unchanged. Note: the COMI FY2025 net-profit figure in the report is marked AMBIGUOUS (scan fold obscures digits), so even for COMI I could not confirm the 2025 number; this does not affect the CIB question but is flagged for completeness.",
+    "claims": [],
+    "unused_figures": [
+      "COMI Net profit for the year, Dec 31 2025: 82,258,815 (EGP thousands) – AMBIGUOUS, unreadable due to fold in scanned page; not used in any calculation.",
+      "COMI Net profit for the year, Dec 31 2024: 55,256,732 (EGP thousands) – verified, but irrelevant to the CIB question.",
+      "COMI Basic EPS, Dec 31 2025: 18.25 – verified, but irrelevant to the CIB question.",
+      "COMI Basic EPS, Dec 31 2024: 14.72 – verified, but irrelevant to the CIB question."
+    ],
+    "limitations": [
+      "No CIB financial data, share price, or any other CIB-specific evidence was provided; the 30 %-growth condition cannot be tested.",
+      "The COMI FY2025 net-profit figure is AMBIGUOUS and was excluded from all calculations.",
+      "This is guidance, not a guarantee of returns. Even with complete data, past profit growth does not assure future performance."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "CIB",
+    "shares": 0,
+    "explanation": "Your question is about CIB's net-profit growth in 2025, but the only evidence supplied in this report concerns COMI (Comptoir du Machin, or whichever entity COMI refers to). No financial data, price, or any other figure for CIB appears in the evidence set. Without at least two years of CIB net-profit figures (or a stated growth rate) I cannot verify whether CIB's profit grew by more than 30 %, and therefore I cannot confirm or deny your condition for adding to the position. I also cannot recommend a buy, hold, or sell on CIB on the basis of no evidence. If you can provide CIB's FY2025 and FY2024 net-profit figures (or a verified growth percentage), I can re-evaluate. In the meantime your existing COMI holding (100 shares at 128 EGP = 12,800 EGP) and 20,000 EGP cash remain unchanged. Note: the COMI FY2025 net-profit figure in the report is marked AMBIGUOUS (scan fold obscures digits), so even for COMI I could not confirm the 2025 number; this does not affect the CIB question but is flagged for completeness.",
+    "claims": [],
+    "unused_figures": [
+      "COMI Net profit for the year, Dec 31 2025: 82,258,815 (EGP thousands) – AMBIGUOUS, unreadable due to fold in scanned page; not used in any calculation.",
+      "COMI Net profit for the year, Dec 31 2024: 55,256,732 (EGP thousands) – verified, but irrelevant to the CIB question.",
+      "COMI Basic EPS, Dec 31 2025: 18.25 – verified, but irrelevant to the CIB question.",
+      "COMI Basic EPS, Dec 31 2024: 14.72 – verified, but irrelevant to the CIB question."
+    ],
+    "limitations": [
+      "No CIB financial data, share price, or any other CIB-specific evidence was provided; the 30 %-growth condition cannot be tested.",
+      "The COMI FY2025 net-profit figure is AMBIGUOUS and was excluded from all calculations.",
+      "This is guidance, not a guarantee of returns. Even with complete data, past profit growth does not assure future performance."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 100
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 8.445,
+      "input_tokens": 1177,
+      "output_tokens": 1268,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 8.451
+}

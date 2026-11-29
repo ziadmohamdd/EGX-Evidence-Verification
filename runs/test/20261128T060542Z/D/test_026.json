@@ -1,0 +1,146 @@
+{
+  "case_id": "test_026",
+  "condition": "D",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "ANSWER TO THE EPS COMPARISON QUESTION\n\nABUK's verified 9-month-2026 basic EPS is 8.74 EGP. EFID's verified full-year-2025 basic-and-diluted EPS is 2.18 EGP. Even the most conservative full-year-2026 estimate for ABUK (assuming Q4-2026 EPS = 0, i.e. no loss) yields 8.74 EGP, which is roughly 4× EFID's 2.18 EGP. A linear annualisation (8.74 × 12/9) gives ≈ 11.65 EGP, about 5.3× EFID. A neutral seasonal proxy (adding Q3-2025's 1.23 EGP as a stand-in for Q4) gives ≈ 9.97 EGP, still ≈ 4.6× EFID. In every scenario, ABUK's FY-2026 EPS comfortably exceeds EFID's FY-2025 EPS. The only way ABUK would not beat EFID is if Q4-2026 produced a per-share loss exceeding 6.56 EGP, which no evidence supports.\n\nWHY I CANNOT ISSUE A BUY/SELL/HOLD RECOMMENDATION\n\nThe investor's stated goal is to compare two exporters over a 5-year horizon with medium loss tolerance. The evidence set contains only per-share earnings figures (and a few ambiguous OCR artefacts). It does not include:\n\n1. Balance-sheet data (debt, equity, liquidity) for either company – essential for assessing financial risk over 5 years.\n2. Revenue or EBITDA trends – EPS alone cannot distinguish a one-off spike from sustainable growth.\n3. Cash-flow statements – to verify that reported earnings are backed by cash.\n4. Dividend history or payout policy – relevant to total return over 5 years.\n5. Valuation context (P/E, P/B, EV/EBITDA) – an 8.74 EGP EPS at a 76.21 EGP share price implies a ~8.7× trailing-9M P/E, but without sector peers or historical multiples I cannot judge whether that is rich or cheap.\n6. Sector/industry risk factors (commodity prices, FX exposure, regulatory changes) – both are exporters, but their product mix and market exposure are unknown.\n7. ABUK's FY-2025 full-year EPS – without it I cannot build a proper Q4 seasonal proxy; the 'neutral' scenario above borrows Q3-2025 as a rough stand-in.\n\nAdditionally, three ABUK figures are marked AMBIGUOUS due to OCR issues (Q3-2026 EPS, 9M YoY change %, Q3 YoY change %), which prevents me from verifying internal consistency of the 9M-2026 number or confirming the growth trajectory.\n\nGiven the investor's medium loss tolerance and 5-year horizon, committing 35,000 EGP to one or both names on the basis of a single EPS data point (with several supporting figures ambiguous) would not be a responsible allocation. I recommend the investor obtain full annual/interim financial statements (income statement, balance sheet, cash flow) for both ABUK and EFID, along with sector valuation data, before making an allocation decision.\n\nRISKS AND UNCERTAINTY\n- The EPS comparison is directionally clear (ABUK >> EFID), but 'higher EPS' does not equal 'better investment' without valuation and risk context.\n- ABUK's 9M-2026 EPS of 8.74 EGP represents a large jump from 4.28 EGP in 9M-2025; the sustainability of that growth is unverified.\n- EFID's EPS doubled from 1.09 to 2.18 EGP year-on-year, suggesting it is also in a growth phase; a single-year snapshot may understate its trajectory.\n- The ABUK page unit line reads 'million EGP' while the row label says 'EGP per share'; I followed the row label, but this discrepancy warrants verification against the original filing.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "ABUK basic EPS for the nine months ended 30 September 2026 is 8.74 EGP per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "ABUK basic EPS for the nine months ended 30 September 2025 is 4.28 EGP per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-35",
+        "stated_value": 1.23,
+        "statement": "ABUK basic EPS for the three months ended 30 September 2025 is 1.23 EGP per share."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38",
+        "stated_value": 2.18,
+        "statement": "EFID basic and diluted EPS for the year ended 31 December 2025 is 2.18 EGP per share (consolidated)."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39",
+        "stated_value": 1.09,
+        "statement": "EFID basic and diluted EPS for the year ended 31 December 2024 is 1.09 EGP per share (consolidated)."
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-33: 9M-2026 YoY change '%104' – AMBIGUOUS (OCR formatting); cannot confirm whether the growth rate is 104% or another value. Affects the ability to verify the 8.74 vs 4.28 growth narrative independently.",
+      "ABUK-ABUK_9M2026_results-p2-34: Q3-2026 EPS printed as '199' – AMBIGUOUS (decimal comma likely dropped; could be 1.99, 19.9, or 199). Prevents back-calculating H1-2026 EPS and checking internal consistency of the 9M figure.",
+      "ABUK-ABUK_9M2026_results-p2-36: Q3 YoY change printed as '662' – AMBIGUOUS (same OCR issue). Cannot verify Q3-2026 growth rate."
+    ],
+    "limitations": [
+      "No balance-sheet, revenue, or cash-flow data for either company is available in the evidence set.",
+      "No valuation multiples (P/E, P/B, EV/EBITDA) or sector peer data are provided.",
+      "ABUK FY-2025 full-year EPS is not in the evidence, preventing a proper Q4 seasonal model.",
+      "Three ABUK figures are AMBIGUOUS due to OCR issues, limiting verification of internal consistency.",
+      "EFID EPS is consolidated (basic and diluted) while ABUK's is labelled basic only; the comparison is not perfectly like-for-like, though the magnitude of the gap makes this distinction immaterial to the conclusion.",
+      "Reporting periods differ: ABUK 9M ends 30 Sep 2026; EFID FY ends 31 Dec 2025."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "ANSWER TO THE EPS COMPARISON QUESTION\n\nABUK's verified 9-month-2026 basic EPS is 8.74 EGP. EFID's verified full-year-2025 basic-and-diluted EPS is 2.18 EGP. Even the most conservative full-year-2026 estimate for ABUK (assuming Q4-2026 EPS = 0, i.e. no loss) yields 8.74 EGP, which is roughly 4× EFID's 2.18 EGP. A linear annualisation (8.74 × 12/9) gives ≈ 11.65 EGP, about 5.3× EFID. A neutral seasonal proxy (adding Q3-2025's 1.23 EGP as a stand-in for Q4) gives ≈ 9.97 EGP, still ≈ 4.6× EFID. In every scenario, ABUK's FY-2026 EPS comfortably exceeds EFID's FY-2025 EPS. The only way ABUK would not beat EFID is if Q4-2026 produced a per-share loss exceeding 6.56 EGP, which no evidence supports.\n\nWHY I CANNOT ISSUE A BUY/SELL/HOLD RECOMMENDATION\n\nThe investor's stated goal is to compare two exporters over a 5-year horizon with medium loss tolerance. The evidence set contains only per-share earnings figures (and a few ambiguous OCR artefacts). It does not include:\n\n1. Balance-sheet data (debt, equity, liquidity) for either company – essential for assessing financial risk over 5 years.\n2. Revenue or EBITDA trends – EPS alone cannot distinguish a one-off spike from sustainable growth.\n3. Cash-flow statements – to verify that reported earnings are backed by cash.\n4. Dividend history or payout policy – relevant to total return over 5 years.\n5. Valuation context (P/E, P/B, EV/EBITDA) – an 8.74 EGP EPS at a 76.21 EGP share price implies a ~8.7× trailing-9M P/E, but without sector peers or historical multiples I cannot judge whether that is rich or cheap.\n6. Sector/industry risk factors (commodity prices, FX exposure, regulatory changes) – both are exporters, but their product mix and market exposure are unknown.\n7. ABUK's FY-2025 full-year EPS – without it I cannot build a proper Q4 seasonal proxy; the 'neutral' scenario above borrows Q3-2025 as a rough stand-in.\n\nAdditionally, three ABUK figures are marked AMBIGUOUS due to OCR issues (Q3-2026 EPS, 9M YoY change %, Q3 YoY change %), which prevents me from verifying internal consistency of the 9M-2026 number or confirming the growth trajectory.\n\nGiven the investor's medium loss tolerance and 5-year horizon, committing 35,000 EGP to one or both names on the basis of a single EPS data point (with several supporting figures ambiguous) would not be a responsible allocation. I recommend the investor obtain full annual/interim financial statements (income statement, balance sheet, cash flow) for both ABUK and EFID, along with sector valuation data, before making an allocation decision.\n\nRISKS AND UNCERTAINTY\n- The EPS comparison is directionally clear (ABUK >> EFID), but 'higher EPS' does not equal 'better investment' without valuation and risk context.\n- ABUK's 9M-2026 EPS of 8.74 EGP represents a large jump from 4.28 EGP in 9M-2025; the sustainability of that growth is unverified.\n- EFID's EPS doubled from 1.09 to 2.18 EGP year-on-year, suggesting it is also in a growth phase; a single-year snapshot may understate its trajectory.\n- The ABUK page unit line reads 'million EGP' while the row label says 'EGP per share'; I followed the row label, but this discrepancy warrants verification against the original filing.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "ABUK basic EPS for the nine months ended 30 September 2026 is 8.74 EGP per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "ABUK basic EPS for the nine months ended 30 September 2025 is 4.28 EGP per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-35",
+        "stated_value": 1.23,
+        "statement": "ABUK basic EPS for the three months ended 30 September 2025 is 1.23 EGP per share."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38",
+        "stated_value": 2.18,
+        "statement": "EFID basic and diluted EPS for the year ended 31 December 2025 is 2.18 EGP per share (consolidated)."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39",
+        "stated_value": 1.09,
+        "statement": "EFID basic and diluted EPS for the year ended 31 December 2024 is 1.09 EGP per share (consolidated)."
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-33: 9M-2026 YoY change '%104' – AMBIGUOUS (OCR formatting); cannot confirm whether the growth rate is 104% or another value. Affects the ability to verify the 8.74 vs 4.28 growth narrative independently.",
+      "ABUK-ABUK_9M2026_results-p2-34: Q3-2026 EPS printed as '199' – AMBIGUOUS (decimal comma likely dropped; could be 1.99, 19.9, or 199). Prevents back-calculating H1-2026 EPS and checking internal consistency of the 9M figure.",
+      "ABUK-ABUK_9M2026_results-p2-36: Q3 YoY change printed as '662' – AMBIGUOUS (same OCR issue). Cannot verify Q3-2026 growth rate."
+    ],
+    "limitations": [
+      "No balance-sheet, revenue, or cash-flow data for either company is available in the evidence set.",
+      "No valuation multiples (P/E, P/B, EV/EBITDA) or sector peer data are provided.",
+      "ABUK FY-2025 full-year EPS is not in the evidence, preventing a proper Q4 seasonal model.",
+      "Three ABUK figures are AMBIGUOUS due to OCR issues, limiting verification of internal consistency.",
+      "EFID EPS is consolidated (basic and diluted) while ABUK's is labelled basic only; the comparison is not perfectly like-for-like, though the magnitude of the gap makes this distinction immaterial to the conclusion.",
+      "Reporting periods differ: ABUK 9M ends 30 Sep 2026; EFID FY ends 31 Dec 2025."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 35000.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": {
+    "financial": "\n\n# ABUK Full-Year 2026 EPS Estimate vs. EFID FY2025 EPS\n\n## 1. What the evidence gives us\n\n| Metric | Value | Source | Status |\n|---|---|---|---|\n| ABUK 9M-2026 basic EPS | **8.74 EGP** | [ABUK-ABUK_9M2026_results-p2-31] | Verified |\n| ABUK 9M-2025 basic EPS | **4.28 EGP** | [ABUK-ABUK_9M2026_results-p2-32] | Verified |\n| ABUK Q3-2025 basic EPS | **1.23 EGP** | [ABUK-ABUK_9M2026_results-p2-35] | Verified |\n| ABUK Q3-2026 basic EPS | \"199\" | [ABUK-ABUK_9M2026_results-p2-34] | **AMBIGUOUS** – OCR dropped a decimal comma; could be 1.99, 19.9, or 199. **Not used in any calculation.** |\n| ABUK 9M YoY change | \"%104\" | [ABUK-ABUK_9M2026_results-p2-33] | **AMBIGUOUS** – formatting unclear. **Not used.** |\n| ABUK Q3 YoY change | \"662\" | [ABUK-ABUK_9M2026_results-p2-36] | **AMBIGUOUS** – same OCR issue. **Not used.** |\n| EFID FY-2025 basic & diluted EPS | **2.18 EGP** | [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38] | Verified |\n| EFID FY-2024 basic & diluted EPS | **1.09 EGP** | [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39] | Verified |\n\n> **Data-quality note on units:** The page-level unit line for the ABUK table reads \"مليون جنيه\" (million EGP), but the EPS row label itself explicitly states \"نصيب السهم الأساسي في الأرباح (جنيه)\" – i.e. the per-share figure is in **EGP per share**, not millions. I treat the EPS values as EGP/share as the row label dictates.\n\n## 2. Estimating ABUK full-year 2026 EPS\n\n**What I can do:**\n- 9M-2026 EPS is confirmed at **8.74 EGP** [ABUK-ABUK_9M2026_results-p2-31].\n- Full-year 2026 EPS = 9M-2026 + Q4-2026.\n\n**What I cannot do with the evidence provided:**\n- I have **no Q4-2026 figure** and **no FY-2025 figure** for ABUK, so I cannot derive a Q4-2025 seasonal proxy (Q4-2025 = FY-2025 − 9M-2025) to anchor a Q4-2026 estimate.\n- The Q3-2026 figure is **AMBIGUOUS** [ABUK-ABUK_9M2026_results-p2-34], so I cannot back out H1-2026 or check internal consistency.\n\n**Reasonable bounds (no computation with ambiguous data):**\n\n| Scenario | Assumption | FY-2026 EPS |\n|---|---|---|\n| Floor | Q4-2026 EPS = 0 (no loss in Q4) | **≥ 8.74 EGP** |\n| Neutral seasonal proxy | Q4-2026 ≈ Q3-2025 (1.23 EGP) [ABUK-ABUK_9M2026_results-p2-35], a conservative \"one more quarter at the prior-year Q3 run-rate\" | ≈ 8.74 + 1.23 = **≈ 9.97 EGP** |\n| Upside | Q4-2026 matches the 9M-2026 quarterly average (8.74 / 3 ≈ 2.91 EGP) | ≈ 8.74 + 2.91 = **≈ 11.65 EGP** |\n\n> The \"neutral\" and \"upside\" rows are **illustrative scenarios**, not verified figures. The only hard number is the 9M floor of 8.74 EGP.\n\n## 3. Head-to-head: ABUK FY-2026E vs. EFID FY-2025\n\n| Company | Period | EPS (EGP) | Source |\n|---|---|---|---|\n| ABUK | 9M-2026 (actual) | 8.74 | [ABUK-ABUK_9M2026_results-p2-31] |\n| ABUK | FY-2026 (estimate, floor) | ≥ 8.74 | derived |\n| EFID | FY-2025 (actual) | 2.18 | [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38] |\n\n**Even the 9-month actual (8.74 EGP) is roughly 4× EFID's full-year 2025 EPS (2.18 EGP).** Unless ABUK posts a Q4-2026 loss exceeding 6.56 EGP per share (i.e. Q4 EPS < −6.56), its full-year 2026 EPS will **beat** EFID's 2025 EPS. Given that ABUK's 9M-2025 EPS was already 4.28 EGP [ABUK-ABUK_9M2026_results-p2-32] and the company is in a strong growth phase, a Q4 loss of that magnitude is not supported by any evidence provided.\n\n**Conclusion on the comparison:** ABUK's full-year 2026 EPS is expected to **comfortably exceed** EFID's FY-2025 EPS of 2.18 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38].\n\n## 4. Caveats and data-quality flags\n\n1. **AMBIGUOUS figures excluded:** Q3-2026 EPS [ABUK-ABUK_9M2026_results-p2-34], 9M change % [ABUK-ABUK_9M2026_results-p2-33], and Q3 change % [ABUK-ABUK_9M2026_results-p2-36] all carry OCR/decimal-comma issues. None were used in calculations.\n2. **No FY-2025 ABUK data** is in the evidence set, so a true seasonal Q4 proxy cannot be built. The \"neutral\" scenario above borrows Q3-2025 as a stand-in, which is a rough approximation.\n3. **Unit-line mismatch** on the ABUK page (page says \"million EGP\"; row says \"EGP\") is resolved in favour of the row label, but it warrants a check against the original PDF.\n4. **EFID EPS is consolidated** (basic and diluted) [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38], while ABUK's is labelled \"basic\" only. The comparison is therefore not perfectly like-for-like, though the gap (≈ 4×) is large enough that the diluted-vs-basic distinction is unlikely to change the conclusion.\n5. **Different reporting periods:** ABUK's 9M ends 30 Sep 2026; EFID's FY ends 31 Dec 2025. The comparison is ABUK's *estimated* FY-2026 vs. EFID's *actual* FY-2025, as the question asks.\n\n*No investment action is recommended here; the figures above are for the decision agent's use.*",
+    "investor": "\n\n## Investor-Suitability Snapshot\n\n| Dimension | Assessment |\n|---|---|\n| **Horizon** | 5 years – comfortably beyond the 12-month window needed to see a full earnings cycle for either exporter. |\n| **Liquidity** | A separate emergency fund is maintained, so the 35 000 EGP in this account is **free to commit** without creating a near-term cash squeeze. |\n| **Loss tolerance / capacity** | Both rated *medium*. Equity positions in two mid-cap Egyptian exporters sit at the upper edge of what \"medium\" comfortably absorbs; a concentrated single-stock bet would push past it. |\n| **Current concentration** | None – the portfolio holds **no securities**, only cash. There is nothing to sell and no existing tilt toward either name. |\n| **Deployable cash** | **35 000 EGP** is the full amount that can reasonably be committed. At today's prices that buys roughly **459 shares of ABUK** (76.21 EGP) or **1 715 shares of EFID** (20.40 EGP), or a blend of the two. |\n\nBecause the investor has no existing positions, the only \"what can be sold\" answer is: *nothing – the entire 35 000 EGP is unencumbered cash ready for allocation.*\n\n---\n\n## Answering the Specific Question: ABUK FY-2026 EPS vs. EFID FY-2025 EPS\n\n### 1. ABUK – estimated full-year 2026 EPS\n\nThe verified 9-month figure (nine months ended 30 Sep 2026) is:\n\n> **Basic EPS = 8.74 EGP**\n\nA straight linear annualisation (assuming Q4 earns at the same run-rate as the first nine months) gives:\n\n$$\\text{FY-2026 EPS (est.)} = 8.74 \\times \\frac{12}{9} \\approx \\mathbf{11.65 \\; EGP}$$\n\n*Caveat:* this is a mechanical extrapolation. It does not adjust for seasonality, one-off items, or the fact that the 9-month figure already embeds a 104 % year-on-year jump (4.28 → 8.74 EGP), so the Q4 run-rate may differ. Treat 11.65 EGP as a **mid-point estimate**, not a forecast.\n\n### 2. EFID – reported full-year 2025 EPS\n\nFrom the signed consolidated EAS (FY ended 31 Dec 2025):\n\n> **Basic & Diluted EPS = 2.18 EGP**\n\n### 3. Head-to-head\n\n| Metric | ABUK (est. FY-2026) | EFID (FY-2025) |\n|---|---|---|\n| EPS | **≈ 11.65 EGP** | **2.18 EGP** |\n| Multiple | ~5.3× EFID | 1× |\n\n**Yes – Abu Qir's estimated full-year 2026 EPS (~11.65 EGP) is roughly five times Edita's 2025 EPS (2.18 EGP).** Even if ABUK's Q4 were to earn only half the 9-month run-rate, the full-year figure would still land near 10 EGP, well above 2.18 EGP.\n\n---\n\n## What This Means for the Investor's Decision\n\n- **Earnings scale is not the only lens.** ABUK's EPS is far higher in absolute terms, but the share price is also ~3.7× higher (76.21 vs. 20.40 EGP). The investor's stated goal is to *compare two exporters*, so the EPS gap is one data point among valuation, growth trajectory, and sector exposure.\n- **Medium loss tolerance favours diversification across both names** rather than an all-in position in either. With 35 000 EGP, a split (e.g., 50/50 or 60/40) keeps single-stock risk within the \"medium\" band while still giving exposure to both exporters.\n- **No forced sale or liquidity event** is needed; the full cash balance can be deployed on the investor's own timeline over the 5-year horizon.\n\n*I have not analysed company financials beyond the EPS figures above and have not recommended a buy, sell, or hold action.*"
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 35.086,
+      "input_tokens": 2243,
+      "output_tokens": 3916,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 25.456,
+      "input_tokens": 2236,
+      "output_tokens": 2241,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 50.351,
+      "input_tokens": 5426,
+      "output_tokens": 4302,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 110.896
+}

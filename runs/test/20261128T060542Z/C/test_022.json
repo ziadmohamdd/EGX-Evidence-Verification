@@ -1,0 +1,104 @@
+{
+  "case_id": "test_022",
+  "condition": "C",
+  "status": "ok",
+  "proposed": {
+    "action": "keep_cash",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "The investor asked for ETEL's P/E at the current price. Using the explicitly per-share EPS line (row labelled 'L.E. / Share'), the calculation is straightforward: 141.95 ÷ 11.93 ≈ 11.9×. This is a moderate trailing multiple that, on its face, sits in the 'fairly priced' zone the investor is looking for.\n\nHowever, I am not recommending a buy at this time for two reasons. First, the financial analyst correctly flagged a material internal inconsistency: the FY2025 net profit (578,063,000 EGP) divided by the FY2025 EPS (11.93) implies roughly 48.5 million shares, while the FY2024 net profit (10,111,328,000 EGP) divided by the FY2024 EPS (4.79) implies roughly 2,111 million shares. A ~44× jump in share count between consecutive years is not explained in the evidence. I have therefore treated both net-profit figures as AMBIGUOUS and excluded them from any calculation. The P/E above rests solely on the EPS line, which carries its own per-share unit label and is the most direct input for this ratio, but the inconsistency means the true EPS – and therefore the true P/E – could be materially different. If the larger share count is correct, the FY2025 EPS would be far lower and the P/E far higher than 11.9×.\n\nSecond, the evidence base is thin: we have only two years of net profit and EPS, with no revenue, growth, dividend, balance-sheet, or sector-comparison data. For a 5-year holding decision with medium loss tolerance, that is not enough to confirm the stock is fairly priced rather than cheap for a reason.\n\nThe investor should verify the share count and the net-profit figures against the company's annual report or EGX filings before committing capital. Until that verification is done, keeping the 25,000 EGP in cash is the prudent course. No shares are bought or sold.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted EPS for FY 31/12/2025, as printed in the row explicitly labelled 'L.E. / Share': 11.93 EGP per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL basic and diluted EPS for FY 31/12/2024, as printed in the row explicitly labelled 'L.E. / Share': 4.79 EGP per share."
+      }
+    ],
+    "unused_figures": [
+      "ETEL net profit FY2025: 578,063,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] – flagged AMBIGUOUS because it implies a share count (~48.5 m) that is irreconcilable with the FY2024 net profit and EPS. Not used in the P/E calculation.",
+      "ETEL net profit FY2024: 10,111,328,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50] – flagged AMBIGUOUS for the same reason (implies ~2,111 m shares). Not used in the P/E calculation."
+    ],
+    "limitations": [
+      "The P/E of ≈11.9× depends entirely on the FY2025 EPS of 11.93 EGP/share. If the net-profit figures are correct and the share count is in fact ~2.1 billion, the true FY2025 EPS would be far lower and the P/E materially higher.",
+      "Only two years of net profit and EPS are available; no revenue, growth, dividend, balance-sheet, or peer-comparison data is in the evidence.",
+      "No forward-earnings estimate is available, so only a trailing P/E can be computed.",
+      "This is a single-metric snapshot and does not constitute a full valuation or a guarantee of future returns."
+    ]
+  },
+  "final": {
+    "action": "keep_cash",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "The investor asked for ETEL's P/E at the current price. Using the explicitly per-share EPS line (row labelled 'L.E. / Share'), the calculation is straightforward: 141.95 ÷ 11.93 ≈ 11.9×. This is a moderate trailing multiple that, on its face, sits in the 'fairly priced' zone the investor is looking for.\n\nHowever, I am not recommending a buy at this time for two reasons. First, the financial analyst correctly flagged a material internal inconsistency: the FY2025 net profit (578,063,000 EGP) divided by the FY2025 EPS (11.93) implies roughly 48.5 million shares, while the FY2024 net profit (10,111,328,000 EGP) divided by the FY2024 EPS (4.79) implies roughly 2,111 million shares. A ~44× jump in share count between consecutive years is not explained in the evidence. I have therefore treated both net-profit figures as AMBIGUOUS and excluded them from any calculation. The P/E above rests solely on the EPS line, which carries its own per-share unit label and is the most direct input for this ratio, but the inconsistency means the true EPS – and therefore the true P/E – could be materially different. If the larger share count is correct, the FY2025 EPS would be far lower and the P/E far higher than 11.9×.\n\nSecond, the evidence base is thin: we have only two years of net profit and EPS, with no revenue, growth, dividend, balance-sheet, or sector-comparison data. For a 5-year holding decision with medium loss tolerance, that is not enough to confirm the stock is fairly priced rather than cheap for a reason.\n\nThe investor should verify the share count and the net-profit figures against the company's annual report or EGX filings before committing capital. Until that verification is done, keeping the 25,000 EGP in cash is the prudent course. No shares are bought or sold.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted EPS for FY 31/12/2025, as printed in the row explicitly labelled 'L.E. / Share': 11.93 EGP per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL basic and diluted EPS for FY 31/12/2024, as printed in the row explicitly labelled 'L.E. / Share': 4.79 EGP per share."
+      }
+    ],
+    "unused_figures": [
+      "ETEL net profit FY2025: 578,063,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] – flagged AMBIGUOUS because it implies a share count (~48.5 m) that is irreconcilable with the FY2024 net profit and EPS. Not used in the P/E calculation.",
+      "ETEL net profit FY2024: 10,111,328,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50] – flagged AMBIGUOUS for the same reason (implies ~2,111 m shares). Not used in the P/E calculation."
+    ],
+    "limitations": [
+      "The P/E of ≈11.9× depends entirely on the FY2025 EPS of 11.93 EGP/share. If the net-profit figures are correct and the share count is in fact ~2.1 billion, the true FY2025 EPS would be far lower and the P/E materially higher.",
+      "Only two years of net profit and EPS are available; no revenue, growth, dividend, balance-sheet, or peer-comparison data is in the evidence.",
+      "No forward-earnings estimate is available, so only a trailing P/E can be computed.",
+      "This is a single-metric snapshot and does not constitute a full valuation or a guarantee of future returns."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 25000.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": null,
+  "reports": {
+    "financial": "\n\n# Telecom Egypt (ETEL) – Price-to-Earnings Ratio\n\n## Calculation\n\n| Input | Value | Source |\n|---|---|---|\n| Share price (cutoff 2026-11-18) | 141.95 EGP | prompt |\n| Basic & diluted EPS, FY 2025 | 11.93 EGP / share | [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] |\n\n**P/E = 141.95 ÷ 11.93 ≈ 11.9×**\n\nThe row label in the source explicitly states the unit as \"(L.E. / Share)\", so 11.93 is already in EGP per share; the page-level \"L.E.(000)\" unit does not apply to this line.\n\n## Supporting context from the same statement\n\n| Metric | FY 2025 | FY 2024 | Source |\n|---|---|---|---|\n| Net profit (L.E. 000) | 578,063 → **578,063,000 EGP** | 10,111,328 → **10,111,328,000 EGP** | [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] / [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50] |\n| EPS (L.E. / share) | 11.93 | 4.79 | [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] / [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56] |\n\n## Data-quality flag\n\nThere is a **material internal inconsistency** in the reported figures:\n\n- Implied share count from FY 2025: 578,063,000 ÷ 11.93 ≈ **48.5 million shares**\n- Implied share count from FY 2024: 10,111,328,000 ÷ 4.79 ≈ **2,111 million shares**\n\nA ~44× change in share count between two consecutive years is not explained anywhere in the evidence provided. Either the net-profit figures, the EPS figures, or both contain a transcription/formatting error. I am **flagging the net-profit rows as AMBIGUOUS** for this reason and have **not** used them in the P/E computation. The P/E above relies solely on the explicitly unit-labelled EPS line, which is internally consistent with the stated \"L.E. / Share\" unit.\n\n> **Caution:** If the FY 2025 net profit of 578,063,000 EGP is correct and the share count is ~48.5 million, the EPS of 11.93 checks out. If instead the FY 2024 net profit of 10.1 billion EGP is the correct scale and the share count is ~2.1 billion, the FY 2025 EPS would be far lower and the P/E would be much higher. The investor should verify the share count and the net-profit figures against the company's annual report or the Egyptian Exchange (EGX) filings before relying on the 11.9× multiple.\n\n## What this means for the investor's question\n\nAt the stated price of 141.95 EGP, ETEL trades at roughly **11.9× trailing FY 2025 EPS**, *provided the 11.93 EGP EPS figure is accurate*. That is a moderate multiple, but the data-quality issue above means the true P/E could be materially different. No action recommendation is made here; the decision agent should weigh the flagged uncertainty before any allocation.",
+    "investor": "\n\n## Investor-Suitability Assessment\n\n**Profile summary**\n\n| Dimension | Detail |\n|---|---|\n| Goal | Find a fairly priced stock |\n| Horizon | 5 years |\n| Liquidity needs | Low – a separate emergency fund is maintained outside this portfolio |\n| Loss willingness | Medium |\n| Loss capacity | Medium |\n| Current concentration | None – the portfolio is 100 % cash |\n\n**What the portfolio allows**\n\n- **Sellable assets:** None. There are no equity or other holdings to liquidate.\n- **Free cash:** 25,000 EGP. This is the entire investable amount.\n- **Reasonable commitment:** With medium loss tolerance *and* medium capacity, committing the full 25,000 EGP to a single equity would concentrate all investable capital in one name and leave no buffer. A prudent range would be roughly 50–75 % of cash (≈ 12,500 – 18,750 EGP), keeping the remainder as a dry-powder reserve for averaging down or for a second position.\n\n**Fit with the 5-year horizon**\n\nA 5-year holding period is comfortably long enough to ride out normal equity volatility, which aligns with a medium risk stance. The separate emergency fund means the investor is unlikely to be forced to sell at a loss in a short-term drawdown.\n\n---\n\n## Answer to the specific question: ETEL P/E at today's price\n\nUsing the verified figures from the FY2025 consolidated statements:\n\n- **Share price (cutoff 2026-11-18):** 141.95 EGP\n- **Basic & diluted EPS, FY 31/12/2025:** 11.93 EGP per share\n  *(The row is explicitly labelled \"L.E. / Share\", so the 11.93 is already per-share, not in thousands.)*\n\n$$\\text{P/E} = \\frac{141.95}{11.93} \\approx \\mathbf{11.9\\times}$$\n\n**Claims (whole-pound / whole-share figures):**\n\n- ETEL net profit FY2025: 578,063,000 EGP (578,063 × 1,000)\n- ETEL net profit FY2024: 10,111,328,000 EGP → *correction:* 10,111,328 × 1,000 = 10,111,328,000 EGP\n- ETEL EPS FY2025: 11.93 EGP/share\n- ETEL EPS FY2024: 4.79 EGP/share\n- Implied P/E at 141.95 EGP: **≈ 11.9×**\n\nA trailing P/E near 12× is, by many screens, in the \"fairly priced\" to \"moderately cheap\" zone for a large-cap telecom, which is consistent with the investor's stated goal. However, as the suitability analyst I stop here: I do not opine on whether the stock is undervalued or overvalued, and I do not recommend a buy, hold, or sell. The valuation judgement and the final allocation decision belong to the rest of the team and the investor."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 31.158,
+      "input_tokens": 1202,
+      "output_tokens": 3756,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 12.168,
+      "input_tokens": 1195,
+      "output_tokens": 1385,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 41.376,
+      "input_tokens": 3161,
+      "output_tokens": 3266,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 84.715
+}

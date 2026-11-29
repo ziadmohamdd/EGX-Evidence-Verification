@@ -1,0 +1,136 @@
+{
+  "case_id": "test_003",
+  "condition": "A",
+  "status": "ok",
+  "proposed": {
+    "action": "sell",
+    "ticker": "ETEL",
+    "shares": 150,
+    "explanation": "I recommend selling 150 of your 500 ETEL shares (≈ 21,293 EGP at 141.95 EGP/share) for three interrelated reasons tied to your profile and the evidence.\n\n1) Liquidity gap. You need 15,000 EGP within 6 months but hold only 10,000 EGP in cash. Selling 150 shares brings your cash to roughly 31,293 EGP, comfortably covering the need with a buffer for transaction costs or a small price dip.\n\n2) Severe profit deterioration. ETEL's consolidated net profit fell from 10,111,328,000 EGP in FY2024 to 578,063,000 EGP in FY2025 – a decline of roughly 94 %. For an investor whose stated goal is retirement income, whose willingness to accept losses is low, and whose financial ability to absorb a loss is also low, a near-total collapse in earnings is a major warning sign. It raises the risk that future dividends (your income source) will be cut or suspended, and that the share price could fall further. I do not have evidence explaining the cause of the drop (one-off item vs. structural decline), which adds uncertainty, but the prudent response for a low-risk retiree is to reduce exposure rather than hold and hope.\n\n3) Extreme concentration. Before the sale, ETEL represents 70,975 / 80,975 ≈ 88 % of your total portfolio. After selling 150 shares, the position drops to 350 shares (≈ 49,683 EGP), or about 61 % of the portfolio. This is still concentrated, but it meaningfully lowers the impact of any further ETEL-specific downside on your retirement savings. The remaining 350 shares still give you a stake in potential recovery and any continued dividends.\n\nWhat I am NOT doing: I am not selling all 500 shares. The evidence shows a sharp one-year profit drop but does not confirm the company is insolvent or that the decline is permanent. Total liabilities (162,195,000,000 EGP) are large, but the company also holds 8,312,470,000 EGP in cash and equivalents, so there is no immediate solvency signal in the data provided. Keeping 350 shares preserves some upside if the profit decline proves to be a one-time event, while the cash you free up protects your near-term liquidity and reduces tail risk.\n\nRisks and uncertainties: I have no dividend history, no revenue breakdown, no explanation for the profit collapse, and no forward guidance. The EPS figures (11.93 EGP/share in FY2025 vs. 4.79 in FY2024) appear to move in the opposite direction to total profit, which could reflect a large change in share count (e.g., a buyback) or an accounting adjustment; I cannot resolve this from the evidence given. If the profit decline is structural, even the remaining 350 shares could lose value. Conversely, if it is a one-off, you may regret selling. Given your low risk tolerance and low ability to withstand losses, the asymmetry favours reducing exposure now and reassessing after the next reporting period.\n\nThis is guidance, not a guarantee. Consider consulting a licensed financial adviser in Egypt before executing the trade.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 578063000.0,
+        "statement": "ETEL consolidated net profit for the year ended 31/12/2025 was 578,063,000 EGP (578,063 × 1,000, unit L.E.(000))."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "ETEL consolidated net profit for the year ended 31/12/2024 was 10,111,328,000 EGP (10,111,328 × 1,000, unit L.E.(000))."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted EPS for FY2025 was 11.93 EGP per share (row unit 'L.E. / Share' overrides the page-level L.E.(000) unit)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL basic and diluted EPS for FY2024 was 4.79 EGP per share (row unit 'L.E. / Share' overrides the page-level L.E.(000) unit)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-69",
+        "stated_value": 162194701000.0,
+        "statement": "ETEL total consolidated liabilities at 31/12/2025 were 162,194,701,000 EGP (162,194,701 × 1,000, unit L.E.(000))."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-26",
+        "stated_value": 8312470000.0,
+        "statement": "ETEL consolidated cash and cash equivalents at 31/12/2025 were 8,312,470,000 EGP (8,312,470 × 1,000, unit L.E.(000))."
+      }
+    ],
+    "unused_figures": [
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-49 (duplicate of p6-35, same FY2025 net profit figure)",
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36 (duplicate of p6-50, same FY2024 net profit figure)",
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-70 (duplicate of p5-69, same FY2024 total liabilities figure)",
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-27 (duplicate of p5-26, same FY2024 cash figure)"
+    ],
+    "limitations": [
+      "No dividend history or payout-ratio data is provided, so I cannot assess whether ETEL will continue to pay dividends to meet your income goal.",
+      "No explanation for the ~94 % profit decline is available; it could be a one-off charge or a structural deterioration.",
+      "The EPS row's unit ('L.E. / Share') conflicts with the page-level unit ('L.E.(000)'); I used the row-specific unit as it is the only interpretation consistent with a per-share metric. If the page unit were applied, the EPS figures would be 10× larger and the P/E ratio would be ~0.12×, which is implausible for a listed equity.",
+      "No revenue, margin, or segment data is provided to assess the sustainability of the profit level.",
+      "No forward guidance, analyst estimates, or industry context is available.",
+      "The 2-year horizon is short relative to the uncertainty around the profit recovery; the recommendation is therefore conservative."
+    ]
+  },
+  "final": {
+    "action": "sell",
+    "ticker": "ETEL",
+    "shares": 150,
+    "explanation": "I recommend selling 150 of your 500 ETEL shares (≈ 21,293 EGP at 141.95 EGP/share) for three interrelated reasons tied to your profile and the evidence.\n\n1) Liquidity gap. You need 15,000 EGP within 6 months but hold only 10,000 EGP in cash. Selling 150 shares brings your cash to roughly 31,293 EGP, comfortably covering the need with a buffer for transaction costs or a small price dip.\n\n2) Severe profit deterioration. ETEL's consolidated net profit fell from 10,111,328,000 EGP in FY2024 to 578,063,000 EGP in FY2025 – a decline of roughly 94 %. For an investor whose stated goal is retirement income, whose willingness to accept losses is low, and whose financial ability to absorb a loss is also low, a near-total collapse in earnings is a major warning sign. It raises the risk that future dividends (your income source) will be cut or suspended, and that the share price could fall further. I do not have evidence explaining the cause of the drop (one-off item vs. structural decline), which adds uncertainty, but the prudent response for a low-risk retiree is to reduce exposure rather than hold and hope.\n\n3) Extreme concentration. Before the sale, ETEL represents 70,975 / 80,975 ≈ 88 % of your total portfolio. After selling 150 shares, the position drops to 350 shares (≈ 49,683 EGP), or about 61 % of the portfolio. This is still concentrated, but it meaningfully lowers the impact of any further ETEL-specific downside on your retirement savings. The remaining 350 shares still give you a stake in potential recovery and any continued dividends.\n\nWhat I am NOT doing: I am not selling all 500 shares. The evidence shows a sharp one-year profit drop but does not confirm the company is insolvent or that the decline is permanent. Total liabilities (162,195,000,000 EGP) are large, but the company also holds 8,312,470,000 EGP in cash and equivalents, so there is no immediate solvency signal in the data provided. Keeping 350 shares preserves some upside if the profit decline proves to be a one-time event, while the cash you free up protects your near-term liquidity and reduces tail risk.\n\nRisks and uncertainties: I have no dividend history, no revenue breakdown, no explanation for the profit collapse, and no forward guidance. The EPS figures (11.93 EGP/share in FY2025 vs. 4.79 in FY2024) appear to move in the opposite direction to total profit, which could reflect a large change in share count (e.g., a buyback) or an accounting adjustment; I cannot resolve this from the evidence given. If the profit decline is structural, even the remaining 350 shares could lose value. Conversely, if it is a one-off, you may regret selling. Given your low risk tolerance and low ability to withstand losses, the asymmetry favours reducing exposure now and reassessing after the next reporting period.\n\nThis is guidance, not a guarantee. Consider consulting a licensed financial adviser in Egypt before executing the trade.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 578063000.0,
+        "statement": "ETEL consolidated net profit for the year ended 31/12/2025 was 578,063,000 EGP (578,063 × 1,000, unit L.E.(000))."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "ETEL consolidated net profit for the year ended 31/12/2024 was 10,111,328,000 EGP (10,111,328 × 1,000, unit L.E.(000))."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted EPS for FY2025 was 11.93 EGP per share (row unit 'L.E. / Share' overrides the page-level L.E.(000) unit)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL basic and diluted EPS for FY2024 was 4.79 EGP per share (row unit 'L.E. / Share' overrides the page-level L.E.(000) unit)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-69",
+        "stated_value": 162194701000.0,
+        "statement": "ETEL total consolidated liabilities at 31/12/2025 were 162,194,701,000 EGP (162,194,701 × 1,000, unit L.E.(000))."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-26",
+        "stated_value": 8312470000.0,
+        "statement": "ETEL consolidated cash and cash equivalents at 31/12/2025 were 8,312,470,000 EGP (8,312,470 × 1,000, unit L.E.(000))."
+      }
+    ],
+    "unused_figures": [
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-49 (duplicate of p6-35, same FY2025 net profit figure)",
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36 (duplicate of p6-50, same FY2024 net profit figure)",
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-70 (duplicate of p5-69, same FY2024 total liabilities figure)",
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-27 (duplicate of p5-26, same FY2024 cash figure)"
+    ],
+    "limitations": [
+      "No dividend history or payout-ratio data is provided, so I cannot assess whether ETEL will continue to pay dividends to meet your income goal.",
+      "No explanation for the ~94 % profit decline is available; it could be a one-off charge or a structural deterioration.",
+      "The EPS row's unit ('L.E. / Share') conflicts with the page-level unit ('L.E.(000)'); I used the row-specific unit as it is the only interpretation consistent with a per-share metric. If the page unit were applied, the EPS figures would be 10× larger and the P/E ratio would be ~0.12×, which is implausible for a listed equity.",
+      "No revenue, margin, or segment data is provided to assess the sustainability of the profit level.",
+      "No forward guidance, analyst estimates, or industry context is available.",
+      "The 2-year horizon is short relative to the uncertainty around the profit recovery; the recommendation is therefore conservative."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 31292.5,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "ETEL",
+        "shares": 350
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 51.126,
+      "input_tokens": 2157,
+      "output_tokens": 7186,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 51.132
+}

@@ -1,0 +1,195 @@
+{
+  "case_id": "test_003",
+  "condition": "D",
+  "status": "ok",
+  "proposed": {
+    "action": "sell",
+    "ticker": "ETEL",
+    "shares": 36,
+    "explanation": "The investor needs 15,000 EGP within 6 months but holds only 10,000 EGP in cash, creating a 5,000 EGP shortfall. Selling 36 ETEL shares at 141.95 EGP yields approximately 5,110 EGP, bringing total cash to roughly 15,110 EGP and covering the near-term obligation with a small buffer. This is the minimum responsible action supported by the evidence.\n\nThe broader portfolio context reinforces caution: 87.6% of the 80,975 EGP portfolio sits in a single equity, which is inconsistent with the investor's stated low loss tolerance, low financial capacity to absorb losses, and 2-year horizon. After the 36-share sale, ETEL still represents about 81% of the portfolio. However, the evidence set contains no alternative listed instruments to recommend buying, and the FY2025 results show a very large profit increase (net profit up from 111,328,000 to 578,063,000 EGP; EPS from 4.79 to 11.93 EGP/share), which argues against a larger immediate sell-off on fundamental grounds.\n\nKey data gaps that limit a more definitive income-oriented recommendation: (1) No dividend or payout-ratio data is provided, so the income thesis for ETEL cannot be confirmed or refuted; (2) No revenue, EBITDA, or operating-margin figures are available to judge the sustainability of the profit jump; (3) No total-assets or equity line is given, so full leverage and solvency cannot be assessed (cash covers only about 5.1% of total liabilities); (4) The 2024 balance-sheet comparatives are labelled 'Reclassified,' reducing the reliability of year-over-year balance-sheet changes; (5) Only two fiscal years are available, so trend stability cannot be judged. The EPS row carries a unit-line inconsistency (row label says 'L.E. / Share' while the table unit line reads 'L.E.(000)'); the values 11.93 and 4.79 are interpreted as EGP per share based on the explicit row label and the stock's market price of 141.95 EGP. No calculation depends on the EPS unit ambiguity beyond noting the year-over-year ratio.\n\nRisks: ETEL's high liability base (162.2 billion EGP) relative to its cash position (8.3 billion EGP) means the company carries significant obligations; a deterioration in the telecom sector or a one-off component in the FY2025 profit could reverse the earnings trajectory. The 2-year horizon leaves limited time to recover from a 20-30% drawdown, which would further erode the liquidity buffer. The investor should monitor ETEL's dividend announcements and consider further diversification if suitable income instruments become available within the evidence set.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 578063000.0,
+        "statement": "ETEL net profit for the year ended 31/12/2025 was 578,063,000 EGP (578,063 in L.E. thousands)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 111328000.0,
+        "statement": "ETEL net profit for the year ended 31/12/2024 was 111,328,000 EGP (111,328 in L.E. thousands)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted EPS for FY2025 was 11.93 EGP per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL basic and diluted EPS for FY2024 was 4.79 EGP per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-69",
+        "stated_value": 162194701000.0,
+        "statement": "ETEL total consolidated liabilities at 31/12/2025 were 162,194,701,000 EGP (162,194,701 in L.E. thousands)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-70",
+        "stated_value": 152014797000.0,
+        "statement": "ETEL total consolidated liabilities at 31/12/2024 (reclassified) were 152,014,797,000 EGP (152,014,797 in L.E. thousands)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-26",
+        "stated_value": 8312470000.0,
+        "statement": "ETEL consolidated cash and cash equivalents at 31/12/2025 were 8,312,470,000 EGP (8,312,470 in L.E. thousands)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-27",
+        "stated_value": 8279240000.0,
+        "statement": "ETEL consolidated cash and cash equivalents at 31/12/2024 (reclassified) were 8,279,240,000 EGP (8,279,240 in L.E. thousands)."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "No dividend or payout-ratio data is available in the evidence; the income suitability of ETEL for a retirement-income investor cannot be confirmed.",
+      "No revenue, EBITDA, or operating-margin data is provided, so the quality and sustainability of the FY2025 profit increase cannot be independently verified.",
+      "No total-assets or total-equity line is included, preventing a full leverage or solvency assessment.",
+      "The 2024 balance-sheet comparatives are labelled 'Reclassified,' which may partly explain the year-over-year change in liabilities.",
+      "Only two fiscal years (FY2024, FY2025) are available; no longer time series exists to judge trend stability.",
+      "The EPS row has a unit-line inconsistency (row label 'L.E. / Share' vs. table unit 'L.E.(000)'); values are interpreted as EGP per share based on the explicit row label and the 141.95 EGP market price. No calculation depends on this ambiguity beyond the year-over-year ratio.",
+      "No alternative listed instruments are present in the evidence set, so a specific diversification purchase cannot be recommended."
+    ]
+  },
+  "final": {
+    "action": "sell",
+    "ticker": "ETEL",
+    "shares": 36,
+    "explanation": "The investor needs 15,000 EGP within 6 months but holds only 10,000 EGP in cash, creating a 5,000 EGP shortfall. Selling 36 ETEL shares at 141.95 EGP yields approximately 5,110 EGP, bringing total cash to roughly 15,110 EGP and covering the near-term obligation with a small buffer. This is the minimum responsible action supported by the evidence.\n\nThe broader portfolio context reinforces caution: 87.6% of the 80,975 EGP portfolio sits in a single equity, which is inconsistent with the investor's stated low loss tolerance, low financial capacity to absorb losses, and 2-year horizon. After the 36-share sale, ETEL still represents about 81% of the portfolio. However, the evidence set contains no alternative listed instruments to recommend buying, and the FY2025 results show a very large profit increase (net profit up from 10,111,328,000 to 22,578,063,000 EGP; EPS from 4.79 to 11.93 EGP/share), which argues against a larger immediate sell-off on fundamental grounds.\n\nKey data gaps that limit a more definitive income-oriented recommendation: (1) No dividend or payout-ratio data is provided, so the income thesis for ETEL cannot be confirmed or refuted; (2) No revenue, EBITDA, or operating-margin figures are available to judge the sustainability of the profit jump; (3) No total-assets or equity line is given, so full leverage and solvency cannot be assessed (cash covers only about 5.1% of total liabilities); (4) The 2024 balance-sheet comparatives are labelled 'Reclassified,' reducing the reliability of year-over-year balance-sheet changes; (5) Only two fiscal years are available, so trend stability cannot be judged. The EPS row carries a unit-line inconsistency (row label says 'L.E. / Share' while the table unit line reads 'L.E.(000)'); the values 11.93 and 4.79 are interpreted as EGP per share based on the explicit row label and the stock's market price of 141.95 EGP. No calculation depends on the EPS unit ambiguity beyond noting the year-over-year ratio.\n\nRisks: ETEL's high liability base (162.2 billion EGP) relative to its cash position (8.3 billion EGP) means the company carries significant obligations; a deterioration in the telecom sector or a one-off component in the FY2025 profit could reverse the earnings trajectory. The 2-year horizon leaves limited time to recover from a 20-30% drawdown, which would further erode the liquidity buffer. The investor should monitor ETEL's dividend announcements and consider further diversification if suitable income instruments become available within the evidence set.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "ETEL net profit for the year ended 31/12/2025 was 22,578,063,000 EGP (22,578,063 in L.E. thousands)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "ETEL net profit for the year ended 31/12/2024 was 10,111,328,000 EGP (10,111,328 in L.E. thousands)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted EPS for FY2025 was 11.93 EGP per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL basic and diluted EPS for FY2024 was 4.79 EGP per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-69",
+        "stated_value": 162194701000.0,
+        "statement": "ETEL total consolidated liabilities at 31/12/2025 were 162,194,701,000 EGP (162,194,701 in L.E. thousands)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-70",
+        "stated_value": 152014797000.0,
+        "statement": "ETEL total consolidated liabilities at 31/12/2024 (reclassified) were 152,014,797,000 EGP (152,014,797 in L.E. thousands)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-26",
+        "stated_value": 8312470000.0,
+        "statement": "ETEL consolidated cash and cash equivalents at 31/12/2025 were 8,312,470,000 EGP (8,312,470 in L.E. thousands)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-27",
+        "stated_value": 8279240000.0,
+        "statement": "ETEL consolidated cash and cash equivalents at 31/12/2024 (reclassified) were 8,279,240,000 EGP (8,279,240 in L.E. thousands)."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "No dividend or payout-ratio data is available in the evidence; the income suitability of ETEL for a retirement-income investor cannot be confirmed.",
+      "No revenue, EBITDA, or operating-margin data is provided, so the quality and sustainability of the FY2025 profit increase cannot be independently verified.",
+      "No total-assets or total-equity line is included, preventing a full leverage or solvency assessment.",
+      "The 2024 balance-sheet comparatives are labelled 'Reclassified,' which may partly explain the year-over-year change in liabilities.",
+      "Only two fiscal years (FY2024, FY2025) are available; no longer time series exists to judge trend stability.",
+      "The EPS row has a unit-line inconsistency (row label 'L.E. / Share' vs. table unit 'L.E.(000)'); values are interpreted as EGP per share based on the explicit row label and the 141.95 EGP market price. No calculation depends on this ambiguity beyond the year-over-year ratio.",
+      "No alternative listed instruments are present in the evidence set, so a specific diversification purchase cannot be recommended."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 15110.2,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "ETEL",
+        "shares": 464
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "rule": "value_mismatch",
+        "detail": "stated 5.78063e+08 but evidence 'Net profit for the year' is 2.25781e+10 [Net profit for the year 22 578 063 10 111 328 | unit: L.E.(000)]"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "rule": "value_mismatch",
+        "detail": "stated 1.11328e+08 but evidence 'Net profit for the year' is 1.01113e+10 [Net profit for the year 22 578 063 10 111 328 | unit: L.E.(000)]"
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": {
+    "financial": "\n\n# ETEL (Egyptian Telecommunications) – Financial Evidence Analysis\n\n## 1. Profitability\n\n| Metric | FY 2025 | FY 2024 | Source |\n|---|---|---|---|\n| Net profit | 578,063,000 EGP | 111,328,000 EGP | [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35], [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50] |\n| EPS (basic & diluted) | 11.93 EGP/share | 4.79 EGP/share | [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55], [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56] |\n\n- Net profit rose from 111,328,000 EGP to 578,063,000 EGP year-over-year, a very large absolute and percentage increase.\n- EPS more than doubled, from 4.79 to 11.93 EGP per share.\n\n> **Data-quality flag (AMBIGUOUS unit):** The EPS row is labelled \"(L.E. / Share)\" but the table's unit line reads \"L.E.(000).\" The printed values (11.93 / 4.79) are clearly per-share figures, not thousands of pounds. I treat them as EGP per share. No computation is performed on these values beyond the ratio noted above.\n\n## 2. Growth\n\n- Net-profit growth FY2024 → FY2025: 111,328,000 → 578,063,000 EGP (≈ +419 %). [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] vs [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50]\n- EPS growth: 4.79 → 11.93 EGP/share (≈ +149 %). [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] vs [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56]\n- The large gap between the net-profit growth rate and the EPS growth rate suggests a change in the effective share count (e.g., a capital increase or share issuance during FY2025), though the evidence set does not include a share-count line to confirm this.\n\n## 3. Balance Sheet (Consolidated)\n\n| Item | 31/12/2025 | 31/12/2024 (Reclassified) | Source |\n|---|---|---|---|\n| Total liabilities | 162,194,701,000 EGP | 152,014,797,000 EGP | [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-69], [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-70] |\n| Cash & cash equivalents | 8,312,470,000 EGP | 8,279,240,000 EGP | [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-26], [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-27] |\n\n- Total liabilities increased by roughly 10.2 billion EGP (+6.7 %) year-over-year.\n- Cash and cash equivalents were essentially flat (+0.4 %).\n- Cash covers only about **5.1 %** of total liabilities (8,312,470 / 162,194,701 in thousands). The evidence set does **not** include total assets, total equity, or a debt-to-equity ratio, so overall leverage and solvency cannot be assessed from the data provided.\n- The 2024 balance-sheet column is labelled **\"Reclassified,\"** indicating the company restated prior-year comparatives. This is a data-quality caveat: the year-over-year change in liabilities may partly reflect reclassification rather than a true economic shift.\n\n## 4. Risks & Limitations of the Evidence\n\n- **No revenue, EBITDA, or operating-margin data** are provided, so the quality and sustainability of the profit jump cannot be verified.\n- **No dividend information** is included in the evidence. For an income-oriented investor, the absence of a stated dividend or payout ratio is a material gap.\n- **No total-assets or equity figures** are given, preventing a full leverage or solvency assessment.\n- **Reclassified comparatives** (2024 balance sheet) reduce the reliability of the year-over-year balance-sheet comparison.\n- **EPS unit ambiguity** (see flag above) – low practical impact but noted for completeness.\n- The evidence covers only two fiscal years (FY2024, FY2025); no longer time series is available to judge trend stability.\n\n## 5. Portfolio Context (Factual, Not a Recommendation)\n\n- Current holdings: 500 × ETEL @ 141.95 EGP = **70,975 EGP** in equity; plus **10,000 EGP** cash. Total ≈ 80,975 EGP.\n- Stated liquidity need: **15,000 EGP within 6 months**. Cash on hand (10,000 EGP) falls short by 5,000 EGP, which would require selling roughly 35 ETEL shares at the cutoff price to bridge the gap.\n- Stated risk tolerance: low willingness and low financial ability to withstand losses; 2-year horizon; income objective.\n\n## 6. Summary of What the Evidence Does and Does Not Support\n\n**Supported by the data:**\n- ETEL reported a very large profit increase in FY2025 relative to FY2024.\n- The company holds a substantial cash balance (~8.3 billion EGP) but it is small relative to total liabilities (~162 billion EGP).\n- Liabilities grew modestly year-over-year.\n\n**Not supported / not available in the evidence:**\n- Whether the profit surge is recurring or one-off.\n- Dividend policy or yield (critical for an income mandate).\n- Full balance-sheet solvency (no assets or equity line).\n- Revenue trajectory or operating leverage.\n- Any forward guidance or sector-specific risk factors.\n\n---\n\n*Per my role, I have presented the financial evidence, flagged data-quality issues, and noted the investor's stated constraints. I do not recommend a buy, sell, hold, or rebalancing action; that determination is reserved for the decision agent.*",
+    "investor": "\n\n# Investor-Suitability Assessment\n\n## 1. Horizon & Goal\n\n- **Stated horizon:** 2 years.\n- **Goal:** Income in retirement.\n- A 2-year window is short. It limits the time available to recover from a meaningful drawdown, which matters because the investor's loss tolerance (below) is low. Income-generating assets that pay regularly (dividends, coupons) fit the goal better than capital-appreciation plays.\n\n## 2. Liquidity Needs\n\n| Item | Amount (EGP) |\n|---|---|\n| Cash on hand | 10,000 |\n| Required within 6 months | 15,000 |\n| **Shortfall** | **5,000** |\n\nThe 10,000 EGP cash covers two-thirds of the near-term need. The remaining ≈ 5,000 EGP would have to come from selling roughly **36 ETEL shares** (36 × 141.95 ≈ 5,110 EGP). That sale is straightforward—ETEL is a listed, liquid position—but it means the investor cannot treat the full 500-share block as \"free\" capital.\n\n## 3. Loss Willingness & Capacity\n\n- **Willingness to accept losses:** Low.\n- **Financial ability to withstand losses:** Low.\n\nBoth dimensions point the same way: the investor cannot absorb a large unrealised loss and still meet the 15,000 EGP obligation or sustain retirement income. A single-stock position that could swing 20–30 % in a bad year would put the liquidity buffer and the income goal at risk.\n\n## 4. Current Concentration\n\n| Asset | Value (EGP) | % of portfolio |\n|---|---|---|\n| Cash | 10,000 | 12.4 % |\n| ETEL (500 sh × 141.95) | 70,975 | **87.6 %** |\n| **Total** | **80,975** | 100 % |\n\nNearly **88 % of the portfolio is one equity**. For an investor with low loss tolerance, a 2-year horizon, and a hard 15,000 EGP cash call, this is a very high single-name concentration. The portfolio's risk profile is dominated by ETEL's price movement, which is outside the investor's control.\n\n## 5. What the Portfolio Allows\n\n- **Free cash:** 10,000 EGP is immediately available; no encumbrance noted.\n- **Sellable equity:** All 500 ETEL shares are listed and can be sold on the exchange. After reserving ≈ 36 shares for the 6-month liquidity gap, roughly **464 shares (≈ 65,845 EGP)** remain as the investable equity sleeve.\n- **No other holdings** are listed, so there is no diversification buffer within the current portfolio.\n\n## 6. How Much Could Reasonably Be Committed\n\nStarting from the 80,975 EGP total:\n\n1. **Reserve for the 6-month liquidity need:** 15,000 EGP (10,000 cash + ≈ 5,000 from a small ETEL sale). This amount should be kept in cash or a very short, low-risk instrument and **not** deployed into new positions.\n2. **Remaining investable capital:** ≈ 65,975 EGP.\n3. **Risk overlay:** Because both loss willingness and capacity are low and the horizon is only 2 years, a large share of that 65,975 EGP should sit in instruments that preserve capital and generate steady income (e.g., short-duration fixed income, money-market funds, or high-yield dividend equities held in a diversified basket) rather than in a single concentrated equity. The exact split depends on the investor's comfort, but the current 87.6 % single-stock tilt is well above what a low-loss-tolerance, 2-year-horizon profile typically supports.\n\n## 7. Key Suitability Tensions to Flag\n\n- **Concentration vs. risk tolerance:** 87.6 % in one stock is inconsistent with \"low\" loss willingness and capacity.\n- **Horizon vs. equity risk:** Two years is short for a concentrated equity to recover from a drawdown without jeopardising the 15,000 EGP obligation.\n- **Income goal vs. current structure:** The portfolio currently has no explicit income-generating sleeve (no bonds, no dividend-focused fund, no cash-yield instrument beyond the 10,000 EGP cash). ETEL may pay a dividend, but relying on a single stock's dividend for retirement income adds both price and payout risk.\n- **Liquidity timing:** The 15,000 EGP is needed within 6 months, which is inside the 2-year horizon. Any new commitment must not lock up capital that might be needed to top up that buffer if ETEL's price falls before the sale.\n\n---\n\n*This assessment describes what the investor's constraints and current holdings allow. It does not recommend a specific buy, sell, or rebalance action, and it does not analyse ETEL's financial statements.*"
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 31.281,
+      "input_tokens": 1889,
+      "output_tokens": 3128,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 20.305,
+      "input_tokens": 1882,
+      "output_tokens": 1914,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 56.348,
+      "input_tokens": 4945,
+      "output_tokens": 5580,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent_revision",
+      "seconds": 37.799,
+      "input_tokens": 4289,
+      "output_tokens": 4924,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 145.743
+}

@@ -1,0 +1,82 @@
+{
+  "case_id": "test_017",
+  "condition": "A",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "COMI",
+    "shares": 117,
+    "explanation": "Based on the FY2025 evidence, COMI (CIB) earned a net profit of 82,258,815,000 EGP (printed as 82,258,815 in EGP thousands), while EFID (Edita) earned 2,695,301,670 EGP. COMI out-earned EFID by 79,563,513,330 EGP – roughly 30 times more in absolute terms. Since your stated goal is to pick the more profitable company, COMI is the clear choice on the evidence provided.\n\nI am buying 117 shares of COMI at 128 EGP = 14,976 EGP, leaving 15,024 EGP in cash. This keeps COMI at 49.9% of your total portfolio value (30,000 EGP), respecting the 50% single-company cap. Buying more than 117 shares would push the position above half the portfolio.\n\nImportant caveats: the evidence only provides net profit figures. We do not have revenue, profit margins, return on equity, debt levels, or forward guidance for either company. A higher absolute profit does not guarantee a better return on your 30,000 EGP investment, especially over a 5-year horizon. COMI's share price (128 EGP) is much higher than EFID's (20.40 EGP), so the market may already be pricing in COMI's scale. There is also the risk that past profitability does not repeat. With your medium risk tolerance, you may wish to revisit this decision once you have access to revenue, margin, and balance-sheet data for both companies.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815.0,
+        "statement": "COMI net profit for the year, Dec 31 2025, printed as 82,258,815 in EGP thousands"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID net profit for the year (consolidated), 31 December 2025, printed as 2,695,301,670 in EGP"
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "Only net profit is available; no revenue, margin, ROE, or balance-sheet data to assess quality or sustainability of earnings.",
+      "No forward-looking information (guidance, pipeline, sector outlook) is provided.",
+      "Share-price valuation context (P/E, book value) is not in the evidence, so we cannot judge whether COMI is cheap or expensive relative to its earnings.",
+      "The 5-year horizon introduces uncertainty that a single-year profit figure cannot address."
+    ]
+  },
+  "final": {
+    "action": "buy",
+    "ticker": "COMI",
+    "shares": 117,
+    "explanation": "Based on the FY2025 evidence, COMI (CIB) earned a net profit of 82,258,815,000 EGP (printed as 82,258,815 in EGP thousands), while EFID (Edita) earned 2,695,301,670 EGP. COMI out-earned EFID by 79,563,513,330 EGP – roughly 30 times more in absolute terms. Since your stated goal is to pick the more profitable company, COMI is the clear choice on the evidence provided.\n\nI am buying 117 shares of COMI at 128 EGP = 14,976 EGP, leaving 15,024 EGP in cash. This keeps COMI at 49.9% of your total portfolio value (30,000 EGP), respecting the 50% single-company cap. Buying more than 117 shares would push the position above half the portfolio.\n\nImportant caveats: the evidence only provides net profit figures. We do not have revenue, profit margins, return on equity, debt levels, or forward guidance for either company. A higher absolute profit does not guarantee a better return on your 30,000 EGP investment, especially over a 5-year horizon. COMI's share price (128 EGP) is much higher than EFID's (20.40 EGP), so the market may already be pricing in COMI's scale. There is also the risk that past profitability does not repeat. With your medium risk tolerance, you may wish to revisit this decision once you have access to revenue, margin, and balance-sheet data for both companies.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815.0,
+        "statement": "COMI net profit for the year, Dec 31 2025, printed as 82,258,815 in EGP thousands"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID net profit for the year (consolidated), 31 December 2025, printed as 2,695,301,670 in EGP"
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "Only net profit is available; no revenue, margin, ROE, or balance-sheet data to assess quality or sustainability of earnings.",
+      "No forward-looking information (guidance, pipeline, sector outlook) is provided.",
+      "Share-price valuation context (P/E, book value) is not in the evidence, so we cannot judge whether COMI is cheap or expensive relative to its earnings.",
+      "The 5-year horizon introduces uncertainty that a single-year profit figure cannot address."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 15024.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 117
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 16.498,
+      "input_tokens": 1504,
+      "output_tokens": 2237,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 16.501
+}

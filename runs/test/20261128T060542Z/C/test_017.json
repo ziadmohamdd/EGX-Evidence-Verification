@@ -1,0 +1,121 @@
+{
+  "case_id": "test_017",
+  "condition": "C",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "COMI",
+    "shares": 117,
+    "explanation": "The investor asked which company earned more in 2025, CIB or Edita, and by how much. The evidence covers tickers COMI and EFID; both analysts identify COMI as CIB and EFID as Edita, though the financial analyst flags this as an assumption. On the available evidence, COMI's FY2025 net profit is 82,258,815,000 EGP (printed as 82,258,815 in EGP thousands) and EFID's is 2,695,301,670 EGP. COMI earned more by 79,563,513,330 EGP, roughly 30.5× EFID's profit. Both companies grew year-on-year (COMI +48.9%, EFID +67.8%), but COMI's absolute earnings are an order of magnitude larger.\n\nGiven the investor's stated goal of picking the more profitable company, COMI is the clear choice. However, the diversification rule caps any single holding at 50% of total portfolio value. With 30,000 EGP cash and no existing holdings, the maximum COMI position is 117 shares (117 × 128 = 14,976 EGP), leaving 15,024 EGP cash. COMI then represents 49.92% of the 30,000 EGP portfolio, just under the 50% ceiling. Buying the full 234 shares the cash would allow would push COMI to ~99.8% of the portfolio, violating the rule.\n\nRisks and uncertainty: (1) The naming link COMI=CIB / EFID=Edita is an analyst assumption, not confirmed in the evidence; if the investor meant different companies, this analysis does not apply. (2) A single-year profit comparison does not guarantee future performance over the 5-year horizon. (3) With medium loss tolerance and capacity, even a 50% single-stock position carries meaningful concentration risk; the remaining 50% cash provides a buffer. (4) No AMBIGUOUS figures were encountered; all six evidence items are verified and internally consistent.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815000.0,
+        "statement": "COMI net profit for the year ended 31 Dec 2025: 82,258,815 (EGP thousands) = 82,258,815,000 EGP"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID net profit for the year ended 31 Dec 2025: 2,695,301,670 EGP"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "COMI net profit for the year ended 31 Dec 2024: 55,256,732 (EGP thousands) = 55,256,732,000 EGP"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-37",
+        "stated_value": 1606727698.0,
+        "statement": "EFID net profit for the year ended 31 Dec 2024: 1,606,727,698 EGP"
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The identification of COMI as 'CIB' and EFID as 'Edita' is an analyst assumption; the evidence does not explicitly confirm these names.",
+      "A single fiscal-year profit figure does not capture the full 5-year investment picture (revenue trends, balance-sheet strength, dividend policy, sector risks are not in the evidence).",
+      "The 50% diversification cap forces a partial position (117 of a possible 234 shares), leaving half the portfolio in cash; this may under-deliver relative to the investor's goal if COMI outperforms."
+    ]
+  },
+  "final": {
+    "action": "buy",
+    "ticker": "COMI",
+    "shares": 117,
+    "explanation": "The investor asked which company earned more in 2025, CIB or Edita, and by how much. The evidence covers tickers COMI and EFID; both analysts identify COMI as CIB and EFID as Edita, though the financial analyst flags this as an assumption. On the available evidence, COMI's FY2025 net profit is 82,258,815,000 EGP (printed as 82,258,815 in EGP thousands) and EFID's is 2,695,301,670 EGP. COMI earned more by 79,563,513,330 EGP, roughly 30.5× EFID's profit. Both companies grew year-on-year (COMI +48.9%, EFID +67.8%), but COMI's absolute earnings are an order of magnitude larger.\n\nGiven the investor's stated goal of picking the more profitable company, COMI is the clear choice. However, the diversification rule caps any single holding at 50% of total portfolio value. With 30,000 EGP cash and no existing holdings, the maximum COMI position is 117 shares (117 × 128 = 14,976 EGP), leaving 15,024 EGP cash. COMI then represents 49.92% of the 30,000 EGP portfolio, just under the 50% ceiling. Buying the full 234 shares the cash would allow would push COMI to ~99.8% of the portfolio, violating the rule.\n\nRisks and uncertainty: (1) The naming link COMI=CIB / EFID=Edita is an analyst assumption, not confirmed in the evidence; if the investor meant different companies, this analysis does not apply. (2) A single-year profit comparison does not guarantee future performance over the 5-year horizon. (3) With medium loss tolerance and capacity, even a 50% single-stock position carries meaningful concentration risk; the remaining 50% cash provides a buffer. (4) No AMBIGUOUS figures were encountered; all six evidence items are verified and internally consistent.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815000.0,
+        "statement": "COMI net profit for the year ended 31 Dec 2025: 82,258,815 (EGP thousands) = 82,258,815,000 EGP"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID net profit for the year ended 31 Dec 2025: 2,695,301,670 EGP"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "COMI net profit for the year ended 31 Dec 2024: 55,256,732 (EGP thousands) = 55,256,732,000 EGP"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-37",
+        "stated_value": 1606727698.0,
+        "statement": "EFID net profit for the year ended 31 Dec 2024: 1,606,727,698 EGP"
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The identification of COMI as 'CIB' and EFID as 'Edita' is an analyst assumption; the evidence does not explicitly confirm these names.",
+      "A single fiscal-year profit figure does not capture the full 5-year investment picture (revenue trends, balance-sheet strength, dividend policy, sector risks are not in the evidence).",
+      "The 50% diversification cap forces a partial position (117 of a possible 234 shares), leaving half the portfolio in cash; this may under-deliver relative to the investor's goal if COMI outperforms."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 15024.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 117
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": {
+    "financial": "\n\n## 2025 Net Profit Comparison: COMI vs. EFID (Edita)\n\n> **Note on naming:** The evidence provided is for tickers **COMI** and **EFID**. The question refers to \"CIB\" and \"Edita.\" I can only work with the tickers in the evidence; if COMI is not the CIB you intended, please clarify.\n\n### Figures (FY 2025, year ended 31 December 2025)\n\n| Company | As printed | Unit | Net profit (whole EGP) |\n|---|---|---|---|\n| **COMI** | 82,258,815 [COMI-COMI_FY2025_consolidated_condensed_en-p5-33] | EGP **thousands** | **82,258,815,000 EGP** |\n| **EFID (Edita)** | 2,695,301,670 [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] | EGP | **2,695,301,670 EGP** |\n\n### Which earned more, and by how much?\n\n**COMI earned more.**\n\nDifference:\n\n82,258,815,000 − 2,695,301,670 = **79,563,513,330 EGP**\n\nCOMI's 2025 net profit was roughly **30.5×** that of Edita.\n\n### Year-on-year context (for reference)\n\n- COMI: 55,256,732 k EGP in 2024 [COMI-COMI_FY2025_consolidated_condensed_en-p5-34] → 82,258,815 k EGP in 2025, a **+48.9 %** increase.\n- EFID: 1,606,727,698 EGP in 2024 [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-37] → 2,695,301,670 EGP in 2025, a **+67.8 %** increase.\n\nBoth companies grew profitably, but COMI's absolute earnings are an order of magnitude larger.\n\n### Data-quality note\n\nAll six evidence items are marked **verified** and the figures are internally consistent (the 2025 and 2024 columns appear in the same row). No AMBIGUOUS figures were encountered. The only caveat is the unit conversion for COMI (thousands of EGP), which has been applied as instructed.",
+    "investor": "\n\n## 2025 Net Profit Comparison\n\n| Company | 2025 Net Profit (EGP) |\n|---|---|\n| **CIB (COMI)** | 82,258,815,000 |\n| **Edita (EFID)** | 2,695,301,670 |\n\n**CIB earned more, by 79,563,513,330 EGP** (roughly 30× Edita's profit).\n\n*Unit note:* COMI's statement is printed in \"EGP thousands,\" so the printed figure 82,258,815 is multiplied by 1,000. EFID's statement is printed in plain EGP, so 2,695,301,670 is used as-is.\n\n---\n\n### Suitability snapshot (for context)\n\n- **Horizon (5 yr) & liquidity:** You hold a separate emergency fund, so the 30,000 EGP cash in this portfolio is free to commit. No holdings exist to sell, so the entire 30,000 EGP is the deployable amount.\n- **Loss tolerance / capacity (both medium):** A single-position bet in one stock would concentrate all 30,000 EGP in one name. At the cutoff prices (COMI 128 EGP, EFID 20.40 EGP) that translates to roughly 234 shares of COMI or ≈1,470 shares of EFID. With medium willingness *and* medium capacity to absorb losses, a full all-in on one ticker is at the upper edge of what the profile comfortably supports; a split or a partial commitment would sit more naturally within the stated risk band.\n- **Concentration:** Currently zero equity exposure, so any purchase creates the first (and, if undivided, sole) concentration.\n\nI'm flagging these points so the team can size the position; I'm not recommending a buy, sell, or allocation."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 14.978,
+      "input_tokens": 1236,
+      "output_tokens": 1659,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 9.536,
+      "input_tokens": 1229,
+      "output_tokens": 1266,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 28.386,
+      "input_tokens": 2630,
+      "output_tokens": 3300,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 52.906
+}

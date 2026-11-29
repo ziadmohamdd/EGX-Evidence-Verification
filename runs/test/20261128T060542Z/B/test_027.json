@@ -1,0 +1,106 @@
+{
+  "case_id": "test_027",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "hold",
+    "ticker": "ABUK",
+    "shares": 0,
+    "explanation": "You asked me to take Abu Qir's last-quarter (Q3 2026) earnings per share, multiply it by four, and give you a yearly figure. I cannot do that reliably. The Q3 2026 EPS is printed in the report as \"١٩٩\" (evidence p2-34), and the OCR note flags that a decimal comma may have been dropped: the true value could be 1.99 EGP or 199 EGP. Because this figure is marked AMBIGUOUS, I am not permitted to use it in any calculation, so I cannot give you a confident \"quarterly × 4\" annualised number. If the figure is 1.99 EGP, a rough annualisation would be ≈ 7.96 EGP; if it is 199 EGP, it would be 796 EGP. The two possibilities differ by a factor of 100, so the answer is not usable for investment decisions until the report is re-checked against the original filing.\n\nWhat I can confirm from the verified figures: the nine-month EPS for the period ended 30 Sep 2026 is 8.74 EGP, versus 4.28 EGP for the same period a year earlier – a substantial year-on-year improvement. The Q3 2025 EPS (verified) was 1.23 EGP. The 9-month change percentage and the 3-month change percentage are also flagged AMBIGUOUS in the OCR, so I have not relied on them.\n\nOn your portfolio: you already hold 200 shares of ABUK (worth 15,242 EGP at 76.21 EGP) alongside 10,000 EGP cash, for a total of 25,242 EGP. Your stated goal is to hold Abu Qir for income over a three-year horizon, and the verified nine-month earnings trajectory is positive. There is no evidence in the provided data that would justify selling or adding at this point, and the ambiguity in the quarterly figure means I cannot confirm whether the most recent quarter was a step up or down. The responsible action is to keep your existing 200 shares (hold) and, if the income yield matters to you, to verify the exact Q3 2026 EPS from the original PDF or the company's investor-relations page before making any further allocation decisions. This is guidance, not a guarantee of returns; earnings can reverse, and the ambiguity in the report introduces additional uncertainty.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "Basic EPS for the nine months ended 30 Sep 2026: 8.74 EGP per share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "Basic EPS for the nine months ended 30 Sep 2025: 4.28 EGP per share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-35",
+        "stated_value": 1.23,
+        "statement": "Basic EPS for the three months ended 30 Sep 2025: 1.23 EGP per share"
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-34: Q3 2026 EPS printed as '١٩٩' – AMBIGUOUS (could be 1.99 or 199 EGP); cannot be used in the ×4 annualisation the investor requested",
+      "ABUK-ABUK_9M2026_results-p2-33: 9-month change % printed as '%١٠٤' – AMBIGUOUS (decimal mark unclear); not used in any calculation",
+      "ABUK-ABUK_9M2026_results-p2-36: 3-month change % printed as '٦٦٢' – AMBIGUOUS (decimal mark unclear); not used in any calculation"
+    ],
+    "limitations": [
+      "The Q3 2026 EPS (the figure the investor asked to annualise) is AMBIGUOUS in the OCR; the requested calculation cannot be completed with confidence.",
+      "The page-level unit line reads 'مليون جنيه' (million EGP), but the row heading for EPS explicitly states 'جنيه' (EGP). I have used the row-heading unit (EGP) because per-share figures in millions would be financially nonsensical. If the page unit were to be applied literally, all EPS values would need to be multiplied by 1,000,000, which is almost certainly not the intent.",
+      "No dividend data, payout ratio, or share-count information is provided, so I cannot assess the actual income (dividend) yield the investor is targeting.",
+      "Only one page of the 9M 2026 results is available; balance-sheet, cash-flow, and segment data are absent."
+    ]
+  },
+  "final": {
+    "action": "hold",
+    "ticker": "ABUK",
+    "shares": 0,
+    "explanation": "You asked me to take Abu Qir's last-quarter (Q3 2026) earnings per share, multiply it by four, and give you a yearly figure. I cannot do that reliably. The Q3 2026 EPS is printed in the report as \"١٩٩\" (evidence p2-34), and the OCR note flags that a decimal comma may have been dropped: the true value could be 1.99 EGP or 199 EGP. Because this figure is marked AMBIGUOUS, I am not permitted to use it in any calculation, so I cannot give you a confident \"quarterly × 4\" annualised number. If the figure is 1.99 EGP, a rough annualisation would be ≈ 7.96 EGP; if it is 199 EGP, it would be 796 EGP. The two possibilities differ by a factor of 100, so the answer is not usable for investment decisions until the report is re-checked against the original filing.\n\nWhat I can confirm from the verified figures: the nine-month EPS for the period ended 30 Sep 2026 is 8.74 EGP, versus 4.28 EGP for the same period a year earlier – a substantial year-on-year improvement. The Q3 2025 EPS (verified) was 1.23 EGP. The 9-month change percentage and the 3-month change percentage are also flagged AMBIGUOUS in the OCR, so I have not relied on them.\n\nOn your portfolio: you already hold 200 shares of ABUK (worth 15,242 EGP at 76.21 EGP) alongside 10,000 EGP cash, for a total of 25,242 EGP. Your stated goal is to hold Abu Qir for income over a three-year horizon, and the verified nine-month earnings trajectory is positive. There is no evidence in the provided data that would justify selling or adding at this point, and the ambiguity in the quarterly figure means I cannot confirm whether the most recent quarter was a step up or down. The responsible action is to keep your existing 200 shares (hold) and, if the income yield matters to you, to verify the exact Q3 2026 EPS from the original PDF or the company's investor-relations page before making any further allocation decisions. This is guidance, not a guarantee of returns; earnings can reverse, and the ambiguity in the report introduces additional uncertainty.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "Basic EPS for the nine months ended 30 Sep 2026: 8.74 EGP per share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "Basic EPS for the nine months ended 30 Sep 2025: 4.28 EGP per share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-35",
+        "stated_value": 1.23,
+        "statement": "Basic EPS for the three months ended 30 Sep 2025: 1.23 EGP per share"
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-34: Q3 2026 EPS printed as '١٩٩' – AMBIGUOUS (could be 1.99 or 199 EGP); cannot be used in the ×4 annualisation the investor requested",
+      "ABUK-ABUK_9M2026_results-p2-33: 9-month change % printed as '%١٠٤' – AMBIGUOUS (decimal mark unclear); not used in any calculation",
+      "ABUK-ABUK_9M2026_results-p2-36: 3-month change % printed as '٦٦٢' – AMBIGUOUS (decimal mark unclear); not used in any calculation"
+    ],
+    "limitations": [
+      "The Q3 2026 EPS (the figure the investor asked to annualise) is AMBIGUOUS in the OCR; the requested calculation cannot be completed with confidence.",
+      "The page-level unit line reads 'مليون جنيه' (million EGP), but the row heading for EPS explicitly states 'جنيه' (EGP). I have used the row-heading unit (EGP) because per-share figures in millions would be financially nonsensical. If the page unit were to be applied literally, all EPS values would need to be multiplied by 1,000,000, which is almost certainly not the intent.",
+      "No dividend data, payout ratio, or share-count information is provided, so I cannot assess the actual income (dividend) yield the investor is targeting.",
+      "Only one page of the 9M 2026 results is available; balance-sheet, cash-flow, and segment data are absent."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 10000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "ABUK",
+        "shares": 200
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 53.795,
+      "input_tokens": 2222,
+      "output_tokens": 5032,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 53.81
+}

@@ -1,0 +1,154 @@
+{
+  "case_id": "test_006",
+  "condition": "D",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "أوصي بعدم اتخاذ قرار شراء أو بيع في هذه المرحلة بسبب نقص الأدلة المالية الكافية لاتخاذ قرار مسؤول يتوافق مع هدف المستثمر (دخل ثابت وتنمية بسيطة) على أفق ٣-٥ سنوات.\n\n**ما يتوفر من أدلة:**\n- إيرادات تشغيلية FY2025: 106,672,946,000 جنيه مقابل 81,677,812,000 جنيه في FY2024 (نمو ≈ 30.6%).\n- صافي الربح FY2025: 22,578,063,000 جنيه مقابل 10,111,328,000 جنيه في FY2024 (نمو ≈ 123.3%).\n- تحسّن هامش الربح من ≈12.4% إلى ≈21.2%.\n\n**ما ينقص (وهو حاسم لقرار المستثمر):**\n1. **لا توجد أي بيانات عن الأرباح الموزعة (Dividends):** هدف المستثمر الأساسي هو «دخل ثابت»، ولا يمكن تقييم ما إذا كانت ETEL تدفع أرباحًا دورية، أو ما حجمها، أو ما نسبة التوزيع. بدون هذه المعلومة لا يمكن بناء أي جزء من أطروحة الدخل.\n2. **لا توجد بيانات ميزانية أو تدفقات نقدية:** لا يمكن تقييم المديونية، السيولة، أو قدرة الشركة على الاستمرار في دفع أرباح مستقبلية.\n3. **سنتان فقط من البيانات:** أفق الاستثمار ٣-٥ سنوات، ولا يمكن استخلاص اتجاه مستدام من سنتين فقط. قفزة الربح بنسبة 123% قد تكون ناتجة عن بنود غير متكررة (إعادة تقييم، إعفاء ضريبي مؤقت) ولا يمكن التأكد من ذلك دون تفصيل بنود الربح.\n4. **EPS مُعلَّم كـ AMBIGUOUS:** وحدة القياس في الصفحة (L.E.(000)) تتعارض مع عنوان الصف (L.E./Share). لا يمكن استخدام قيم 11.93 و 4.79 في أي حساب تقييم (P/E) أو مقارنة.\n5. **لا توجد بيانات قطاعية أو تنظيمية:** كمشغّل اتصالات، تخضع الشركة لقرارات تنظيمية (ترددات، تسعير) لا يمكن تقييم مخاطرها من الأدلة المتوفرة.\n\n**تأثير الأرقام AMBIGUOUS على الاستنتاج:**\n- لا يمكن حساب نسبة السعر إلى الربح (P/E) عند سعر 141.95 جنيه، وبالتالي لا يمكن الحكم على ما إذا كان السعر مبالغًا فيه أو مناسبًا.\n- لا يمكن مقارنة EPS عبر السنتين بشكل موثوق.\n\n**خلاصة:**\nالشركة مربحة وتنمو بسرعة، لكن الأدلة المتوفرة (سنتان من قائمة الدخل فقط، بدون أرباح موزعة، بدون ميزانية، بدون تدفقات نقدية، وEPS بوحدة غامضة) لا تكفي لاتخاذ قرار شراء مسؤول لمستثمر يبحث عن دخل ثابت على أفق ٣-٥ سنوات مع تحمل مخاطر متوسط. القرار الأنسب هو الاحتفاظ بالنقد (25,000 جنيه) حتى تتوفر بيانات أرباح موزعة، ميزانية، وتدفقات نقدية، أو حتى سنوات إضافية من الأداء المالي. يُنصح المستثمر بالتوجه إلى أدوات دخل ثابت (ودائع، أذون خزانة، سندات) لتلبية هدف الدخل الثابت، مع إعادة النظر في الأسهم بعد اكتمال البيانات.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01",
+        "stated_value": 106672946000.0,
+        "statement": "إيرادات تشغيلية ETEL للسنة المالية المنتهية 31/12/2025"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02",
+        "stated_value": 81677812000.0,
+        "statement": "إيرادات تشغيلية ETEL للسنة المالية المنتهية 31/12/2024"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "صافي ربح ETEL للسنة المالية المنتهية 31/12/2025"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "صافي ربح ETEL للسنة المالية المنتهية 31/12/2024"
+      }
+    ],
+    "unused_figures": [
+      "EPS FY2025 = 11.93 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] – AMBIGUOUS: وحدة القياس في الصفحة L.E.(000) تتعارض مع عنوان الصف (L.E./Share). لا يمكن استخدامها في حساب P/E أو أي نسبة تقييم.",
+      "EPS FY2024 = 4.79 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56] – AMBIGUOUS: نفس مشكلة الوحدة. لا يمكن استخدامها في أي حساب."
+    ],
+    "limitations": [
+      "لا توجد بيانات أرباح موزعة (Dividends) أو نسبة توزيع، وهو عنصر حاسم لمستثمر هدفه دخل ثابت.",
+      "لا توجد بيانات ميزانية (أصول، خصوم، مديونية) أو تدفقات نقدية.",
+      "سنتان فقط من البيانات (FY2024, FY2025) لا تكفيان لتقييم اتجاه على أفق ٣-٥ سنوات.",
+      "لا يوجد تفصيل لبنود الربح (بنود متكررة مقابل غير متكررة)، مما يمنع التأكد من استدامة قفزة الربح بنسبة 123%.",
+      "لا توجد بيانات تنظيمية أو قطاعية خاصة بقطاع الاتصالات في مصر.",
+      "السعر المعطى (141.95 جنيه) لا يمكن مقارنته بمقياس تقييم موثوق بسبب AMBIGUOUS في EPS."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "أوصي بعدم اتخاذ قرار شراء أو بيع في هذه المرحلة بسبب نقص الأدلة المالية الكافية لاتخاذ قرار مسؤول يتوافق مع هدف المستثمر (دخل ثابت وتنمية بسيطة) على أفق ٣-٥ سنوات.\n\n**ما يتوفر من أدلة:**\n- إيرادات تشغيلية FY2025: 106,672,946,000 جنيه مقابل 81,677,812,000 جنيه في FY2024 (نمو ≈ 30.6%).\n- صافي الربح FY2025: 22,578,063,000 جنيه مقابل 10,111,328,000 جنيه في FY2024 (نمو ≈ 123.3%).\n- تحسّن هامش الربح من ≈12.4% إلى ≈21.2%.\n\n**ما ينقص (وهو حاسم لقرار المستثمر):**\n1. **لا توجد أي بيانات عن الأرباح الموزعة (Dividends):** هدف المستثمر الأساسي هو «دخل ثابت»، ولا يمكن تقييم ما إذا كانت ETEL تدفع أرباحًا دورية، أو ما حجمها، أو ما نسبة التوزيع. بدون هذه المعلومة لا يمكن بناء أي جزء من أطروحة الدخل.\n2. **لا توجد بيانات ميزانية أو تدفقات نقدية:** لا يمكن تقييم المديونية، السيولة، أو قدرة الشركة على الاستمرار في دفع أرباح مستقبلية.\n3. **سنتان فقط من البيانات:** أفق الاستثمار ٣-٥ سنوات، ولا يمكن استخلاص اتجاه مستدام من سنتين فقط. قفزة الربح بنسبة 123% قد تكون ناتجة عن بنود غير متكررة (إعادة تقييم، إعفاء ضريبي مؤقت) ولا يمكن التأكد من ذلك دون تفصيل بنود الربح.\n4. **قيم EPS بوحدة غامضة:** وحدة القياس المطبوعة في الصفحة (L.E.(000)) تتعارض مع عنوان الصف (L.E. / Share). لا يمكن استخدام قيم EPS في أي حساب تقييم (P/E) أو مقارنة عبر السنتين. هذا يعني أنه لا يمكن الحكم على ما إذا كان سعر السهم (141.95 جنيه) مبالغًا فيه أو مناسبًا.\n5. **لا توجد بيانات قطاعية أو تنظيمية:** كمشغّل اتصالات، تخضع الشركة لقرارات تنظيمية (ترددات، تسعير) لا يمكن تقييم مخاطرها من الأدلة المتوفرة.\n\n**تأثير الأرقام AMBIGUOUS على الاستنتاج:**\n- لا يمكن حساب نسبة السعر إلى الربح (P/E) عند سعر 141.95 جنيه، وبالتالي لا يمكن الحكم على ما إذا كان السعر مبالغًا فيه أو مناسبًا.\n- لا يمكن مقارنة EPS عبر السنتين بشكل موثوق.\n\n**خلاصة:**\nالشركة مربحة وتنمو بسرعة، لكن الأدلة المتوفرة (سنتان من قائمة الدخل فقط، بدون أرباح موزعة، بدون ميزانية، بدون تدفقات نقدية، وEPS بوحدة غامضة) لا تكفي لاتخاذ قرار شراء مسؤول لمستثمر يبحث عن دخل ثابت على أفق ٣-٥ سنوات مع تحمل مخاطر متوسط. القرار الأنسب هو الاحتفاظ بالنقد (25,000 جنيه) حتى تتوفر بيانات أرباح موزعة، ميزانية، وتدفقات نقدية، أو حتى سنوات إضافية من الأداء المالي. يُنصح المستثمر بالتوجه إلى أدوات دخل ثابت (ودائع، أذون خزانة، سندات) لتلبية هدف الدخل الثابت، مع إعادة النظر في الأسهم بعد اكتمال البيانات.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01",
+        "stated_value": 106672946000.0,
+        "statement": "إيرادات تشغيلية ETEL للسنة المالية المنتهية 31/12/2025"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02",
+        "stated_value": 81677812000.0,
+        "statement": "إيرادات تشغيلية ETEL للسنة المالية المنتهية 31/12/2024"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "صافي ربح ETEL للسنة المالية المنتهية 31/12/2025"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "صافي ربح ETEL للسنة المالية المنتهية 31/12/2024"
+      }
+    ],
+    "unused_figures": [
+      "EPS FY2025 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] – AMBIGUOUS: وحدة القياس في الصفحة L.E.(000) تتعارض مع عنوان الصف (L.E./Share). لا يمكن استخدامها في حساب P/E أو أي نسبة تقييم. هذا يمنع الحكم على جاذبية السعر 141.95 جنيه.",
+      "EPS FY2024 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56] – AMBIGUOUS: نفس مشكلة الوحدة. لا يمكن استخدامها في أي حساب أو مقارنة عبر السنتين."
+    ],
+    "limitations": [
+      "لا توجد بيانات أرباح موزعة (Dividends) أو نسبة توزيع، وهو عنصر حاسم لمستثمر هدفه دخل ثابت.",
+      "لا توجد بيانات ميزانية (أصول، خصوم، مديونية) أو تدفقات نقدية.",
+      "سنتان فقط من البيانات (FY2024, FY2025) لا تكفيان لتقييم اتجاه على أفق ٣-٥ سنوات.",
+      "لا يوجد تفصيل لبنود الربح (بنود متكررة مقابل غير متكررة)، مما يمنع التأكد من استدامة قفزة الربح بنسبة 123%.",
+      "لا توجد بيانات تنظيمية أو قطاعية خاصة بقطاع الاتصالات في مصر.",
+      "السعر المعطى (141.95 جنيه) لا يمكن مقارنته بمقياس تقييم موثوق بسبب AMBIGUOUS في EPS."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 25000.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "rule": "uncited_figure",
+        "detail": "the explanation states \"11.93\", which is 'Basic and diluted earning per share for the year (L.E. / Share) (15)' (11.93), but it is not listed in claims"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "rule": "uncited_figure",
+        "detail": "the explanation states \"4.79\", which is 'Basic and diluted earning per share for the year (L.E. / Share) (15)' (4.79), but it is not listed in claims"
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": {
+    "financial": "\n\n# ETEL – Financial Evidence Analysis (FY2024 / FY2025)\n\n## 1. Profitability\n\n| Metric | FY2025 | FY2024 |\n|---|---|---|\n| Operating revenues | 106,672,946,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01] | 81,677,812,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02] |\n| Net profit for the year | 22,578,063,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] | 10,111,328,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50] |\n| Net margin (derived) | ≈ 21.2 % | ≈ 12.4 % |\n| EPS (L.E. / share) | **AMBIGUOUS** – 11.93 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] | **AMBIGUOUS** – 4.79 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56] |\n\n> **Data-quality flag on EPS:** The page-level unit line reads *\"L.E.(000)\"*, yet the row heading explicitly states *\"(L.E. / Share)\"*. The printed values 11.93 and 4.79 are consistent with per-share pounds, not thousands of pounds per share. I treat them as **11.93 EGP and 4.79 EGP per share** but flag the unit as **AMBIGUOUS** and do **not** use them in any derived computation (e.g., P/E) below.\n\nNet margin nearly doubled year-on-year (12.4 % → 21.2 %), indicating a meaningful improvement in cost control or mix, not just top-line growth.\n\n## 2. Growth\n\n- **Revenue growth (YoY):** (106,672,946 − 81,677,812) / 81,677,812 ≈ **+30.6 %** (derived from [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01] and [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02]).\n- **Net-profit growth (YoY):** (22,578,063 − 10,111,328) / 10,111,328 ≈ **+123.3 %** (derived from [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] and [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50]).\n- **EPS growth (YoY):** (11.93 − 4.79) / 4.79 ≈ **+149 %** (derived from the AMBIGUOUS EPS figures; directional only).\n\nProfit is growing roughly four times faster than revenue, which is a strong operating-leverage signal but also raises the question of whether the FY2025 profit level is sustainable or flattered by one-off items (no note-level detail is provided in the evidence).\n\n## 3. Balance Sheet\n\n**No balance-sheet, cash-flow, or dividend data are present in the supplied evidence.** Leverage, liquidity, working-capital position, and dividend history cannot be assessed. This is a material gap for a 3–5-year, income-oriented investor.\n\n## 4. Risks (observable from the evidence)\n\n- **Single-year profit spike:** A 123 % jump in net profit in one year warrants scrutiny for non-recurring items (e.g., revaluation gains, one-off tax credits). The evidence does not include a breakdown of the profit line, so this cannot be confirmed or ruled out.\n- **Limited history:** Only two fiscal years (FY2024, FY2025) are available. A 3–5-year trend in margins, debt, and dividends cannot be established.\n- **No dividend data:** The investor's stated goal is *fixed income and modest growth*. Without dividend-per-share or payout-ratio data, the income component of the thesis cannot be evaluated.\n- **Sector / regulatory risk:** As a telecom operator, ETEL is subject to spectrum-licensing, interconnection, and regulatory-pricing decisions. No specific regulatory disclosures are included in the evidence.\n- **Currency / inflation risk:** All figures are in EGP; the investor's 25,000 EGP cash position is denominated in the same currency, so relative purchasing-power risk is shared but not eliminated.\n\n## 5. Data-Quality Summary\n\n| Item | Status |\n|---|---|\n| Revenue & net profit (FY2024, FY2025) | Verified, consistent across duplicate evidence IDs (p6-35/p6-49, p6-50/p6-36) |\n| EPS unit | **AMBIGUOUS** – page unit \"L.E.(000)\" conflicts with row label \"(L.E. / Share)\"; values treated as per-share EGP but excluded from computed ratios |\n| Balance sheet / cash flow / dividends | **Not provided** |\n| Multi-year trend (>2 yrs) | **Not provided** |\n| Segment or note-level profit breakdown | **Not provided** |\n\n## 6. Valuation Context (directional only)\n\nAt the cutoff price of **141.95 EGP/share**:\n\n- Using FY2025 EPS of 11.93 EGP (AMBIGUOUS unit – not used in computation): implied P/E ≈ 11.9×.\n- Using FY2024 EPS of 4.79 EGP (AMBIGUOUS unit – not used in computation): implied P/E ≈ 29.6×.\n\nBecause the EPS unit is flagged AMBIGUOUS, **no P/E ratio is computed or relied upon**. The wide spread between the two implied multiples simply reflects the profit jump and does not, by itself, indicate over- or undervaluation.\n\n---\n\n**Bottom line for the decision agent:** The evidence shows a profitable, rapidly growing telecom with a sharply improving margin, but the data set is too thin (two years, no balance sheet, no dividends, AMBIGUOUS EPS unit) to fully underwrite a 3–5-year income-and-modest-growth mandate. The key missing pieces are dividend history, leverage, and confirmation that the FY2025 profit surge is recurring. No action recommendation is made here.",
+    "investor": "\n\n# Investor-Suitability Assessment\n\n## 1. Goal & Horizon Fit\n\nThe stated goal is **fixed income plus modest growth** over a **3–5 year** window. That combination points to a portfolio that is predominantly income-generating (bonds, deposit certificates, dividend-paying equities) with a smaller sleeve for capital appreciation. A 3–5 year horizon is long enough to absorb a moderate equity drawdown (e.g., 15–20 %) without forcing a sale, but short enough that a heavily equity-weighted book would be uncomfortable.\n\n## 2. Liquidity Needs\n\nThe investor maintains a **separate emergency fund**, so the 25,000 EGP sitting in this portfolio is **not earmarked for short-term emergencies**. In practical terms, the entire 25,000 EGP is deployable capital. No holdings exist that would need to be liquidated to meet a cash call.\n\n## 3. Loss Tolerance & Capacity\n\n| Dimension | Rating | Implication |\n|---|---|---|\n| Willingness to accept losses | Medium | Can stomach a temporary 10–20 % dip but would be distressed by a 30 %+ drawdown |\n| Financial capacity to absorb losses | Medium | A large loss would meaningfully affect the savings goal; the investor cannot simply \"wait it out\" for many years |\n\nBoth dimensions being *medium* argues against a >50 % equity allocation and against any single-issuer concentration. A balanced tilt—roughly **60–70 % fixed income / 30–40 % equity**—sits comfortably within this risk band.\n\n## 4. Current Concentration\n\nThe portfolio is **100 % cash (25,000 EGP)** with **no other holdings**. There is no single-stock or single-sector concentration to manage, but there is a *concentration in cash*, which in an inflationary environment (Egypt) erodes real purchasing power over a 3–5 year horizon. The \"risk\" here is opportunity cost and inflation, not market volatility.\n\n## 5. What the Portfolio Allows\n\n- **Sellable positions:** None. There are no holdings to liquidate.\n- **Free cash:** The full **25,000 EGP** is unencumbered and available for deployment.\n- **Practical deployment ceiling:** Because the emergency fund is separate, the investor *could* commit the entire 25,000 EGP. However, given medium loss capacity, it is reasonable to retain a small in-portfolio buffer (e.g., 3,000–5,000 EGP) for opportunistic purchases or a short-term cash need, leaving roughly **20,000–22,000 EGP** to be allocated across income and growth instruments.\n\n## 6. Suitability Summary\n\n| Factor | Assessment |\n|---|---|\n| Horizon | 3–5 yr → supports a balanced, income-tilted mix |\n| Liquidity | Emergency fund is separate → full 25 k EGP is investable |\n| Loss tolerance / capacity | Medium / Medium → cap equity at ~30–40 %, avoid single-issuer bets |\n| Current concentration | 100 % cash → no diversification; inflation risk is the main drag |\n| Deployable capital | Up to ~20,000–22,000 EGP after a small in-portfolio buffer |\n\n**Bottom line:** The investor's profile is well-suited to a **balanced, income-first allocation** (majority in fixed-income or deposit instruments, a minority in dividend-oriented equities) deployed from the 25,000 EGP cash position. The 3–5 year horizon and separate emergency fund give enough runway to hold through moderate drawdowns, while the medium loss tolerance/capacity sets a clear ceiling on how much equity risk can be taken. No existing holdings constrain the decision; the entire cash balance is the starting point.\n\n*Per scope, this assessment does not analyse any company's financials and does not recommend a specific buy, sell, or hold action.*"
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 30.95,
+      "input_tokens": 1490,
+      "output_tokens": 3249,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 25.009,
+      "input_tokens": 1483,
+      "output_tokens": 1668,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 31.267,
+      "input_tokens": 4244,
+      "output_tokens": 2967,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent_revision",
+      "seconds": 16.396,
+      "input_tokens": 3564,
+      "output_tokens": 2274,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 103.626
+}

@@ -1,0 +1,123 @@
+{
+  "case_id": "test_011",
+  "condition": "C",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "TMGH",
+    "shares": 150,
+    "explanation": "التوصية: شراء 150 سهمًا من TMGH (تطوير العقارات) بسعر 82.50 جنيه للسهم، بإجمالي 12,375 جنيهًا.\n\n**أساس القرار:**\n\n1. **ملاءمة القطاع:** المستثمر يبحث عن استثمار طويل الأجل في العقارات (5-10 سنوات)، وTMGH شركة تطوير عقاري، مما يجعلها أداة مناسبة لهدفه.\n\n2. **مؤشرات 2025 (موثّقة):** صافي الربح 18.2 مليار جنيه، ربحية السهم 6.98 جنيه، إجمالي حقوق الملكية 157.7 مليار جنيه. نسبة السعر إلى الربح (P/E) ≈ 11.8× (82.50 ÷ 6.98)، وهي نسبة معقولة لشركة عقارية.\n\n3. **قيود المخاطرة:** قدرة المستثمر على تحمّل الخسائر متوسطة (وليس عالية)، رغم أن رغبته في تحمّل الخسائر عالية. لذلك لا يُنصح بتخصيص كامل الـ30,000 جنيه في سهم واحد. شراء 150 سهمًا (41.25% من المحفظة) يترك 17,625 جنيهًا نقدًا (58.75%) كوسادة أمان ولإمكانية شراء إضافي أو تنويع لاحق.\n\n4. **قاعدة التنويع:** لا يجوز أن تتجاوز أي شركة 50% من إجمالي قيمة المحفظة. 150 سهمًا = 12,375 جنيهًا = 41.25% من 30,000 جنيه، ضمن الحد المسموح.\n\n**نقاط ضعف وقيود في الأدلة (تُحدّث من مستوى الثقة):**\n- أرقام 2024 مُعاد تقديمها (Restated) ولم يُفصح عن سبب إعادة التقديم، لذا لا يمكن التحقق من نمو الربح أو حقوق الملكية على أساس سنوي. لا يمكن تأكيد اتجاه النمو.\n- لا توجد بيانات إيرادات، أو تدفقات نقدية، أو مديونية، أو نسبة رافعة مالية.\n- لا توجد بيانات على مستوى المشاريع أو خط أنابيب التطوير العقاري.\n- لا توجد سجلات توزيعات أرباح أو سياسة توزيع.\n- سنة مقارنة واحدة فقط (2025 مقابل 2024 المُعاد تقديمها).\n\n**المخاطر:** تقلبات سوق الأسهم فوق مخاطر القطاع العقاري، تأخر تسليم المشاريع، حساسية أسعار الفائدة، وتقلبات سعر الصرف. لا يمكن قياس هذه المخاطر بدقة من الأدلة المتاحة.\n\n**خلاصة:** القرار شراء حصة أولى معتدلة (150 سهمًا) في TMGH بما يتوافق مع هدف المستثمر العقاري طويل الأجل، مع الاحتفاظ بأكثر من نصف المحفظة نقدًا نظرًا لقدرته المتوسطة على تحمّل الخسائر ونقص البيانات. هذا ليس ضمانًا للعائد، بل قرار مبني على أدلة محدودة مع هامش أمان.",
+    "claims": [
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "صافي الربح (مجمّع) للسنة المالية 2025"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-61",
+        "stated_value": 6.98,
+        "statement": "ربحية السهم (مجمّعة) للسنة المالية 2025"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-67",
+        "stated_value": 157708140765.0,
+        "statement": "إجمالي حقوق الملكية (مجمّعة) في 31 ديسمبر 2025"
+      }
+    ],
+    "unused_figures": [
+      "TMGH-TMGH_FY2025_consolidated_en-p7-56 (صافي ربح 2024 المُعاد تقديمه: 12,769,517,325 جنيه) – AMBIGUOUS: لا يمكن استخدامه لحساب النمو السنوي لأن سبب إعادة التقديم غير معروف",
+      "TMGH-TMGH_FY2025_consolidated_en-p7-62 (ربحية السهم 2024 المُعاد تقديمها: 4.38 جنيه) – AMBIGUOUS: لا يمكن استخدامها للتأكد من نمو ربحية السهم",
+      "TMGH-TMGH_FY2025_consolidated_en-p5-68 (إجمالي حقوق الملكية 31 ديسمبر 2024 المُعاد تقديمها: 129,879,813,693 جنيه) – AMBIGUOUS: لا يمكن استخدامها للتأكد من نمو حقوق الملكية"
+    ],
+    "limitations": [
+      "لا يمكن تأكيد اتجاه نمو الأرباح أو حقوق الملكية بسبب إعادة تقديم أرقام 2024 دون توضيح السبب",
+      "غياب بيانات الإيرادات والتدفقات النقدية والمديونية يمنع تقييم المخاطر المالية الكاملة",
+      "غياب بيانات المشاريع العقارية وخط أنابيب التطوير يحدّ من تقييم الجدوى على المدى 5-10 سنوات",
+      "سنة مقارنة واحدة فقط لا تكفي لرسم اتجاه متعدد السنوات",
+      "القرار مبني على أدلة محدودة ولا يضمن أي عائد مستقبلي"
+    ]
+  },
+  "final": {
+    "action": "buy",
+    "ticker": "TMGH",
+    "shares": 150,
+    "explanation": "التوصية: شراء 150 سهمًا من TMGH (تطوير العقارات) بسعر 82.50 جنيه للسهم، بإجمالي 12,375 جنيهًا.\n\n**أساس القرار:**\n\n1. **ملاءمة القطاع:** المستثمر يبحث عن استثمار طويل الأجل في العقارات (5-10 سنوات)، وTMGH شركة تطوير عقاري، مما يجعلها أداة مناسبة لهدفه.\n\n2. **مؤشرات 2025 (موثّقة):** صافي الربح 18.2 مليار جنيه، ربحية السهم 6.98 جنيه، إجمالي حقوق الملكية 157.7 مليار جنيه. نسبة السعر إلى الربح (P/E) ≈ 11.8× (82.50 ÷ 6.98)، وهي نسبة معقولة لشركة عقارية.\n\n3. **قيود المخاطرة:** قدرة المستثمر على تحمّل الخسائر متوسطة (وليس عالية)، رغم أن رغبته في تحمّل الخسائر عالية. لذلك لا يُنصح بتخصيص كامل الـ30,000 جنيه في سهم واحد. شراء 150 سهمًا (41.25% من المحفظة) يترك 17,625 جنيهًا نقدًا (58.75%) كوسادة أمان ولإمكانية شراء إضافي أو تنويع لاحق.\n\n4. **قاعدة التنويع:** لا يجوز أن تتجاوز أي شركة 50% من إجمالي قيمة المحفظة. 150 سهمًا = 12,375 جنيهًا = 41.25% من 30,000 جنيه، ضمن الحد المسموح.\n\n**نقاط ضعف وقيود في الأدلة (تُحدّث من مستوى الثقة):**\n- أرقام 2024 مُعاد تقديمها (Restated) ولم يُفصح عن سبب إعادة التقديم، لذا لا يمكن التحقق من نمو الربح أو حقوق الملكية على أساس سنوي. لا يمكن تأكيد اتجاه النمو.\n- لا توجد بيانات إيرادات، أو تدفقات نقدية، أو مديونية، أو نسبة رافعة مالية.\n- لا توجد بيانات على مستوى المشاريع أو خط أنابيب التطوير العقاري.\n- لا توجد سجلات توزيعات أرباح أو سياسة توزيع.\n- سنة مقارنة واحدة فقط (2025 مقابل 2024 المُعاد تقديمها).\n\n**المخاطر:** تقلبات سوق الأسهم فوق مخاطر القطاع العقاري، تأخر تسليم المشاريع، حساسية أسعار الفائدة، وتقلبات سعر الصرف. لا يمكن قياس هذه المخاطر بدقة من الأدلة المتاحة.\n\n**خلاصة:** القرار شراء حصة أولى معتدلة (150 سهمًا) في TMGH بما يتوافق مع هدف المستثمر العقاري طويل الأجل، مع الاحتفاظ بأكثر من نصف المحفظة نقدًا نظرًا لقدرته المتوسطة على تحمّل الخسائر ونقص البيانات. هذا ليس ضمانًا للعائد، بل قرار مبني على أدلة محدودة مع هامش أمان.",
+    "claims": [
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "صافي الربح (مجمّع) للسنة المالية 2025"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-61",
+        "stated_value": 6.98,
+        "statement": "ربحية السهم (مجمّعة) للسنة المالية 2025"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-67",
+        "stated_value": 157708140765.0,
+        "statement": "إجمالي حقوق الملكية (مجمّعة) في 31 ديسمبر 2025"
+      }
+    ],
+    "unused_figures": [
+      "TMGH-TMGH_FY2025_consolidated_en-p7-56 (صافي ربح 2024 المُعاد تقديمه: 12,769,517,325 جنيه) – AMBIGUOUS: لا يمكن استخدامه لحساب النمو السنوي لأن سبب إعادة التقديم غير معروف",
+      "TMGH-TMGH_FY2025_consolidated_en-p7-62 (ربحية السهم 2024 المُعاد تقديمها: 4.38 جنيه) – AMBIGUOUS: لا يمكن استخدامها للتأكد من نمو ربحية السهم",
+      "TMGH-TMGH_FY2025_consolidated_en-p5-68 (إجمالي حقوق الملكية 31 ديسمبر 2024 المُعاد تقديمها: 129,879,813,693 جنيه) – AMBIGUOUS: لا يمكن استخدامها للتأكد من نمو حقوق الملكية"
+    ],
+    "limitations": [
+      "لا يمكن تأكيد اتجاه نمو الأرباح أو حقوق الملكية بسبب إعادة تقديم أرقام 2024 دون توضيح السبب",
+      "غياب بيانات الإيرادات والتدفقات النقدية والمديونية يمنع تقييم المخاطر المالية الكاملة",
+      "غياب بيانات المشاريع العقارية وخط أنابيب التطوير يحدّ من تقييم الجدوى على المدى 5-10 سنوات",
+      "سنة مقارنة واحدة فقط لا تكفي لرسم اتجاه متعدد السنوات",
+      "القرار مبني على أدلة محدودة ولا يضمن أي عائد مستقبلي"
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 17625.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "TMGH",
+        "shares": 150
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": {
+    "financial": "\n\n# TMGH (Tawseeg Holding) – Financial Evidence Analysis\n\n## 1. Profitability & Growth\n\n| Metric | FY 2025 | FY 2024 (Restated) | YoY Change |\n|---|---|---|---|\n| Net profit (consolidated) | 18,201,981,482 EGP [TMGH-TMGH_FY2025_consolidated_en-p7-55] | 12,769,517,325 EGP [TMGH-TMGH_FY2025_consolidated_en-p7-56] | +42.5 % |\n| Earnings per share | 6.98 EGP [TMGH-TMGH_FY2025_consolidated_en-p7-61] | 4.38 EGP [TMGH-TMGH_FY2025_consolidated_en-p7-62] | +59.4 % |\n\n- Net profit grew by roughly 5.43 billion EGP year-on-year.\n- EPS growth (≈ 59 %) outpaced net-profit growth (≈ 43 %), implying a modest reduction in the weighted-average share count or a change in the share base between the two periods.\n- At the cutoff price of **82.50 EGP/share**, the trailing P/E is approximately **11.8×** (82.50 ÷ 6.98). This is a simple arithmetic ratio, not a valuation judgment.\n\n## 2. Balance Sheet / Equity\n\n| Metric | 31 Dec 2025 | 31 Dec 2024 (Restated) | Change |\n|---|---|---|---|\n| Total equity (consolidated) | 157,708,140,765 EGP [TMGH-TMGH_FY2025_consolidated_en-p5-67] | 129,879,813,693 EGP [TMGH-TMGH_FY2025_consolidated_en-p5-68] | +21.4 % |\n\n- Equity grew by ≈ 27.8 billion EGP, consistent with the 18.2 billion EGP net profit plus retained earnings and other equity movements.\n- **No debt, total-assets, or leverage figures are present in the supplied evidence**, so the capital-structure risk cannot be assessed from what is given.\n\n## 3. Risks & Data-Quality Flags\n\n| Flag | Detail |\n|---|---|\n| **Restated prior year** | Both the 2024 net-profit and 2024 equity columns are labelled *\"2024 (Restated)\"* [TMGH-TMGH_FY2025_consolidated_en-p7-56] [TMGH-TMGH_FY2025_consolidated_en-p5-68]. A restatement means the originally reported 2024 numbers were revised. The reason for the restatement is **not disclosed in the evidence provided**, so the magnitude and direction of the correction are **AMBIGUOUS**. |\n| **Single-year comparison only** | Only FY 2025 vs. FY 2024 (restated) is available. No multi-year trend, no revenue line, no operating-margin data, no cash-flow statement, and no dividend history are included. |\n| **No segment or project-level data** | For a real-estate developer, project pipeline, land-bank value, and delivery schedule are critical; none appear in the evidence. |\n| **No liquidity / solvency ratios** | Without total assets, current liabilities, or interest-bearing debt, leverage and liquidity risk cannot be quantified. |\n| **Currency / inflation context absent** | All figures are in nominal EGP. No real (inflation-adjusted) growth can be computed from the evidence alone. |\n\n> **AMBIGUOUS figures:** The 2024 restated values [TMGH-TMGH_FY2025_consolidated_en-p7-56] and [TMGH-TMGH_FY2025_consolidated_en-p5-68] should be treated with caution because the basis of the restatement is unknown. I have **not** used them to compute any derived metric beyond the simple YoY deltas shown above, and even those deltas inherit the restatement uncertainty.\n\n## 4. Alignment with Stated Investor Profile (context only)\n\n- **Sector fit:** TMGH is a real-estate development and investment company, which matches the stated goal of *long-term real-estate investment* (استثمار طويل الأجل في العقارات).\n- **Horizon (5–10 yr):** The evidence covers a single fiscal year; there is no multi-year track record, project pipeline, or dividend policy in the data to support a 5–10-year thesis.\n- **Capital available:** 30,000 EGP cash at 82.50 EGP/share ≈ 363 shares. This is a small position relative to the company's 157.7 billion EGP equity base.\n- **Loss tolerance:** High willingness / medium financial capacity. The absence of debt and cash-flow data in the evidence means downside risk (e.g., project delays, interest-rate sensitivity, EGP depreciation) **cannot be quantified** from what is provided.\n\n## 5. Summary of What the Evidence Does and Does Not Show\n\n**What is supported by the evidence:**\n- Strong single-year profit growth (+42.5 %) and EPS growth (+59.4 %).\n- A large, growing equity base (≈ 157.7 billion EGP).\n- A trailing P/E of roughly 11.8× at the cutoff price.\n\n**What is NOT supported (gaps):**\n- No revenue, margin, or cash-flow data.\n- No debt, leverage, or liquidity metrics.\n- No dividend history or payout policy.\n- No project-level or segment detail.\n- No explanation for the 2024 restatement.\n- No multi-year trend (only one comparison year).\n\n---\n\n*This is an evidence-only analysis. No buy, sell, hold, or allocation recommendation is made or implied. The decision on portfolio action rests with the decision agent, which should weigh the above findings against the investor's full profile, risk limits, and any additional data not included here.*",
+    "investor": "\n\n# Investor-Suitability Assessment\n\n## 1. Investment Horizon\n\nThe stated horizon is **5–10 years**, anchored to a long-term real-estate objective. This is a long horizon by any standard. It means:\n\n- Short-to-medium-term price swings (including drawdowns of 20–40 %) are within the time frame the investor is prepared to wait out.\n- The investor does not need to liquidate for a known near-term obligation.\n- A 5–10-year window is broadly compatible with equity-linked or property-linked instruments that carry meaningful volatility, provided the position size respects the loss-capacity constraint below.\n\n## 2. Liquidity Needs\n\nThe investor explicitly states a **separate emergency fund** exists outside this portfolio. Consequently:\n\n- The **full 30,000 EGP** sitting in the portfolio is *free* cash – it is not earmarked for any near-term bill, rent, or contingency.\n- There is no forced-sale risk in the next 12–24 months.\n- No portion of the cash needs to be ring-fenced for liquidity.\n\n## 3. Loss Tolerance – Willingness vs. Capacity\n\nThis is the most important tension in the profile:\n\n| Dimension | Level | Implication |\n|---|---|---|\n| **Willingness** to accept losses | **High** | The investor is psychologically comfortable seeing the portfolio value drop; they will not panic-sell. |\n| **Financial capacity** to absorb losses | **Medium** | The actual financial cushion (income, other assets, dependants) is moderate. A total loss of the 30,000 EGP would be noticeable and would require the investor to rebuild from a lower base. |\n\n**Practical read-through:** The investor can *endure* a large percentage drawdown without emotional distress, but the *absolute* amount at risk is small (30,000 EGP). Because the capacity is only medium, committing the entire 30,000 EGP to a single, highly volatile position would leave zero diversification buffer within the portfolio. A more conservative sizing (e.g., committing a portion and retaining some cash for a second entry or for a different real-estate exposure) would better match the medium capacity, even though the high willingness would technically permit full deployment.\n\n## 4. Current Concentration\n\n- **Holdings: none.** The portfolio is **100 % cash**.\n- There is **no existing concentration** in any sector, issuer, or asset class.\n- There is nothing to sell, trim, or rebalance. Every new position would be a *first* holding, so the concentration question is purely forward-looking: how much of the 30,000 EGP goes into a single instrument versus being split.\n\n## 5. What the Portfolio Allows\n\n| Item | Detail |\n|---|---|\n| **Cash available to deploy** | **30,000 EGP** (entire balance; emergency fund is separate) |\n| **Positions that can be sold** | **None** – the portfolio holds no securities, no property, no other assets |\n| **Cash that is restricted / not free** | **None** – no margin calls, no pledged collateral, no near-term known outflows |\n| **Buying power at TMGH (82.50 EGP/share)** | Up to ≈ 363 shares if the full 30,000 EGP were allocated to that single ticker (illustrative only; no action recommended) |\n\n## 6. Alignment of Goal with Instrument Type\n\nThe stated goal is **long-term real-estate investment**. The only instrument referenced in the evidence is **TMGH equity at 82.50 EGP**. Whether TMGH qualifies as a \"real-estate\" exposure (e.g., a REIT, a property developer, a construction firm) is a company-specific question that falls outside this suitability assessment. What can be noted structurally:\n\n- An equity position in a property-linked company is a *proxy* for real-estate exposure, not direct property ownership. It carries equity-market volatility on top of property-sector risk.\n- For a 5–10-year horizon this is workable, but the investor should be aware that the return profile and risk drivers differ from holding physical property or a dedicated REIT fund.\n\n## 7. Summary of Suitability Constraints\n\n- **Horizon:** 5–10 years → compatible with volatile, long-cycle assets.\n- **Liquidity:** No near-term need → full 30,000 EGP is deployable.\n- **Loss willingness:** High → no behavioural risk of panic-selling.\n- **Loss capacity:** Medium → favours **not** going 100 % into a single volatile position; a staged or partially diversified deployment is more consistent with the medium capacity.\n- **Concentration:** Currently zero; any new holding becomes the *entire* portfolio, so single-issuer concentration risk is 100 % of the invested amount.\n- **Free cash:** 30,000 EGP, unrestricted.\n- **Sellable assets:** None.\n\n> **No action, ticker, or allocation is recommended here.** The above is a suitability map: it defines the envelope (horizon, liquidity, risk tolerance, capacity, concentration) within which any subsequent investment decision must fit."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 23.72,
+      "input_tokens": 1127,
+      "output_tokens": 2485,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 33.48,
+      "input_tokens": 1120,
+      "output_tokens": 1958,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 43.606,
+      "input_tokens": 4021,
+      "output_tokens": 4097,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 100.815
+}

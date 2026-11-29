@@ -1,0 +1,100 @@
+{
+  "case_id": "test_018",
+  "condition": "A",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "No, Telecom Egypt (ETEL) is NOT bigger than Talaat Moustafa (TMGH) on either metric. For FY2025, ETEL's net profit is 578,063,000 EGP versus TMGH's 18,201,981,482 EGP – TMGH is roughly 31 times larger. On total equity at 31/12/2025, ETEL stands at 63,687,826,000 EGP while TMGH is at 157,708,140,765 EGP – TMGH is about 2.5 times larger. Since your stated goal is to add a bigger company and you already hold TMGH (the larger of the two), buying ETEL would not fulfil that objective. The evidence provided covers only ETEL and TMGH; there is no data on any other listed company that might qualify as 'bigger.' Without evidence on additional candidates, I cannot responsibly recommend a specific purchase that meets your goal. You may wish to review other large-cap Egyptian listings (e.g., by market capitalisation or revenue) before deciding. Note: ETEL's FY2025 net profit (578 million) is dramatically lower than its FY2024 figure (10.1 billion), which warrants further investigation into the cause before considering the stock on its own merits. This is guidance, not a guarantee of returns; all investments carry risk.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 578063000.0,
+        "statement": "ETEL net profit FY2025 = 578,063 (L.E. 000) = 578,063,000 EGP"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45",
+        "stated_value": 63687826000.0,
+        "statement": "ETEL total equity 31/12/2025 = 63,687,826 (L.E. 000) = 63,687,826,000 EGP"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "TMGH net profit 2025 = 18,201,981,482 EGP"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-67",
+        "stated_value": 157708140765.0,
+        "statement": "TMGH total equity 31 Dec 2025 = 157,708,140,765 EGP"
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "Only ETEL and TMGH financials are available; no data on other Egyptian listed companies to identify a 'bigger' candidate.",
+      "ETEL's FY2025 net profit shows a sharp decline vs FY2024 (578M vs 10,111M); the cause is not explained in the provided evidence, adding uncertainty to any future performance assessment.",
+      "No revenue, market-cap, or sector data is provided, so 'bigger' can only be assessed on the two metrics asked about."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "No, Telecom Egypt (ETEL) is NOT bigger than Talaat Moustafa (TMGH) on either metric. For FY2025, ETEL's net profit is 578,063,000 EGP versus TMGH's 18,201,981,482 EGP – TMGH is roughly 31 times larger. On total equity at 31/12/2025, ETEL stands at 63,687,826,000 EGP while TMGH is at 157,708,140,765 EGP – TMGH is about 2.5 times larger. Since your stated goal is to add a bigger company and you already hold TMGH (the larger of the two), buying ETEL would not fulfil that objective. The evidence provided covers only ETEL and TMGH; there is no data on any other listed company that might qualify as 'bigger.' Without evidence on additional candidates, I cannot responsibly recommend a specific purchase that meets your goal. You may wish to review other large-cap Egyptian listings (e.g., by market capitalisation or revenue) before deciding. Note: ETEL's FY2025 net profit (578 million) is dramatically lower than its FY2024 figure (10.1 billion), which warrants further investigation into the cause before considering the stock on its own merits. This is guidance, not a guarantee of returns; all investments carry risk.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 578063000.0,
+        "statement": "ETEL net profit FY2025 = 578,063 (L.E. 000) = 578,063,000 EGP"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45",
+        "stated_value": 63687826000.0,
+        "statement": "ETEL total equity 31/12/2025 = 63,687,826 (L.E. 000) = 63,687,826,000 EGP"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "TMGH net profit 2025 = 18,201,981,482 EGP"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-67",
+        "stated_value": 157708140765.0,
+        "statement": "TMGH total equity 31 Dec 2025 = 157,708,140,765 EGP"
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "Only ETEL and TMGH financials are available; no data on other Egyptian listed companies to identify a 'bigger' candidate.",
+      "ETEL's FY2025 net profit shows a sharp decline vs FY2024 (578M vs 10,111M); the cause is not explained in the provided evidence, adding uncertainty to any future performance assessment.",
+      "No revenue, market-cap, or sector data is provided, so 'bigger' can only be assessed on the two metrics asked about."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "TMGH",
+        "shares": 200
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 14.882,
+      "input_tokens": 2069,
+      "output_tokens": 2199,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 14.885
+}

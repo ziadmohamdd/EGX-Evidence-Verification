@@ -1,0 +1,103 @@
+{
+  "case_id": "test_017",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "COMI",
+    "shares": 117,
+    "explanation": "COMI (CIB) earned far more than EFID (Edita) in 2025. COMI's net profit was 82,258,815,000 EGP (printed as 82,258,815 in EGP thousands), while EFID's net profit was 2,695,301,670 EGP. COMI out-earned EFID by 79,563,513,330 EGP – roughly 30 times more. Since the investor's stated goal is to pick the more profitable company, COMI is the clear choice on the evidence provided.\n\nI recommend buying 117 shares of COMI at 128 EGP each (total 14,976 EGP). This is the maximum number of shares that keeps COMI below 50% of the total portfolio value (14,976 / 30,000 ≈ 49.9%), satisfying the diversification rule. The remaining 15,024 EGP stays as cash.\n\nImportant caveats: (1) The evidence only provides net profit; we have no revenue, equity, or margin data, so 'more profitable' here means higher absolute net profit, not necessarily a higher profit margin or return on equity. (2) A 5-year horizon means past profit levels are not a guarantee of future performance. (3) COMI's share price (128 EGP) is much higher than EFID's (20.40 EGP), but that alone does not indicate relative risk. (4) The investor has medium risk tolerance; concentrating in a single stock (even under 50%) carries concentration risk. The investor should monitor the position and consider adding other holdings over time to improve diversification.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815.0,
+        "statement": "COMI net profit for the year, Dec 31 2025, printed as 82,258,815 in EGP thousands"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID net profit for the year, 31 December 2025, printed as 2,695,301,670 in EGP"
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "No revenue, total assets, or equity figures are provided, so profit margins (net margin, ROA, ROE) cannot be calculated. 'More profitable' is assessed solely on absolute net profit.",
+      "Only one year of data (2025) is available for each company; a 5-year trend or multi-year average cannot be assessed.",
+      "No information on dividend policy, share buybacks, or future growth outlook is available.",
+      "The 50% diversification cap limits the position to 117 shares (≈49.9% of portfolio), leaving the investor with a single-stock concentration risk."
+    ]
+  },
+  "final": {
+    "action": "buy",
+    "ticker": "COMI",
+    "shares": 117,
+    "explanation": "COMI (CIB) earned far more than EFID (Edita) in 2025. COMI's net profit was 82,258,815,000 EGP (printed as 82,258,815 in EGP thousands, i.e. ×1,000), while EFID's net profit was 2,695,301,670 EGP (already in EGP). COMI out-earned EFID by 79,563,513,330 EGP – roughly 30 times more. Since the investor's stated goal is to pick the more profitable company, COMI is the clear choice on the evidence provided.\n\nI recommend buying 117 shares of COMI at 128 EGP each (total 14,976 EGP). This is the maximum number of shares that keeps COMI below 50% of the total portfolio value (14,976 / 30,000 ≈ 49.9%), satisfying the diversification rule. The remaining 15,024 EGP stays as cash.\n\nImportant caveats: (1) The evidence only provides net profit; we have no revenue, equity, or margin data, so 'more profitable' here means higher absolute net profit, not necessarily a higher profit margin or return on equity. (2) A 5-year horizon means past profit levels are not a guarantee of future performance. (3) COMI's share price (128 EGP) is much higher than EFID's (20.40 EGP), but that alone does not indicate relative risk. (4) The investor has medium risk tolerance; concentrating in a single stock (even under 50%) carries concentration risk. The investor should monitor the position and consider adding other holdings over time to improve diversification.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815000.0,
+        "statement": "COMI net profit for the year, Dec 31 2025, printed as 82,258,815 in EGP thousands, converted to 82,258,815,000 EGP"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID net profit for the year, 31 December 2025, printed as 2,695,301,670 in EGP"
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "No revenue, total assets, or equity figures are provided, so profit margins (net margin, ROA, ROE) cannot be calculated. 'More profitable' is assessed solely on absolute net profit.",
+      "Only one year of data (2025) is available for each company; a 5-year trend or multi-year average cannot be assessed.",
+      "No information on dividend policy, share buybacks, or future growth outlook is available.",
+      "The 50% diversification cap limits the position to 117 shares (≈49.9% of portfolio), leaving the investor with a single-stock concentration risk."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 15024.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 117
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "rule": "value_mismatch",
+        "detail": "stated 8.22588e+07 but evidence 'Net profit for the year' is 8.22588e+10 [| Net profit for the year | | 82,258,815 | 55,256,732 | | unit: (All amounts are shown in EGP thousands)] (looks like a scale error by 1000)"
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 18.88,
+      "input_tokens": 1504,
+      "output_tokens": 2428,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 11.344,
+      "input_tokens": 2511,
+      "output_tokens": 1535,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 30.241
+}

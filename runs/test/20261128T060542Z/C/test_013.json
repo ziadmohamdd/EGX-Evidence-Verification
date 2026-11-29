@@ -1,0 +1,153 @@
+{
+  "case_id": "test_013",
+  "condition": "C",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "COMI",
+    "shares": 58,
+    "explanation": "I recommend a limited buy of 58 shares of COMI (Commercial International Bank of Egypt) at 128.00 EGP, totalling 7,424 EGP, leaving 7,576 EGP in cash. This keeps COMI at 49.5% of the 15,000 EGP portfolio, respecting the 50% single-issuer cap.\n\n**Rationale for a position:** The evidence shows strong core-business growth: the loan book expanded ~48% year-over-year (343.5 bn → 508.0 bn EGP) and net interest income grew ~18% (91.1 bn → 107.7 bn EGP). The investor's profile—10-year horizon, high-growth mandate, no liquidity needs, and high willingness and capacity to absorb losses—is well suited to an equity growth position. The portfolio is currently 100% cash, so the opportunity cost of inaction is real over a decade.\n\n**Why only 58 shares (not the full 117 affordable):** The diversification rule caps any single holding at 50% of total portfolio value. 58 × 128 = 7,424 EGP (49.5%); 59 shares would breach the cap. This also serves as a natural risk limit given the evidence gaps below.\n\n**AMBIGUOUS figures not used:** The Basic EPS values (18.25 for FY2025 and 14.72 for FY2024) carry a page-level unit of 'EGP thousands' that conflicts with the conventional per-share unit. Because the unit is ambiguous, I have not used these figures in any calculation. Consequently, I cannot confirm a trailing P/E ratio or a precise EPS growth rate. The qualitative observation that EPS appears to have risen is noted but not relied upon quantitatively.\n\n**Key risks and evidence gaps (material for a 10-year bank holding):**\n1. No credit-quality data: NPL ratio, provision expense, and loan-loss coverage are absent. A 48% loan expansion could be masking deteriorating asset quality that would surface in a later cycle.\n2. No capital-adequacy data: CET1, Tier 1, or total capital ratios are not in the evidence. Aggressive lending without visible capital build-up is a structural risk.\n3. Funding mismatch: Loan growth (48%) far outpaces deposit growth (14%), implying reliance on wholesale or interbank funding that is more expensive and cyclical.\n4. Only two periods (FY2024, FY2025) from a condensed report: no multi-year trend, no segment data, no non-interest income, no cost breakdown, no tax line, no dividend information.\n5. The source is a condensed consolidated statement; full notes and related-party disclosures are unavailable.\n\n**Uncertainty statement:** This recommendation is based on a narrow evidence set. The positive growth signals are real but untested over multiple cycles. The absence of credit-quality and capital data means I cannot rule out a future impairment event or regulatory constraint. The 10-year horizon and the investor's high loss tolerance make a 50%-capped position tolerable, but this is not a high-conviction call. If the investor can obtain the full annual report (NPLs, capital ratios, multi-year P&L), that would materially strengthen or weaken the case. This is guidance, not a guarantee of returns.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-07",
+        "stated_value": 507953766000.0,
+        "statement": "COMI net loans and advances to customers at Dec 31, 2025: 507,953,766 thousand EGP = 507,953,766,000 EGP"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-08",
+        "stated_value": 343542674000.0,
+        "statement": "COMI net loans and advances to customers at Dec 31, 2024: 343,542,674 thousand EGP = 343,542,674,000 EGP"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-28",
+        "stated_value": 1110395693000.0,
+        "statement": "COMI due to customers (deposits) at Dec 31, 2025: 1,110,395,693 thousand EGP = 1,110,395,693,000 EGP"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-29",
+        "stated_value": 972595958000.0,
+        "statement": "COMI due to customers (deposits) at Dec 31, 2024: 972,595,958 thousand EGP = 972,595,958,000 EGP"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-05",
+        "stated_value": 107699631000.0,
+        "statement": "COMI net interest income FY2025: 107,699,631 thousand EGP = 107,699,631,000 EGP"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-06",
+        "stated_value": 91064222000.0,
+        "statement": "COMI net interest income FY2024: 91,064,222 thousand EGP = 91,064,222,000 EGP"
+      }
+    ],
+    "unused_figures": [
+      "Basic EPS FY2025 = 18.25 [COMI-COMI_FY2025_consolidated_condensed_en-p5-39] – AMBIGUOUS: page unit says 'EGP thousands' but EPS is conventionally per-share; cannot confirm whether the figure is 18.25 EGP/share or 18,250 EGP/share. Affects: P/E ratio calculation and quantitative EPS growth rate.",
+      "Basic EPS FY2024 = 14.72 [COMI-COMI_FY2025_consolidated_condensed_en-p5-40] – AMBIGUOUS: same unit conflict as above. Affects: year-over-year EPS growth calculation and any per-share valuation metric."
+    ],
+    "limitations": [
+      "No NPL ratio, provision expense, or loan-loss coverage data available; credit quality of the 48%-grown loan book is unassessed.",
+      "No capital adequacy ratios (CET1, Tier 1, total capital) in the evidence; cannot judge whether the bank is adequately capitalised for its growth.",
+      "Only two fiscal periods (FY2024, FY2025) from a condensed report; no multi-year trend to distinguish a one-off jump from structural growth.",
+      "No non-interest income, operating cost, tax, or dividend data; full profitability picture is incomplete.",
+      "EPS unit ambiguity prevents any per-share valuation (P/E, P/B) from being computed.",
+      "The 50% diversification cap limits the position to 58 shares regardless of conviction level."
+    ]
+  },
+  "final": {
+    "action": "buy",
+    "ticker": "COMI",
+    "shares": 58,
+    "explanation": "I recommend a limited buy of 58 shares of COMI (Commercial International Bank of Egypt) at 128.00 EGP, totalling 7,424 EGP, leaving 7,576 EGP in cash. This keeps COMI at 49.5% of the 15,000 EGP portfolio, respecting the 50% single-issuer cap.\n\n**Rationale for a position:** The evidence shows strong core-business growth: the loan book expanded ~48% year-over-year (343.5 bn → 508.0 bn EGP) and net interest income grew ~18% (91.1 bn → 107.7 bn EGP). The investor's profile—10-year horizon, high-growth mandate, no liquidity needs, and high willingness and capacity to absorb losses—is well suited to an equity growth position. The portfolio is currently 100% cash, so the opportunity cost of inaction is real over a decade.\n\n**Why only 58 shares (not the full 117 affordable):** The diversification rule caps any single holding at 50% of total portfolio value. 58 × 128 = 7,424 EGP (49.5%); 59 shares would breach the cap. This also serves as a natural risk limit given the evidence gaps below.\n\n**AMBIGUOUS figures not used:** The Basic EPS values (18.25 for FY2025 and 14.72 for FY2024) carry a page-level unit of 'EGP thousands' that conflicts with the conventional per-share unit. Because the unit is ambiguous, I have not used these figures in any calculation. Consequently, I cannot confirm a trailing P/E ratio or a precise EPS growth rate. The qualitative observation that EPS appears to have risen is noted but not relied upon quantitatively.\n\n**Key risks and evidence gaps (material for a 10-year bank holding):**\n1. No credit-quality data: NPL ratio, provision expense, and loan-loss coverage are absent. A 48% loan expansion could be masking deteriorating asset quality that would surface in a later cycle.\n2. No capital-adequacy data: CET1, Tier 1, or total capital ratios are not in the evidence. Aggressive lending without visible capital build-up is a structural risk.\n3. Funding mismatch: Loan growth (48%) far outpaces deposit growth (14%), implying reliance on wholesale or interbank funding that is more expensive and cyclical.\n4. Only two periods (FY2024, FY2025) from a condensed report: no multi-year trend, no segment data, no non-interest income, no cost breakdown, no tax line, no dividend information.\n5. The source is a condensed consolidated statement; full notes and related-party disclosures are unavailable.\n\n**Uncertainty statement:** This recommendation is based on a narrow evidence set. The positive growth signals are real but untested over multiple cycles. The absence of credit-quality and capital data means I cannot rule out a future impairment event or regulatory constraint. The 10-year horizon and the investor's high loss tolerance make a 50%-capped position tolerable, but this is not a high-conviction call. If the investor can obtain the full annual report (NPLs, capital ratios, multi-year P&L), that would materially strengthen or weaken the case. This is guidance, not a guarantee of returns.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-07",
+        "stated_value": 507953766000.0,
+        "statement": "COMI net loans and advances to customers at Dec 31, 2025: 507,953,766 thousand EGP = 507,953,766,000 EGP"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-08",
+        "stated_value": 343542674000.0,
+        "statement": "COMI net loans and advances to customers at Dec 31, 2024: 343,542,674 thousand EGP = 343,542,674,000 EGP"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-28",
+        "stated_value": 1110395693000.0,
+        "statement": "COMI due to customers (deposits) at Dec 31, 2025: 1,110,395,693 thousand EGP = 1,110,395,693,000 EGP"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-29",
+        "stated_value": 972595958000.0,
+        "statement": "COMI due to customers (deposits) at Dec 31, 2024: 972,595,958 thousand EGP = 972,595,958,000 EGP"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-05",
+        "stated_value": 107699631000.0,
+        "statement": "COMI net interest income FY2025: 107,699,631 thousand EGP = 107,699,631,000 EGP"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-06",
+        "stated_value": 91064222000.0,
+        "statement": "COMI net interest income FY2024: 91,064,222 thousand EGP = 91,064,222,000 EGP"
+      }
+    ],
+    "unused_figures": [
+      "Basic EPS FY2025 = 18.25 [COMI-COMI_FY2025_consolidated_condensed_en-p5-39] – AMBIGUOUS: page unit says 'EGP thousands' but EPS is conventionally per-share; cannot confirm whether the figure is 18.25 EGP/share or 18,250 EGP/share. Affects: P/E ratio calculation and quantitative EPS growth rate.",
+      "Basic EPS FY2024 = 14.72 [COMI-COMI_FY2025_consolidated_condensed_en-p5-40] – AMBIGUOUS: same unit conflict as above. Affects: year-over-year EPS growth calculation and any per-share valuation metric."
+    ],
+    "limitations": [
+      "No NPL ratio, provision expense, or loan-loss coverage data available; credit quality of the 48%-grown loan book is unassessed.",
+      "No capital adequacy ratios (CET1, Tier 1, total capital) in the evidence; cannot judge whether the bank is adequately capitalised for its growth.",
+      "Only two fiscal periods (FY2024, FY2025) from a condensed report; no multi-year trend to distinguish a one-off jump from structural growth.",
+      "No non-interest income, operating cost, tax, or dividend data; full profitability picture is incomplete.",
+      "EPS unit ambiguity prevents any per-share valuation (P/E, P/B) from being computed.",
+      "The 50% diversification cap limits the position to 58 shares regardless of conviction level."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 7576.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 58
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": {
+    "financial": "\n\n# COMI (Commercial International Bank of Egypt) – Evidence Analysis\n\n## 1. Profitability\n\n| Metric | FY 2025 | FY 2024 | YoY Δ |\n|---|---|---|---|\n| Net interest income | 107,699,631,000 EGP [COMI-COMI_FY2025_consolidated_condensed_en-p5-05] | 91,064,222,000 EGP [COMI-COMI_FY2025_consolidated_condensed_en-p5-06] | +18.3 % |\n| Basic EPS | 18.25 EGP [COMI-COMI_FY2025_consolidated_condensed_en-p5-39] | 14.72 EGP [COMI-COMI_FY2025_consolidated_condensed_en-p5-40] | +24.0 % |\n\n- NII growth of ~18 % and EPS growth of ~24 % indicate expanding earnings power.\n- At the cutoff price of 128.00 EGP, the trailing P/E is ≈ 7.0× (128.00 / 18.25). This is low by global-banking standards, though Egyptian-listed banks often trade at compressed multiples.\n\n> **AMBIGUOUS – EPS unit.** The page-level unit line reads *\"All amounts are shown in EGP thousands\"* [COMI-COMI_FY2025_consolidated_condensed_en-p5-39]. EPS is conventionally expressed in EGP **per share**, not in thousands. The printed values (18.25 / 14.72) are used as-is; if the \"thousands\" unit were applied literally, EPS would be 18,250 EGP, which is implausible. I flag this and do **not** compute a P/E from the thousands-scaled figure.\n\n## 2. Growth\n\n| Item | Dec 31 2025 | Dec 31 2024 | YoY Δ |\n|---|---|---|---|\n| Loans & advances, net | 507,953,766,000 EGP [COMI-COMI_FY2025_consolidated_condensed_en-p4-07] | 343,542,674,000 EGP [COMI-COMI_FY2025_consolidated_condensed_en-p4-08] | **+47.9 %** |\n| Due to customers (deposits) | 1,110,395,693,000 EGP [COMI-COMI_FY2025_consolidated_condensed_en-p4-28] | 972,595,958,000 EGP [COMI-COMI_FY2025_consolidated_condensed_en-p4-29] | +14.2 % |\n\n- The loan book expanded by roughly **48 %** in one year, while the deposit base grew only **14 %**.\n- Loan-to-deposit ratio rose from ≈ 35.3 % (2024) to ≈ 45.7 % (2025), a ~10 pp jump.\n- For a 10-year, high-growth mandate, the asset-side growth is impressive, but the funding gap is the key question (see Risks).\n\n## 3. Balance-Sheet Observations\n\n- Total customer deposits of ~1.11 trillion EGP [COMI-COMI_FY2025_consolidated_condensed_en-p4-28] dwarf the loan book of ~0.51 trillion EGP [COMI-COMI_FY2025_consolidated_condensed_en-p4-07], leaving a large liquidity cushion on the surface.\n- However, the **rate** of loan growth (48 %) far outpaces deposit growth (14 %), so the cushion is narrowing quickly.\n- No data on capital adequacy (CET1, Tier 1), liquidity coverage ratio, or off-balance-sheet exposures are present in the evidence set.\n\n## 4. Risks & Gaps in the Evidence\n\n| Risk / Gap | Detail |\n|---|---|\n| **Funding-asset mismatch** | 48 % loan growth vs 14 % deposit growth implies the bank is funding new loans from non-deposit sources (wholesale, interbank, or parent). Sustaining this is costly and cyclical. |\n| **Credit-quality data absent** | No NPL ratio, no provision expense, no loan-loss coverage ratio in the provided evidence. A 48 % loan expansion could be masking deteriorating asset quality. |\n| **Capital data absent** | No CET1 or total capital ratio. Aggressive lending without visible capital build-up is a red flag. |\n| **Only two periods** | 2024 and 2025 only; no multi-year trend to judge whether the 2025 jump is a one-off or a structural shift. |\n| **Condensed report** | The source is a *consolidated condensed* statement; full notes, segment data, and related-party disclosures are not available here. |\n| **EPS unit ambiguity** | Flagged above; affects any per-share valuation metric. |\n| **No non-interest income, costs, or tax line** | Cannot assess operating leverage or margin trajectory beyond NII. |\n\n## 5. Data-Quality Summary\n\n- All eight evidence items are tagged **verified** and come from a single PDF (FY 2025 consolidated condensed, English edition).\n- Figures are internally consistent (the 2024 column appears identically in both the 2025 and 2024 row citations, confirming no transcription error).\n- The principal data-quality caveat is the **page-level unit line** (\"EGP thousands\") applied to an EPS row, which is conventionally in EGP per share. I have treated the EPS values as printed (18.25 / 14.72 EGP) and flagged the ambiguity.\n- The evidence set is **narrow**: four balance-sheet/income line items and one EPS figure. It does not support a full fundamental valuation or a credit-risk assessment.\n\n## 6. Summary for the Decision Agent\n\n- **Positive signals:** Double-digit NII and EPS growth; a large deposit base; a low trailing P/E (≈ 7×) if the EPS unit is per-share.\n- **Caution signals:** Very fast loan growth (≈ 48 %) outpacing deposit growth (≈ 14 %); no visibility into credit quality, capital adequacy, or funding costs; only two years of data from a condensed report.\n- **Investor-fit note (factual, not a recommendation):** The investor's 10-year horizon and high loss tolerance are consistent with a growth-oriented equity position, but the evidence set is too thin to confirm that COMI's growth is sustainable or that the balance sheet can absorb a credit cycle. The missing NPL, capital, and funding-cost data are material gaps for a 10-year holding decision.\n\n*No action is recommended here; the above is an evidence-only analysis for the decision agent.*",
+    "investor": "\n\n# Investor-Suitability Assessment\n\n## 1. Horizon & Growth Objective\n\nA **10-year horizon** with a stated goal of **high growth** is well suited to equity-type, growth-oriented assets. The long time frame allows the investor to ride out multi-year drawdowns and benefit from compounding, which is the primary engine of equity growth. There is no tension between the horizon and the objective.\n\n## 2. Liquidity Needs\n\nThe investor reports **no withdrawals planned** over the horizon. This means:\n\n- No portion of the portfolio needs to be ring-fenced for near-term spending.\n- The entire cash balance can, in principle, be committed to longer-duration or less-liquid instruments without creating a funding gap.\n\n## 3. Loss Tolerance & Capacity\n\n| Dimension | Assessment |\n|---|---|\n| **Willingness** to accept losses | High – the investor is psychologically comfortable with significant drawdowns. |\n| **Financial capacity** to absorb losses | High – the investor can sustain a large loss without jeopardising essential living expenses or other obligations. |\n\nTogether these support a **high-risk / high-growth allocation** (e.g., a concentrated or fully-equity growth portfolio) rather than a defensive or balanced mix.\n\n## 4. Current Concentration\n\nThe portfolio holds **no securities whatsoever**. There is therefore:\n\n- **No single-issuer concentration** to manage.\n- **No sector or style tilt** to rebalance.\n- **No position that must be sold** to free up capital.\n\nThe portfolio is 100 % cash, which is the opposite of concentrated; the \"risk\" here is opportunity cost (cash earning little or nothing in a growth-oriented strategy).\n\n## 5. Cash Available to Commit\n\n| Item | Amount (EGP) |\n|---|---|\n| Cash on hand | **15,000** |\n| Holdings to sell | None |\n| **Total deployable cash** | **15,000** |\n\nBecause there are no liquidity obligations and no existing positions, the **full 15,000 EGP is free to commit**. At the current COMI price of 128 EGP/share, that equates to roughly **117 whole shares** (15,000 ÷ 128 ≈ 117.2), leaving a residual of about 24 EGP.\n\n## 6. What the Portfolio Allows / Constrains\n\n- **Can be sold:** Nothing – there are no holdings.\n- **Free cash:** The entire 15,000 EGP.\n- **Constraints:** None identified. No minimum-lot or margin requirements are noted in the profile. The only practical constraint is the absolute size of the capital (15,000 EGP), which limits the number of distinct positions the investor can hold if diversification across many names is desired.\n\n## 7. Suitability Summary\n\nThe investor's profile (10-year horizon, high-growth mandate, no liquidity needs, high loss tolerance and capacity) is **fully consistent with a high-equity, growth-oriented allocation**. The current 100 %-cash position represents the maximum amount of uncommitted capital, and the entire 15,000 EGP is available for deployment. There are no existing positions that would need to be liquidated, and no concentration that would need to be unwound. The principal consideration is simply the modest absolute size of the capital, which may limit the degree of diversification achievable in a single- or few-name portfolio.\n\n*This assessment describes what the investor's profile and current holdings permit. It does not recommend a specific security, action, or allocation.*"
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 31.914,
+      "input_tokens": 1501,
+      "output_tokens": 3597,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 12.612,
+      "input_tokens": 1494,
+      "output_tokens": 1442,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 40.8,
+      "input_tokens": 4232,
+      "output_tokens": 4568,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 85.332
+}

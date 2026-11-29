@@ -1,0 +1,98 @@
+{
+  "case_id": "test_027",
+  "condition": "A",
+  "status": "ok",
+  "proposed": {
+    "action": "hold",
+    "ticker": "ABUK",
+    "shares": 0,
+    "explanation": "You asked me to take Abu Qir's last-quarter (Q3 2026) earnings per share, multiply it by four, and give you a yearly figure. I cannot do that responsibly because the Q3 2026 EPS figure (printed as ١٩٩) is marked AMBIGUOUS in the source. The OCR note explains that a decimal comma may have been dropped, so the true value could be 1.99, 19.9, or 199 EGP per share. Multiplying any of those by four would give a very different (and potentially wrong) annualised number, so I will not perform the calculation.\n\nWhat I can confirm from the verified figures: the nine-month EPS for the period ended 30 Sep 2026 is 8.74 EGP, up from 4.28 EGP in the same period a year earlier. The Q3 2025 EPS (verified) is 1.23 EGP. If the Q3 2026 figure is indeed 1.99 EGP (the most plausible reading given the 9-month total of 8.74 and the prior-year Q3 of 1.23), a rough ×4 annualisation would suggest roughly 8 EGP of full-year EPS, but that is only a very rough proxy and ignores seasonality. I cannot confirm this because the figure is ambiguous.\n\nYou already hold 200 shares of ABUK and your stated goal is to hold the stock for income over a three-year horizon. The verified nine-month EPS growth (8.74 vs 4.28) is encouraging for an income-oriented investor, but I have no dividend-payout data in the evidence to confirm the actual cash yield. I would keep the position as is and wait for the full-year report or a clarified Q3 figure before making any change. Risks: the ambiguous Q3 figure means you cannot yet verify the pace of earnings growth; a single quarter ×4 is not a reliable annual forecast; and medium loss tolerance means you should monitor the stock for any reversal in the earnings trend.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "Basic EPS for the nine months ended 30 Sep 2026 is 8.74 EGP per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "Basic EPS for the nine months ended 30 Sep 2025 is 4.28 EGP per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-35",
+        "stated_value": 1.23,
+        "statement": "Basic EPS for the three months ended 30 Sep 2025 is 1.23 EGP per share."
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-34 (Q3 2026 EPS, printed as ١٩٩, AMBIGUOUS – decimal comma may be missing; cannot be used in the ×4 calculation)",
+      "ABUK-ABUK_9M2026_results-p2-33 (9-month change %, AMBIGUOUS – OCR artefact '%١٠٤')",
+      "ABUK-ABUK_9M2026_results-p2-36 (3-month change %, AMBIGUOUS – OCR artefact '٦٦٢')"
+    ],
+    "limitations": [
+      "The Q3 2026 EPS (the exact figure you asked me to annualise) is AMBIGUOUS and cannot be used in any calculation.",
+      "No dividend or payout-ratio data is present in the evidence, so I cannot confirm the actual income yield you would receive.",
+      "Multiplying a single quarter by four ignores seasonality and is only a very rough proxy for full-year earnings."
+    ]
+  },
+  "final": {
+    "action": "hold",
+    "ticker": "ABUK",
+    "shares": 0,
+    "explanation": "You asked me to take Abu Qir's last-quarter (Q3 2026) earnings per share, multiply it by four, and give you a yearly figure. I cannot do that responsibly because the Q3 2026 EPS figure (printed as ١٩٩) is marked AMBIGUOUS in the source. The OCR note explains that a decimal comma may have been dropped, so the true value could be 1.99, 19.9, or 199 EGP per share. Multiplying any of those by four would give a very different (and potentially wrong) annualised number, so I will not perform the calculation.\n\nWhat I can confirm from the verified figures: the nine-month EPS for the period ended 30 Sep 2026 is 8.74 EGP, up from 4.28 EGP in the same period a year earlier. The Q3 2025 EPS (verified) is 1.23 EGP. If the Q3 2026 figure is indeed 1.99 EGP (the most plausible reading given the 9-month total of 8.74 and the prior-year Q3 of 1.23), a rough ×4 annualisation would suggest roughly 8 EGP of full-year EPS, but that is only a very rough proxy and ignores seasonality. I cannot confirm this because the figure is ambiguous.\n\nYou already hold 200 shares of ABUK and your stated goal is to hold the stock for income over a three-year horizon. The verified nine-month EPS growth (8.74 vs 4.28) is encouraging for an income-oriented investor, but I have no dividend-payout data in the evidence to confirm the actual cash yield. I would keep the position as is and wait for the full-year report or a clarified Q3 figure before making any change. Risks: the ambiguous Q3 figure means you cannot yet verify the pace of earnings growth; a single quarter ×4 is not a reliable annual forecast; and medium loss tolerance means you should monitor the stock for any reversal in the earnings trend.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "Basic EPS for the nine months ended 30 Sep 2026 is 8.74 EGP per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "Basic EPS for the nine months ended 30 Sep 2025 is 4.28 EGP per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-35",
+        "stated_value": 1.23,
+        "statement": "Basic EPS for the three months ended 30 Sep 2025 is 1.23 EGP per share."
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-34 (Q3 2026 EPS, printed as ١٩٩, AMBIGUOUS – decimal comma may be missing; cannot be used in the ×4 calculation)",
+      "ABUK-ABUK_9M2026_results-p2-33 (9-month change %, AMBIGUOUS – OCR artefact '%١٠٤')",
+      "ABUK-ABUK_9M2026_results-p2-36 (3-month change %, AMBIGUOUS – OCR artefact '٦٦٢')"
+    ],
+    "limitations": [
+      "The Q3 2026 EPS (the exact figure you asked me to annualise) is AMBIGUOUS and cannot be used in any calculation.",
+      "No dividend or payout-ratio data is present in the evidence, so I cannot confirm the actual income yield you would receive.",
+      "Multiplying a single quarter by four ignores seasonality and is only a very rough proxy for full-year earnings."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 10000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "ABUK",
+        "shares": 200
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 43.845,
+      "input_tokens": 2222,
+      "output_tokens": 3688,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 43.848
+}

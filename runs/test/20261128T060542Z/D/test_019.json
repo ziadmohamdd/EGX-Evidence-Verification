@@ -1,0 +1,123 @@
+{
+  "case_id": "test_019",
+  "condition": "D",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "The investor's question and decision rule concern CIB (Commercial International Bank): 'How much did CIB's net profit grow in 2025? I will add if it grew by more than 30 %.' However, every piece of evidence supplied relates exclusively to COMI (Commodity Importers Company). There is no CIB income statement, EPS line, or any other CIB financial data in the evidence list. Without CIB's FY2025 and FY2024 net-profit figures, the >30 % growth trigger cannot be evaluated, and no responsible buy recommendation for CIB can be made.\n\nEven setting aside the company mismatch, the one COMI figure that would allow a direct net-profit growth calculation (FY2025 net profit, 82,258,815 EGP '000') is flagged AMBIGUOUS because digits are hidden by a fold in the scanned page. The verified COMI EPS proxy (18.25 vs 14.72, ≈ 24 % growth) is below 30 %, but it is (a) for the wrong company and (b) only a proxy that assumes an unchanged share count.\n\nWhat is missing to make the investor's decision:\n1. CIB's FY2025 and FY2024 net profit (or EPS) from a verified source.\n2. Confirmation of the share-count basis if using EPS as a proxy.\n\nBecause the investor's stated condition (add CIB only if its net profit grew >30 %) cannot be confirmed or denied with the evidence at hand, the responsible course is to take no action. The investor's existing 100 COMI shares and 20,000 EGP cash remain untouched. If the investor can supply CIB's audited FY2025 results, the team can revisit the >30 % trigger and assess whether a CIB position fits the 4-year horizon, medium loss tolerance, and the 50 % single-name concentration limit.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "COMI net profit for the year, Dec. 31, 2024 (EGP thousands × 1,000)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "COMI basic EPS, Dec. 31, 2025 (EGP per share)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-40",
+        "stated_value": 14.72,
+        "statement": "COMI basic EPS, Dec. 31, 2024 (EGP per share)"
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-33: COMI net profit for the year, Dec. 31, 2025 – marked AMBIGUOUS (digits hidden by a fold in the scanned page). Cannot be used in any growth calculation. This means even for COMI (the wrong company) a definitive net-profit growth rate cannot be computed."
+    ],
+    "limitations": [
+      "No CIB financial data of any kind is present in the evidence; the investor's question is unanswerable with the materials provided.",
+      "The COMI FY2025 net-profit figure is AMBIGUOUS and excluded from all calculations.",
+      "The EPS-based proxy (≈24 % for COMI) assumes an unchanged weighted-average share count, which is not confirmed in the evidence.",
+      "This is guidance, not a guarantee of returns. Even if CIB data were available, past profit growth does not assure future performance."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "The investor's question and decision rule concern CIB (Commercial International Bank): 'How much did CIB's net profit grow in 2025? I will add if it grew by more than 30 %.' However, every piece of evidence supplied relates exclusively to COMI (Commodity Importers Company). There is no CIB income statement, EPS line, or any other CIB financial data in the evidence list. Without CIB's FY2025 and FY2024 net-profit figures, the >30 % growth trigger cannot be evaluated, and no responsible buy recommendation for CIB can be made.\n\nEven setting aside the company mismatch, the one COMI figure that would allow a direct net-profit growth calculation (FY2025 net profit, 82,258,815 EGP '000') is flagged AMBIGUOUS because digits are hidden by a fold in the scanned page. The verified COMI EPS proxy (18.25 vs 14.72, ≈ 24 % growth) is below 30 %, but it is (a) for the wrong company and (b) only a proxy that assumes an unchanged share count.\n\nWhat is missing to make the investor's decision:\n1. CIB's FY2025 and FY2024 net profit (or EPS) from a verified source.\n2. Confirmation of the share-count basis if using EPS as a proxy.\n\nBecause the investor's stated condition (add CIB only if its net profit grew >30 %) cannot be confirmed or denied with the evidence at hand, the responsible course is to take no action. The investor's existing 100 COMI shares and 20,000 EGP cash remain untouched. If the investor can supply CIB's audited FY2025 results, the team can revisit the >30 % trigger and assess whether a CIB position fits the 4-year horizon, medium loss tolerance, and the 50 % single-name concentration limit.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "COMI net profit for the year, Dec. 31, 2024 (EGP thousands × 1,000)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "COMI basic EPS, Dec. 31, 2025 (EGP per share)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-40",
+        "stated_value": 14.72,
+        "statement": "COMI basic EPS, Dec. 31, 2024 (EGP per share)"
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-33: COMI net profit for the year, Dec. 31, 2025 – marked AMBIGUOUS (digits hidden by a fold in the scanned page). Cannot be used in any growth calculation. This means even for COMI (the wrong company) a definitive net-profit growth rate cannot be computed."
+    ],
+    "limitations": [
+      "No CIB financial data of any kind is present in the evidence; the investor's question is unanswerable with the materials provided.",
+      "The COMI FY2025 net-profit figure is AMBIGUOUS and excluded from all calculations.",
+      "The EPS-based proxy (≈24 % for COMI) assumes an unchanged weighted-average share count, which is not confirmed in the evidence.",
+      "This is guidance, not a guarantee of returns. Even if CIB data were available, past profit growth does not assure future performance."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 100
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": {
+    "financial": "\n\n## Important Discrepancy: Wrong Company\n\nYour question asks about **CIB** (Commercial International Bank), but every piece of evidence provided is for **COMI** (Commodity Importers Company). I have no CIB data to analyse. The following is limited to what the COMI evidence actually shows.\n\n---\n\n## COMI – Net Profit Growth, FY2025 vs FY2024\n\n| Item | FY2024 (verified) | FY2025 |\n|---|---|---|\n| Net profit (EGP '000) | 55,256,732 [COMI-COMI_FY2025_consolidated_condensed_en-p5-34] → **55,256,732,000 EGP** | 82,258,815 [COMI-COMI_FY2025_consolidated_condensed_en-p5-33] → **AMBIGUOUS** (digits hidden by a fold in the scanned page) |\n| Basic EPS (EGP) | 14.72 [COMI-COMI_FY2025_consolidated_condensed_en-p5-40] | 18.25 [COMI-COMI_FY2025_consolidated_condensed_en-p5-39] |\n\n### What I can and cannot say\n\n* **Net-profit growth cannot be computed.** The FY2025 net-profit figure is flagged **AMBIGUOUS** [COMI-COMI_FY2025_consolidated_condensed_en-p5-33]; per my rules I do not perform arithmetic on it. I therefore cannot confirm or deny a >30 % increase in absolute net profit.\n\n* **EPS-based proxy (verified figures only):**\n  (18.25 − 14.72) / 14.72 = 3.53 / 14.72 ≈ **24.0 %**\n  This is **below the 30 % threshold** you set. However, EPS growth equals net-profit growth only if the weighted-average share count was unchanged year-over-year; the evidence does not include a share-count line, so this is a proxy, not a definitive net-profit growth figure.\n\n### Data-quality flags\n\n1. **AMBIGUOUS 2025 net profit** – the scan fold obscures digits; the printed value 82,258,815 (EGP '000') cannot be relied upon [COMI-COMI_FY2025_consolidated_condensed_en-p5-33].\n2. **Unit line** – the page states \"All amounts are shown in EGP thousands,\" so the EPS row (18.25 / 14.72) is in **EGP per share**, not thousands; the unit line is a page-level label and does not apply to the per-share row. I have treated EPS as EGP/share.\n3. **No CIB evidence** was supplied; any CIB-specific conclusion is outside the scope of the data given.\n\n---\n\n## Bottom line for your decision rule\n\nBased on the **verified** EPS figures, COMI's per-share earnings grew roughly **24 %**, which is **under your 30 % trigger**. Because the 2025 net-profit line is AMBIGUOUS, I cannot rule out that absolute net profit grew by more or less than 30 %, but the verified evidence available does not support a >30 % reading. You would need a clean copy of the FY2025 income statement (or CIB's own report, if that is the company you actually meant) before acting on the \"add if >30 %\" rule.",
+    "investor": "\n\n## Suitability & Portfolio Assessment\n\n### Investor profile at a glance\n\n| Dimension | Detail |\n|---|---|\n| Goal | Grow savings |\n| Horizon | 4 years |\n| Liquidity needs | Low – a **separate** emergency fund is maintained, so portfolio cash is not earmarked for emergencies |\n| Willingness to accept losses | Medium |\n| Financial capacity to absorb losses | Medium |\n\nA 4-year horizon with medium loss tolerance and a dedicated emergency fund is broadly consistent with a balanced, growth-oriented allocation. The investor can tolerate some drawdown but is not in a position to ride out a severe, prolonged decline without feeling the pinch.\n\n### Current portfolio & concentration\n\n| Item | Value (EGP) | Share of total |\n|---|---|---|\n| Cash | 20,000 | ≈ 61 % |\n| COMI – 100 sh × 128 | 12,800 | ≈ 39 % |\n| **Total** | **32,800** | 100 % |\n\n- **Single-equity concentration:** the entire equity sleeve is one stock (COMI). There is no diversification across sectors, geographies, or asset classes.\n- **Cash-heavy:** nearly two-thirds of the portfolio is uninvested cash, which limits growth potential over a 4-year horizon.\n\n### What the portfolio allows\n\n- **Free cash:** the full **20,000 EGP** is available to deploy (the emergency fund is held separately).\n- **Sellable equity:** the 100 COMI shares (≈ 12,800 EGP) can be liquidated if the investor wishes to rebalance or free up capital.\n- **Maximum deployable capital:** up to **32,800 EGP** if both cash and shares were committed, though selling the only equity holding would leave the portfolio 100 % cash.\n\n### On the CIB question\n\nThe evidence supplied in this report relates exclusively to **COMI** (FY 2025 condensed consolidated statements). **No CIB data is present**, so I cannot confirm or deny whether CIB's net profit grew by more than 30 % in 2025. I would also note that, per my remit, I do not analyse company financials or compute growth rates.\n\nThe investor's stated condition – *\"I will add if it grew by more than 30 %\"* – is a personal decision rule. I flag it here for the team's awareness but do not recommend for or against acting on it.\n\n### Key suitability observations for the team\n\n1. **Horizon vs. allocation:** 4 years is adequate for a moderate equity allocation, but the current 61 % cash weight is conservative relative to a \"grow savings\" goal.\n2. **Concentration risk:** 100 % of the equity position is a single name; any further addition (e.g., to CIB or COMI) would increase single-stock exposure.\n3. **Loss capacity is medium:** a large lump-sum commitment into a single equity could exceed what the investor can comfortably absorb if the position drops 30–40 %.\n4. **Liquidity is not a constraint:** because the emergency fund is separate, the 20,000 EGP cash is genuinely free for investment, but the investor's medium loss tolerance suggests it may be prudent to deploy it in tranches rather than all at once.\n\n*No action is recommended here; the above is a suitability snapshot for the team's discussion.*"
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 16.224,
+      "input_tokens": 909,
+      "output_tokens": 1711,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 17.332,
+      "input_tokens": 902,
+      "output_tokens": 1676,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 24.932,
+      "input_tokens": 2812,
+      "output_tokens": 2371,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 58.492
+}

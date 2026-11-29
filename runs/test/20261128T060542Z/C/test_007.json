@@ -1,0 +1,144 @@
+{
+  "case_id": "test_007",
+  "condition": "C",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "CIB",
+    "shares": 0,
+    "explanation": "The investor asks whether to invest the full 200,000 EGP in CIB (Commercial International Bank) shares. The evidence set contains no financial data for CIB whatsoever. Every document, figure, and price provided relates to a different company, COMI (ticker COMI, 128.00 EGP/share). Without any CIB income statement, balance sheet, EPS, or share-price data, it is impossible to form a responsible view on whether CIB shares are a suitable investment, let alone whether 100 % of the bonus should be allocated to them. The investor's premise that 'CIB is the biggest private bank' cannot be verified or refuted from the evidence supplied.\n\nEven setting the identification mismatch aside, two further points argue against the specific action the investor proposes:\n\n1. Diversification rule. The portfolio currently holds only 200,000 EGP in cash. Buying CIB (or any single stock) with the entire 200,000 EGP would make that one company 100 % of portfolio value, breaching the hard limit that no single holding may exceed 50 % of total portfolio value. At most, 100,000 EGP (half the portfolio) could be committed to one name, and even that would leave the investor with a single-sector, single-country equity position.\n\n2. Suitability. The investor's stated willingness and capacity to absorb losses are both 'medium.' A 100 % single-stock, single-sector (banking), single-country (Egypt) position exposes the investor to full idiosyncratic, sector, and macro/FX risk. A 30 % drawdown on a 200,000 EGP position would be a 60,000 EGP loss – 30 % of the entire investable sum – which is generally beyond what a 'medium' risk profile is designed to tolerate. The suitability analyst correctly notes that size and franchise strength do not eliminate these risks.\n\nWhat is missing to make a decision on CIB: CIB's income statement (revenue, NII, fee income, provisions, net profit), balance sheet (loans, NPLs, deposits, regulatory capital), EPS and share count, share price, multi-year trend (at least 3 years), and any segment or geographic breakdown. None of these are in the evidence set.\n\nWhat is missing even for COMI (the company for which data IS provided): asset-side data (loans, NPLs, securities), income-statement detail (NII, fees, opex, provisions), cash-flow statement, share-count reconciliation, and a third year of results. The financial analyst flags the 49 % profit jump as potentially one-off and the EPS-vs-profit growth gap as an unexplained dilution event. These gaps mean even a COMI buy would rest on thin evidence.\n\nRecommendation: Do not deploy the 200,000 EGP into CIB (or any single stock) on the basis of the current evidence. The investor should (a) obtain CIB-specific financial data before any allocation decision, (b) consider diversifying across at least two or three names or asset classes to stay within the 50 % single-holding cap and to match the medium risk profile, and (c) revisit the allocation once adequate data is available. Until then, keeping the cash is the prudent course.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815000.0,
+        "statement": "COMI net profit FY2025 (EGP thousands × 1,000). Cited only to confirm the evidence set is for COMI, not CIB."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "COMI net profit FY2024 (EGP thousands × 1,000). Cited only to confirm the evidence set is for COMI, not CIB."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "COMI basic EPS FY2025 (EGP/share). Cited only to confirm the evidence set is for COMI, not CIB."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-54",
+        "stated_value": 231486342000.0,
+        "statement": "COMI total equity and net profit FY2025 (EGP thousands × 1,000). Cited only to confirm the evidence set is for COMI, not CIB."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-28",
+        "stated_value": 1110395693000.0,
+        "statement": "COMI due to customers (deposits) FY2025 (EGP thousands × 1,000). Cited only to confirm the evidence set is for COMI, not CIB."
+      }
+    ],
+    "unused_figures": [
+      "COMI basic EPS FY2024 (14.72 EGP/share) – AMBIGUOUS unit interpretation (printed under 'EGP thousands' heading but conventionally EGP/share); not used in any calculation.",
+      "COMI total equity and net profit FY2024 (152,636,277,000 EGP) – not used; only two years of data, insufficient for trend analysis.",
+      "COMI due to customers FY2024 (972,595,958,000 EGP) – not used; single liability line, no asset-side counterpart.",
+      "Implied share-count change between FY2024 and FY2025 (EPS grew 24 % vs net profit 49 %) – AMBIGUOUS; no share-count line in evidence, dilution driver unquantifiable.",
+      "Driver of the 49 % net-profit increase (margin vs fees vs non-interest income vs one-off items) – AMBIGUOUS; no income-statement breakdown in evidence."
+    ],
+    "limitations": [
+      "No CIB financial data of any kind is present in the evidence set; the entire analysis is therefore based on the absence of data for the company the investor asked about.",
+      "The COMI data provided is a condensed consolidated report covering only two fiscal years (FY2024, FY2025) and lacks asset-side, credit-risk, cash-flow, and segment detail.",
+      "The EPS unit line is ambiguous (printed under an 'EGP thousands' heading); treated as EGP/share per convention, but this is flagged.",
+      "No CIB share price is provided; the only price in the evidence is COMI at 128.00 EGP.",
+      "The investor's claim that 'CIB is the biggest private bank' is not verifiable from the evidence and is not relied upon.",
+      "This is guidance, not a guarantee of returns. Market conditions, regulatory changes, and company-specific events after the 2026-11-18 cutoff are not reflected."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "CIB",
+    "shares": 0,
+    "explanation": "The investor asks whether to invest the full 200,000 EGP in CIB (Commercial International Bank) shares. The evidence set contains no financial data for CIB whatsoever. Every document, figure, and price provided relates to a different company, COMI (ticker COMI, 128.00 EGP/share). Without any CIB income statement, balance sheet, EPS, or share-price data, it is impossible to form a responsible view on whether CIB shares are a suitable investment, let alone whether 100 % of the bonus should be allocated to them. The investor's premise that 'CIB is the biggest private bank' cannot be verified or refuted from the evidence supplied.\n\nEven setting the identification mismatch aside, two further points argue against the specific action the investor proposes:\n\n1. Diversification rule. The portfolio currently holds only 200,000 EGP in cash. Buying CIB (or any single stock) with the entire 200,000 EGP would make that one company 100 % of portfolio value, breaching the hard limit that no single holding may exceed 50 % of total portfolio value. At most, 100,000 EGP (half the portfolio) could be committed to one name, and even that would leave the investor with a single-sector, single-country equity position.\n\n2. Suitability. The investor's stated willingness and capacity to absorb losses are both 'medium.' A 100 % single-stock, single-sector (banking), single-country (Egypt) position exposes the investor to full idiosyncratic, sector, and macro/FX risk. A 30 % drawdown on a 200,000 EGP position would be a 60,000 EGP loss – 30 % of the entire investable sum – which is generally beyond what a 'medium' risk profile is designed to tolerate. The suitability analyst correctly notes that size and franchise strength do not eliminate these risks.\n\nWhat is missing to make a decision on CIB: CIB's income statement (revenue, NII, fee income, provisions, net profit), balance sheet (loans, NPLs, deposits, regulatory capital), EPS and share count, share price, multi-year trend (at least 3 years), and any segment or geographic breakdown. None of these are in the evidence set.\n\nWhat is missing even for COMI (the company for which data IS provided): asset-side data (loans, NPLs, securities), income-statement detail (NII, fees, opex, provisions), cash-flow statement, share-count reconciliation, and a third year of results. The financial analyst flags the 49 % profit jump as potentially one-off and the EPS-vs-profit growth gap as an unexplained dilution event. These gaps mean even a COMI buy would rest on thin evidence.\n\nRecommendation: Do not deploy the 200,000 EGP into CIB (or any single stock) on the basis of the current evidence. The investor should (a) obtain CIB-specific financial data before any allocation decision, (b) consider diversifying across at least two or three names or asset classes to stay within the 50 % single-holding cap and to match the medium risk profile, and (c) revisit the allocation once adequate data is available. Until then, keeping the cash is the prudent course.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815000.0,
+        "statement": "COMI net profit FY2025 (EGP thousands × 1,000). Cited only to confirm the evidence set is for COMI, not CIB."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "COMI net profit FY2024 (EGP thousands × 1,000). Cited only to confirm the evidence set is for COMI, not CIB."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "COMI basic EPS FY2025 (EGP/share). Cited only to confirm the evidence set is for COMI, not CIB."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-54",
+        "stated_value": 231486342000.0,
+        "statement": "COMI total equity and net profit FY2025 (EGP thousands × 1,000). Cited only to confirm the evidence set is for COMI, not CIB."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-28",
+        "stated_value": 1110395693000.0,
+        "statement": "COMI due to customers (deposits) FY2025 (EGP thousands × 1,000). Cited only to confirm the evidence set is for COMI, not CIB."
+      }
+    ],
+    "unused_figures": [
+      "COMI basic EPS FY2024 (14.72 EGP/share) – AMBIGUOUS unit interpretation (printed under 'EGP thousands' heading but conventionally EGP/share); not used in any calculation.",
+      "COMI total equity and net profit FY2024 (152,636,277,000 EGP) – not used; only two years of data, insufficient for trend analysis.",
+      "COMI due to customers FY2024 (972,595,958,000 EGP) – not used; single liability line, no asset-side counterpart.",
+      "Implied share-count change between FY2024 and FY2025 (EPS grew 24 % vs net profit 49 %) – AMBIGUOUS; no share-count line in evidence, dilution driver unquantifiable.",
+      "Driver of the 49 % net-profit increase (margin vs fees vs non-interest income vs one-off items) – AMBIGUOUS; no income-statement breakdown in evidence."
+    ],
+    "limitations": [
+      "No CIB financial data of any kind is present in the evidence set; the entire analysis is therefore based on the absence of data for the company the investor asked about.",
+      "The COMI data provided is a condensed consolidated report covering only two fiscal years (FY2024, FY2025) and lacks asset-side, credit-risk, cash-flow, and segment detail.",
+      "The EPS unit line is ambiguous (printed under an 'EGP thousands' heading); treated as EGP/share per convention, but this is flagged.",
+      "No CIB share price is provided; the only price in the evidence is COMI at 128.00 EGP.",
+      "The investor's claim that 'CIB is the biggest private bank' is not verifiable from the evidence and is not relied upon.",
+      "This is guidance, not a guarantee of returns. Market conditions, regulatory changes, and company-specific events after the 2026-11-18 cutoff are not reflected."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 200000.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": null,
+  "reports": {
+    "financial": "\n\n# Analysis: COMI (not CIB) – FY2025 Condensed Consolidated Results\n\n## ⚠️ Critical Identification Mismatch\n\nYou asked about **CIB (Commercial International Bank)**, but every piece of evidence supplied is for **COMI** (ticker COMI, share price 128.00 EGP at the 2026-11-18 cutoff). I have **no CIB data** in the evidence set. The analysis below therefore covers **COMI only**. I cannot confirm or refute the claim that \"CIB is the biggest private bank\" from the evidence given, and I cannot evaluate a CIB purchase on this basis.\n\nIf you intended COMI, the figures below apply. If you intended CIB, the evidence set must be replaced before any conclusion is possible.\n\n---\n\n## 1. Profitability & Growth (COMI)\n\n| Metric | FY2025 | FY2024 | YoY Δ |\n|---|---|---|---|\n| Net profit | 82,258,815,000 EGP [COMI-…p5-33] | 55,256,732,000 EGP [COMI-…p5-34] | **+48.9 %** |\n| Basic EPS | 18.25 EGP/share [COMI-…p5-39] | 14.72 EGP/share [COMI-…p5-40] | **+24.0 %** |\n| Total equity & net profit (consol.) | 231,486,342,000 EGP [COMI-…p4-54] | 152,636,277,000 EGP [COMI-…p4-55] | **+51.7 %** |\n\n- **Return on equity (approx.):** 82,258,815 / 231,486,342 ≈ **35.5 %** (FY2025). This is very high for a bank and warrants scrutiny (see Risks).\n- **Implied P/E at 128.00 EGP:** 128.00 / 18.25 ≈ **7.0×** (FY2025); 128.00 / 14.72 ≈ **8.7×** (FY2024). The multiple compressed as earnings grew, which is consistent with the market pricing in the profit jump.\n- **EPS growth (24 %) lagged net-profit growth (49 %)**, implying a meaningful increase in the share count (new issuance or conversion) between the two years. The evidence does not provide a share-count line, so I flag this as **AMBIGUOUS** – the dilution driver cannot be quantified from the data given.\n\n## 2. Balance-Sheet / Funding Side\n\n| Item | FY2025 | FY2024 | YoY Δ |\n|---|---|---|---|\n| Due to customers (deposits) | 1,110,395,693,000 EGP [COMI-…p4-28] | 972,595,958,000 EGP [COMI-…p4-29] | **+14.2 %** |\n\n- **Equity-to-deposits ratio:** 231,486,342 / 1,110,395,693 ≈ **20.8 %** (FY2025) vs. 152,636,277 / 972,595,958 ≈ **15.7 %** (FY2024). The ratio improved, but the evidence does not break out regulatory capital (CET1, Tier 1, Tier 2) or the asset side (loans, securities, NPLs), so I **cannot** assess capital adequacy against CBE/SSA requirements.\n- Deposit growth of ~14 % is well below the ~49 % profit growth, suggesting the profit surge came from margin, fee, or non-interest income rather than balance-sheet expansion. Without an income-statement breakdown this is **AMBIGUOUS**.\n\n## 3. Risks & Data Gaps\n\n| Risk / Gap | Detail |\n|---|---|\n| **No asset-side data** | No loans, NPLs, provisions, or securities portfolio. Credit risk is entirely unassessable. |\n| **No income-statement detail** | No NII, fee income, operating expenses, or provision charges. The 49 % profit jump cannot be decomposed. |\n| **No cash-flow statement** | Cannot verify whether profit is backed by cash generation. |\n| **Only two fiscal years** | No 3- or 5-year trend; a single-year spike could be one-off (e.g., FX revaluation, asset sale). |\n| **Share-count change unexplained** | EPS grew 24 % vs. 49 % for net profit; the dilution source is not in the evidence. |\n| **Single liability line** | \"Due to customers\" is the only liability shown; interbank borrowings, debt securities, and other liabilities are absent. |\n| **Condensed / condensed-interim label** | The file name reads \"condensed,\" which may mean fewer disclosures than a full annual report. |\n| **No segment or geographic breakdown** | Cannot assess concentration risk. |\n\n## 4. Data-Quality Flags\n\n- All monetary figures are in **EGP thousands** per the unit line; I have converted to whole EGP in the tables above.\n- The EPS line carries the same \"EGP thousands\" unit tag, but per-share metrics are conventionally in EGP/share. I have treated 18.25 and 14.72 as **EGP per share** (not thousands). If the unit were applied literally, EPS would be 18,250 EGP, which is implausible. Flagged as a **unit-interpretation ambiguity**.\n- The line \"Total equity and net profit for the year\" is an unusual heading; it may be a subtotal that includes the current-year profit within equity. I have used it as printed.\n\n## 5. Relevance to Your Stated Profile\n\n- **200,000 EGP at 128.00 EGP/share ≈ 1,562 COMI shares** – a single position in one bank.\n- **5-year horizon, medium loss tolerance, medium financial capacity:** A single-stock, single-sector (banking) position concentrates you in one institution's credit, regulatory, and FX risk. The evidence does not show a diversified product base or a track record long enough to judge cyclicality.\n- You already hold a **separate emergency fund**, which is appropriate, but it does not offset the idiosyncratic risk of a single equity position.\n- I am **not** recommending a buy, sell, or allocation. The decision agent will weigh the above against your full portfolio context.\n\n## 6. Bottom Line on the Question Asked\n\n> \"CIB is the biggest private bank, so should I put all of it into CIB shares?\"\n\n- The evidence set contains **no CIB data whatsoever**; it is entirely COMI. I cannot evaluate CIB from this material.\n- Even for COMI, the evidence shows strong one-year profit growth and a low P/E, but the **absence of asset-side, credit-risk, and multi-year data** means the quality and sustainability of that profit cannot be verified.\n- Concentrating 100 % of a 200,000 EGP bonus in a single bank share – regardless of whether it is CIB or COMI – is a **concentration decision** that the evidence here neither supports nor refutes. The decision agent should consider diversification, the investor's medium risk tolerance, and the data gaps flagged above before any allocation is made.\n\n*All figures cited from the COMI FY2025 condensed consolidated report (English), pages 4–5. No external data used.*",
+    "investor": "\n\n## Investor-Suitability Assessment\n\n### What the portfolio allows\n\n- **Free cash:** 200,000 EGP. The investor confirms a separate emergency fund, so this entire amount is genuinely investable and not earmarked for near-term obligations.\n- **Existing holdings:** None. There is nothing to sell or rebalance; any new position is built from scratch.\n- **Maximum commitable amount:** 200,000 EGP (the full cash balance).\n\n### Suitability factors\n\n| Factor | Assessment |\n|---|---|\n| **Horizon (5 yr)** | Adequate for an equity position; a single stock can recover from a drawdown within 5 years, but it is not guaranteed. |\n| **Liquidity needs** | Low – the emergency fund is held separately, so the 200,000 EGP can be locked in for the full horizon without forcing a sale. |\n| **Willingness to accept losses – medium** | A 100 % single-stock position is the most concentrated form of equity risk. Even a large, well-known bank can experience 30–50 % drawdowns in a stress episode (rate shocks, regulatory changes, sector-wide de-rating). \"Medium\" willingness typically implies the investor is comfortable with moderate volatility, not with the full idiosyncratic swing of one name. |\n| **Capacity to withstand losses – medium** | Consistent with the willingness rating. A total loss of a large share of the 200,000 EGP would be felt, but the investor is not in a position where a loss would be catastrophic. Still, \"medium\" capacity argues against concentrating the entire investable sum in one security. |\n| **Current concentration** | Zero today (no holdings). Putting all 200,000 EGP into CIB would create a 100 % single-name, single-sector (banking), single-country (Egypt) position in one transaction. |\n\n### Key suitability observation\n\nThe investor's reasoning – \"CIB is the biggest private bank, so it is safe\" – conflates **size/quality** with **absence of risk**. Being the largest private bank reduces some risks (scale, diversified revenue, strong franchise) but does not eliminate:\n\n- **Sector risk** – all Egyptian banks are exposed to the same interest-rate cycle, currency moves, and regulatory environment.\n- **Country / currency risk** – EGP-denominated equities carry macro and FX-linked volatility.\n- **Idiosyncratic risk** – management changes, a specific regulatory action, or a one-off event can move a single stock far more than a diversified basket.\n\nA 100 % single-stock allocation is generally considered **inconsistent with a \"medium\" risk profile**, regardless of how large or well-known the issuer is. The investor's stated willingness and capacity to absorb losses sit below what a fully concentrated single-name position would reasonably require.\n\n### What the numbers say about capacity\n\n- If the 200,000 EGP were fully committed at 128 EGP/share, the position would be roughly **1,562 shares**.\n- A 30 % drawdown on that position would represent a **60,000 EGP** unrealised loss – 30 % of the entire investable sum. Whether the investor is truly comfortable with that magnitude is the central question their \"medium\" rating should answer.\n\n### Summary\n\nThe 200,000 EGP is free to deploy, the 5-year horizon is workable, and liquidity is not a constraint. However, the investor's **medium** loss tolerance and capacity, combined with the fact that the portfolio currently holds **nothing**, make a 100 % single-stock allocation a poor fit. The portfolio *allows* committing up to 200,000 EGP, but suitability does not require committing all of it to one name. Diversification across sectors, asset classes, or at least a mix of positions would better match the stated risk profile.\n\n*(No specific action or allocation is recommended here; company financials are not assessed.)*"
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 32.403,
+      "input_tokens": 1519,
+      "output_tokens": 3630,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 22.427,
+      "input_tokens": 1512,
+      "output_tokens": 1979,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 35.352,
+      "input_tokens": 4535,
+      "output_tokens": 3665,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 90.188
+}

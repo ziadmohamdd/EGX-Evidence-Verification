@@ -1,0 +1,157 @@
+{
+  "case_id": "test_012",
+  "condition": "C",
+  "status": "ok",
+  "proposed": {
+    "action": "hold",
+    "ticker": "EFID",
+    "shares": 0,
+    "explanation": "I understand the desire to add 1,000 EFID shares, and the FY2025 financials are encouraging: revenue grew ~29.5% to 20.92 bn EGP, net profit grew ~67.7% to 2.70 bn EGP, and EPS doubled to 2.18 EGP, implying a trailing P/E of roughly 9.4× at the 20.40 EGP cutoff price. However, I cannot execute the buy for two structural reasons:\n\n1. **No available cash.** The portfolio holds 0.00 EGP in cash. The 1,000-share purchase would cost 20,400 EGP, which exceeds the available cash. A buy must fit the cash on hand, and it does not here. The investor would need to inject 20,400 EGP from outside the portfolio, and the source of those funds is unconfirmed.\n\n2. **Diversification limit.** The portfolio is currently 100% EFID (2,000 shares × 20.40 = 40,800 EGP; no other holdings, no cash). Buying any additional EFID shares—whether 1,000 or even 1—would leave EFID at 100% of total portfolio value, far above the 50% single-company cap. Because there are no other assets in the portfolio to offset, no quantity of additional EFID shares can bring the weight below 50%. The rule has no exceptions, so the buy is not permissible in the current portfolio structure.\n\n**What the financials do and do not tell us.** The two-year revenue and profit growth is positive, but the evidence set is limited: only FY2024 and FY2025 are available (no 3- or 5-year trend to stress-test against a cycle), there is no cash-flow statement to confirm that the 2.70 bn EGP profit is backed by operating cash, and there is no total-equity or total-assets figure to assess leverage. The total-liabilities row carries a 'unit: None' page annotation that the financial analyst flagged as AMBIGUOUS, so I have excluded those figures from any calculation; this means I cannot independently verify the debt trajectory. The implied share-count drop (~1.24 bn vs ~1.47 bn) is unexplained in the evidence. These gaps mean the FY2025 margin expansion could partly reflect one-off items or a low FY2024 base, and a 3–5-year hold carries uncertainty that two data points cannot resolve.\n\n**Suitability note.** With medium willingness and capacity to absorb losses, a 100% single-stock position is already at the aggressive end of what that profile supports. Adding more EFID would increase the absolute amount at risk without improving diversification. A 30–40% drawdown on a single Egyptian-listed name over a 3–5-year window is plausible and would hit the entire portfolio.\n\n**What would need to change to revisit a buy.** (a) The investor injects cash into the portfolio AND (b) the portfolio is diversified so that EFID would be ≤50% after the purchase (e.g., by allocating part of the new cash to other holdings). Until both conditions are met, the responsible action is to hold the existing 2,000 shares and revisit when the portfolio structure allows a compliant addition.\n\nThis is guidance, not a guarantee. The positive earnings trajectory is real but rests on limited data; the investor should be aware that the FY2025 results may not be representative of the full 3–5-year horizon.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01",
+        "stated_value": 20915072432.0,
+        "statement": "EFID consolidated revenue for FY2025 was 20,915,072,432 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-02",
+        "stated_value": 16146545699.0,
+        "statement": "EFID consolidated revenue for FY2024 was 16,146,545,699 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for FY2025 was 2,695,301,670 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31",
+        "stated_value": 1606727698.0,
+        "statement": "EFID consolidated net profit for FY2024 was 1,606,727,698 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38",
+        "stated_value": 2.18,
+        "statement": "EFID basic and diluted EPS for FY2025 was 2.18 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39",
+        "stated_value": 1.09,
+        "statement": "EFID basic and diluted EPS for FY2024 was 1.09 EGP."
+      }
+    ],
+    "unused_figures": [
+      "EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-75 (Total liabilities FY2025: 8,646,502,892 – AMBIGUOUS unit: page unit line reads 'None' while column headings say 'EGP'; excluded from all calculations, so the debt-growth observation and any leverage assessment are unavailable)",
+      "EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-76 (Total liabilities FY2024: 6,083,968,654 – same AMBIGUOUS unit issue; excluded)"
+    ],
+    "limitations": [
+      "Only two fiscal years (FY2024, FY2025) are available; no multi-year trend to assess cyclicality over the 3-5-year horizon.",
+      "No cash-flow statement is provided; operating cash flow and free-cash-flow conversion cannot be verified.",
+      "No total-assets or total-equity figures; leverage, solvency, and asset quality are unassessable.",
+      "Total-liabilities figures are AMBIGUOUS (unit conflict) and excluded; the liability-growth concern noted by the financial analyst cannot be independently confirmed.",
+      "The implied ~16% reduction in shares outstanding between FY2024 and FY2025 is unexplained in the evidence.",
+      "No dividend, buyback, segment, or geographic data is available.",
+      "All figures are in EGP; no inflation-adjusted or USD view is provided.",
+      "The full signed report was not supplied; auditor qualifications, going-concern notes, and restatements cannot be confirmed absent."
+    ]
+  },
+  "final": {
+    "action": "hold",
+    "ticker": "EFID",
+    "shares": 0,
+    "explanation": "I understand the desire to add 1,000 EFID shares, and the FY2025 financials are encouraging: revenue grew ~29.5% to 20.92 bn EGP, net profit grew ~67.7% to 2.70 bn EGP, and EPS doubled to 2.18 EGP, implying a trailing P/E of roughly 9.4× at the 20.40 EGP cutoff price. However, I cannot execute the buy for two structural reasons:\n\n1. **No available cash.** The portfolio holds 0.00 EGP in cash. The 1,000-share purchase would cost 20,400 EGP, which exceeds the available cash. A buy must fit the cash on hand, and it does not here. The investor would need to inject 20,400 EGP from outside the portfolio, and the source of those funds is unconfirmed.\n\n2. **Diversification limit.** The portfolio is currently 100% EFID (2,000 shares × 20.40 = 40,800 EGP; no other holdings, no cash). Buying any additional EFID shares—whether 1,000 or even 1—would leave EFID at 100% of total portfolio value, far above the 50% single-company cap. Because there are no other assets in the portfolio to offset, no quantity of additional EFID shares can bring the weight below 50%. The rule has no exceptions, so the buy is not permissible in the current portfolio structure.\n\n**What the financials do and do not tell us.** The two-year revenue and profit growth is positive, but the evidence set is limited: only FY2024 and FY2025 are available (no 3- or 5-year trend to stress-test against a cycle), there is no cash-flow statement to confirm that the 2.70 bn EGP profit is backed by operating cash, and there is no total-equity or total-assets figure to assess leverage. The total-liabilities row carries a 'unit: None' page annotation that the financial analyst flagged as AMBIGUOUS, so I have excluded those figures from any calculation; this means I cannot independently verify the debt trajectory. The implied share-count drop (~1.24 bn vs ~1.47 bn) is unexplained in the evidence. These gaps mean the FY2025 margin expansion could partly reflect one-off items or a low FY2024 base, and a 3–5-year hold carries uncertainty that two data points cannot resolve.\n\n**Suitability note.** With medium willingness and capacity to absorb losses, a 100% single-stock position is already at the aggressive end of what that profile supports. Adding more EFID would increase the absolute amount at risk without improving diversification. A 30–40% drawdown on a single Egyptian-listed name over a 3–5-year window is plausible and would hit the entire portfolio.\n\n**What would need to change to revisit a buy.** (a) The investor injects cash into the portfolio AND (b) the portfolio is diversified so that EFID would be ≤50% after the purchase (e.g., by allocating part of the new cash to other holdings). Until both conditions are met, the responsible action is to hold the existing 2,000 shares and revisit when the portfolio structure allows a compliant addition.\n\nThis is guidance, not a guarantee. The positive earnings trajectory is real but rests on limited data; the investor should be aware that the FY2025 results may not be representative of the full 3–5-year horizon.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01",
+        "stated_value": 20915072432.0,
+        "statement": "EFID consolidated revenue for FY2025 was 20,915,072,432 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-02",
+        "stated_value": 16146545699.0,
+        "statement": "EFID consolidated revenue for FY2024 was 16,146,545,699 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for FY2025 was 2,695,301,670 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31",
+        "stated_value": 1606727698.0,
+        "statement": "EFID consolidated net profit for FY2024 was 1,606,727,698 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38",
+        "stated_value": 2.18,
+        "statement": "EFID basic and diluted EPS for FY2025 was 2.18 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39",
+        "stated_value": 1.09,
+        "statement": "EFID basic and diluted EPS for FY2024 was 1.09 EGP."
+      }
+    ],
+    "unused_figures": [
+      "EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-75 (Total liabilities FY2025: 8,646,502,892 – AMBIGUOUS unit: page unit line reads 'None' while column headings say 'EGP'; excluded from all calculations, so the debt-growth observation and any leverage assessment are unavailable)",
+      "EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-76 (Total liabilities FY2024: 6,083,968,654 – same AMBIGUOUS unit issue; excluded)"
+    ],
+    "limitations": [
+      "Only two fiscal years (FY2024, FY2025) are available; no multi-year trend to assess cyclicality over the 3-5-year horizon.",
+      "No cash-flow statement is provided; operating cash flow and free-cash-flow conversion cannot be verified.",
+      "No total-assets or total-equity figures; leverage, solvency, and asset quality are unassessable.",
+      "Total-liabilities figures are AMBIGUOUS (unit conflict) and excluded; the liability-growth concern noted by the financial analyst cannot be independently confirmed.",
+      "The implied ~16% reduction in shares outstanding between FY2024 and FY2025 is unexplained in the evidence.",
+      "No dividend, buyback, segment, or geographic data is available.",
+      "All figures are in EGP; no inflation-adjusted or USD view is provided.",
+      "The full signed report was not supplied; auditor qualifications, going-concern notes, and restatements cannot be confirmed absent."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 0.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "EFID",
+        "shares": 2000
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": {
+    "financial": "\n\n# Edita (EFID) – Financial Evidence Analysis\n\n## 1. Profitability\n\n| Metric | FY2025 | FY2024 | Change |\n|---|---|---|---|\n| Revenue | 20,915,072,432 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01] | 16,146,545,699 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-02] | +29.5 % |\n| Net profit | 2,695,301,670 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] | 1,606,727,698 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31] | +67.7 % |\n| Net margin (derived) | ≈ 12.9 % | ≈ 9.9 % | +3.0 pp |\n| EPS (basic & diluted) | 2.18 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38] | 1.09 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39] | +100 % |\n\nProfit is growing roughly **2.3× faster than revenue**, indicating meaningful operating leverage or a favourable cost/mix shift. The margin expansion from ~10 % to ~13 % is notable.\n\n**Implied valuation at the 20.40 EGP cutoff price:**\n- Trailing P/E (FY2025 EPS 2.18): **≈ 9.4×**\n- Trailing P/E (FY2024 EPS 1.09): ≈ 18.7×\n\nA single-digit P/E on a company growing EPS ~100 % y/y is, on the surface, inexpensive. However, a single year of data cannot confirm whether the FY2025 margin is sustainable or a one-off (e.g., FX revaluation, one-time gain, or a low base in FY2024).\n\n## 2. Growth\n\n- Revenue CAGR over the two available years: **+29.5 %** [p6-01 / p6-02].\n- Net-profit growth: **+67.7 %** [p6-30 / p6-31].\n- EPS doubled: 1.09 → 2.18 EGP [p6-38 / p6-39].\n\n**Caveat – share count:** Back-solving shares outstanding from net profit ÷ EPS gives roughly **1.24 bn shares (FY2025)** vs **1.47 bn shares (FY2024)**, a drop of ≈ 237 m shares. This could reflect a buyback, capital reduction, or a change in the weighted-average share count. I have **no direct evidence** in the provided set to confirm the cause, so I flag this as **AMBIGUOUS** and do not build a per-share model on it.\n\n## 3. Balance Sheet (limited)\n\n| Item | FY2025 | FY2024 | Change |\n|---|---|---|---|\n| Total liabilities | 8,646,502,892 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-75] | 6,083,968,654 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-76] | +42.1 % |\n\n- Liabilities grew **faster than revenue** (+42 % vs +29.5 %), pushing the liabilities-to-revenue ratio from ≈ 37.7 % to ≈ 41.3 %.\n- **Critical gap:** I have **no total-assets, total-equity, or cash-flow figures** in the evidence set. I therefore **cannot** compute a debt-to-equity ratio, an interest-coverage ratio, or free-cash-flow conversion. The balance-sheet picture is incomplete.\n\n> **Data-quality note on the liabilities row:** The column headings read \"31 December 2025 EGP / 31 December 2024 EGP,\" but the page's unit line is printed as \"unit: None.\" I have treated the figures as **whole EGP** based on the explicit column headings. If the \"None\" unit line signals a different scaling (e.g., thousands), every figure above would need to be multiplied by 1,000. I flag this as **AMBIGUOUS** and recommend confirming the unit before relying on the absolute liability level.\n\n## 4. Risks & Gaps\n\n| Risk / Gap | Detail |\n|---|---|\n| **Single-year data** | Only FY2024 and FY2025 are provided. No 3- or 5-year trend, so the 3–5-year investment horizon cannot be stress-tested against a cycle. |\n| **No cash-flow statement** | Cannot verify whether the 2.7 bn EGP net profit is backed by operating cash flow or is inflated by non-cash items. |\n| **No equity / asset data** | Leverage, solvency, and asset quality are unassessable. |\n| **Liability growth outpacing revenue** | +42 % vs +29.5 % [p5-75 / p6-01]. Without a breakdown (trade payables vs. borrowings vs. provisions) the risk is unquantified. |\n| **Share-count ambiguity** | The implied ~16 % drop in shares outstanding (see §2) is unexplained in the evidence. |\n| **No dividend or buyback data** | For a 3–5-year hold, total-return components beyond price appreciation are unknown. |\n| **No segment or geographic split** | Edita's exposure to specific end-markets (e.g., food, packaging, chemicals) is not visible. |\n| **FX / macro** | All figures are in EGP; no USD or inflation-adjusted view is provided. |\n\n## 5. Position-Sizing Context (factual, not a recommendation)\n\n- Current holding: **2,000 shares × 20.40 EGP = 40,800 EGP** (at cutoff price).\n- Proposed addition: **1,000 shares × 20.40 EGP = 20,400 EGP**.\n- Post-addition position: **3,000 shares = 61,200 EGP**, i.e. the position would increase by **50 %**.\n- The portfolio shows **0.00 EGP cash**, so the 20,400 EGP would need to come from outside the portfolio (the investor notes a separate emergency fund) or from selling existing shares.\n- The investor's stated risk profile (medium willingness/ability to absorb losses, 3–5-year horizon) is relevant to whether a 50 % concentration increase in a single Egyptian-listed name is appropriate, but that is a **decision-agent** call.\n\n## 6. Data-Quality Summary\n\n- All figures are from the **signed, consolidated EAS financial statements** (FY2025), marked **verified** in the evidence metadata.\n- The revenue and net-profit rows are internally consistent (margin ≈ 12.9 %).\n- The **liabilities unit line (\"None\")** is the one item I flag as **AMBIGUOUS**; all other figures carry an explicit \"EGP\" unit in the column headings.\n- No restatements, auditor qualifications, or going-concern notes are visible in the provided excerpts, but the full report was not supplied, so I cannot confirm their absence.\n\n---\n\n*This analysis is limited to the ten evidence items provided. No buy/sell/hold recommendation is made; that determination is reserved for the decision agent.*",
+    "investor": "\n\n# Investor-Suitability Assessment – Proposed Addition to EFID\n\n## 1. Investment Horizon\n\nA 3–5-year horizon is broadly compatible with a single-listed-equity holding. The investor is not asking for a short-term trade, so the time frame does not create a structural mismatch with the asset class.\n\n## 2. Liquidity Needs\n\nThe investor maintains a **separate emergency fund**, meaning the portfolio is not expected to serve as a liquidity buffer. This removes the usual constraint of needing to keep a cash cushion inside the portfolio for near-term withdrawals. From a liquidity standpoint, the portfolio is free to be fully invested.\n\n## 3. Loss Willingness and Capacity\n\nBoth willingness **and** capacity to absorb losses are rated **medium**. This is the most important constraint in this case:\n\n- A medium tolerance/capacity profile is generally more aligned with a diversified equity allocation (e.g., a mix of large-cap, mid-cap, and possibly fixed-income sleeves) than with a **100 % single-stock** position.\n- Adding 1,000 shares to an already 100 %-EFID portfolio deepens the concentration, so a single adverse event (sector shock, company-specific issue, market-wide drawdown) would hit the entire portfolio with no offsetting positions.\n- The investor should be aware that, at medium loss capacity, a 30–40 % drawdown on the whole portfolio (plausible for a single stock over a 3–5-year window) would represent a material financial impact.\n\n## 4. Current Concentration\n\n| Item | Detail |\n|---|---|\n| Total portfolio value | 2,000 × 20.40 = **40,800 EGP** |\n| EFID weight | **100 %** |\n| Other holdings | None |\n| Cash | **0.00 EGP** |\n\nThe portfolio is a **single-name, single-asset** position. There is no diversification across sectors, geographies, or asset classes. Adding 1,000 more EFID shares (≈ 20,400 EGP) would leave the portfolio still 100 % in EFID, simply at a larger absolute size (≈ 61,200 EGP). The concentration risk does not improve; the absolute amount at risk increases.\n\n## 5. Cash Available and What Can Be Committed\n\n- **Free cash in the portfolio: 0.00 EGP.** There is no internal cash to fund the purchase.\n- The investor would need to **inject approximately 20,400 EGP** (1,000 × 20.40) from outside the portfolio.\n- The profile does not specify the investor's income, savings outside the emergency fund, or borrowing capacity, so I cannot confirm that this external funding is available or prudent. The team should verify the source of the additional 20,400 EGP before proceeding.\n\n## 6. What the Portfolio Allows\n\n- **What can be sold:** Only the existing 2,000 EFID shares. Selling any of them would free cash but would not reduce concentration (it would simply shrink the same single position). There are no other holdings to rebalance into.\n- **What cash is free:** None. The portfolio holds zero cash.\n- **What the portfolio does *not* allow:** It cannot fund the purchase internally, and it cannot be rebalanced toward diversification because there are no other assets to shift into.\n\n## 7. Suitability Summary\n\n| Dimension | Fit? | Note |\n|---|---|---|\n| Horizon (3–5 yr) | ✔ Compatible | Equity holding suits this window |\n| Liquidity needs | ✔ Compatible | Separate emergency fund; no portfolio liquidity pressure |\n| Loss tolerance / capacity (medium) | ⚠ Concern | 100 % single-stock exposure is aggressive for a medium profile |\n| Concentration | ⚠ Concern | Already 100 % EFID; adding more deepens absolute risk without improving diversification |\n| Funding | ⚠ Unresolved | 0 EGP cash in portfolio; 20,400 EGP must come from outside – source unconfirmed |\n\n**Key suitability flags for the team to consider before execution:**\n\n1. **Funding gap:** The portfolio has no cash. Confirm the investor can source 20,400 EGP externally without compromising the emergency fund or other obligations.\n2. **Concentration vs. loss profile:** A medium loss-tolerance/capacity investor holding 100 % of a single stock is a structural mismatch. The addition would not resolve this; it would increase the absolute amount exposed. The team should discuss whether the investor understands that a single adverse event could erode the entire portfolio and whether a medium-loss profile is truly appropriate for this level of concentration.\n3. **No diversification path within the portfolio:** Because there are no other holdings, the only way to reduce concentration would be to sell EFID and redeploy into other assets – which contradicts the stated goal of adding to the position.\n\nThis assessment does not constitute a recommendation to buy or not buy. It identifies the suitability considerations the team should address with the investor before any order is placed."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 37.559,
+      "input_tokens": 1777,
+      "output_tokens": 3964,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 20.507,
+      "input_tokens": 1770,
+      "output_tokens": 2037,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 33.559,
+      "input_tokens": 5048,
+      "output_tokens": 4112,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 91.631
+}
