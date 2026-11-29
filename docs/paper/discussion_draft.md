@@ -1,6 +1,6 @@
 # Discussion (draft)
 
-*Written on 29 November 2026 from the test results (`results_draft.md`). Places that wait for the human rating are marked **[after rating]**. Citations to related work are marked **[cite]** and still have to be chosen.*
+*Written on 29 November 2026 from the test results (`results_draft.md`). Places that wait for the human rating are marked **[after rating]**.*
 
 ## What the results show
 

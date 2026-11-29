@@ -1,6 +1,6 @@
 # Related work (draft)
 
-*Written on 29 November 2026. Only papers from the checked reading list in `PROJECT_AUDIT_SUMMARY.md` §8.1 are named; their full references are still to be formatted. Places that need further sources are marked **[cite]**.*
+*Written on 29 November 2026; sources for checking model output added on 30 November. Only papers from the checked reading list in `PROJECT_AUDIT_SUMMARY.md` §8.1 are named, each confirmed on arXiv, the ACL Anthology or the conference site. Their full references are still to be formatted.*
 
 ## Multi-agent LLM systems for finance
 
@@ -8,7 +8,7 @@ TradingAgents (Xiao et al., 2025, arXiv 2412.20138) organises a trading decision
 
 ## Numerical reasoning over financial reports
 
-FinQA (2021) and TAT-QA (2021) are question-answering datasets that require arithmetic over tables and text from financial reports, with the supporting facts and, in TAT-QA, the scale of each answer annotated. TAT-DQA extends this to selected PDF pages with text or OCR coordinates. These datasets are in English, and most give the model pre-extracted context. Our cases instead start from the published disclosures, including scanned Arabic pages, and the error we measure is a wrong figure in a recommendation rather than a wrong answer to a question. The scale errors TAT-QA annotates are one of the main errors we see.
+FinQA (2021) and TAT-QA (2021) are question-answering datasets that require arithmetic over tables and text from financial reports, with the supporting facts and, in TAT-QA, the scale of each answer annotated. TAT-DQA extends this to selected PDF pages with text or OCR coordinates. FinanceBench (Islam et al., 2023) asks open-book questions over 361 public filings of 40 US companies, and every model it tested showed weaknesses such as hallucination. These datasets are in English, and most give the model pre-extracted context. Our cases instead start from the published disclosures, including scanned Arabic pages, and the error we measure is a wrong figure in a recommendation rather than a wrong answer to a question. The scale errors TAT-QA annotates are one of the main errors we see.
 
 ## Arabic financial language processing
 
@@ -16,7 +16,9 @@ AraFinNews (2025, arXiv 2511.01265) is a corpus for summarising Arabic financial
 
 ## Checking model output against sources
 
-A large body of work detects or reduces unsupported statements in model output, by asking the model to check itself, by comparing several samples, or by matching statements to retrieved sources **[cite]**. Our verifier is at the simple end of this range: it compares numbers, in plain code, with the evidence items the answer cites, and with the evidence when a number appears in the text without a citation. It does not judge whether a sentence is supported in general. Its advantage is that its result does not depend on another model call; its limit is that it can only be as accurate as the evidence it is given.
+Several lines of work detect or reduce unsupported statements in model output. Chain-of-Verification (Dhuliawala et al., 2024) has the model draft an answer, write questions that check the draft, answer them separately and then revise. SelfCheckGPT (Manakul et al., 2023) samples several answers from the same model and treats statements the samples disagree on as likely hallucinations, with no external source. RARR (Gao et al., 2023) searches for evidence for each statement after the answer is written and edits what the evidence does not support. FActScore (Min et al., 2023) splits a long answer into atomic facts and reports the share that a knowledge source supports, and ALCE (Gao, Yen et al., 2023) asks models to cite retrieved passages; on one of its datasets even the best models lacked full support for their citations about half the time. Self-Refine (Madaan et al., 2023) improves outputs by letting the model give itself feedback and revise, while Huang et al. (2024) found that on reasoning tasks, self-correction without external feedback did not help and sometimes made answers worse.
+
+Our verifier is at the simple end of this range. It compares numbers, in plain code, with the evidence items the answer cites, and with the evidence when a number appears in the text without a citation. It does not judge whether a sentence is supported in general. Its result does not depend on another model call, and in the revision step the model gets its feedback from this check in code, the kind of external feedback Huang et al. (2024) suggest using. Its limit is that it can only be as accurate as the evidence it is given.
 
 ## Studies of the Egyptian Exchange
 
