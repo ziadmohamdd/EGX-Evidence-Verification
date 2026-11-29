@@ -26,7 +26,7 @@ The verifier also sees only numbers it can recognise. One wrong-scale number in 
 
 ## Practical meaning
 
-For Egyptian listed companies, where much of the disclosure is scanned and some is in Arabic only, the results suggest a simple rule for anyone building LLM advice on top of company reports: keep the figures in a store with page references, and refuse to show any number that cannot be matched to that store. In these tests that rule removed every wrong figure, cost little, and did not make the advice more timid. The harder and more important problem is the store itself, that is, reading the reports correctly.
+For Egyptian listed companies, where some disclosures are scanned and some are in Arabic only, the results suggest a simple rule for anyone building LLM advice on top of company reports: keep the figures in a store with page references, and refuse to show any number that cannot be matched to that store. In these tests that rule removed every wrong figure, cost little, and did not make the advice more timid. The harder and more important problem is the store itself, that is, reading the reports correctly.
 
 ## Limitations
 

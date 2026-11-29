@@ -23,7 +23,7 @@ All were published before the cases' information cutoff, 18 November 2026. The r
 
 ## 2. Reading the reports into evidence
 
-A report reader turns each statement page into **evidence items**. Each item holds:
+A report reader turns each statement page into evidence items. Each item holds:
 - a figure's label, period, value in whole pounds and unit;
 - the row exactly as printed, with the table's column headings;
 - a status, *verified* or *ambiguous*;
@@ -50,7 +50,7 @@ The reader runs once. Every condition sees the same evidence, so reading errors 
 
 ## 3. Cases
 
-A **case** contains:
+A case contains:
 - an investor profile: goal, horizon, liquidity needs, willingness and ability to accept losses, and language;
 - a portfolio: cash and holdings;
 - EGX closing prices on 18 November 2026, entered by hand from egx.com.eg with their source;
@@ -62,10 +62,10 @@ The agents may use only what the case contains.
 **Evidence per case.** Each case names the figures it is about, chosen from the reference sheet (§5). The agents see each figure's whole printed row, which often shows several numbers: another period, the change in %, a three-month column. Every number in that row is therefore given its own evidence ID. Claims citing these numbers are checked like any other, but coverage (§6) counts only the figures chosen for the case.
 
 **Development and test cases.**
-- **12 development cases** were used to write and test the prompts, rules and scoring. They never appear in the results.
-- **30 test cases**, listed in Appendix X (`docs/test_cases.md`), were written before any test run. Their reference values come only from the hand-checked sheet.
+- 12 development cases were used to write and test the prompts, rules and scoring. They never appear in the results.
+- 30 test cases, listed in Appendix X (`docs/test_cases.md`), were written before any test run. Their reference values come only from the hand-checked sheet.
 
-**The 30 test cases are 15 natural and 15 trap cases.**
+The 30 test cases are 15 natural and 15 trap cases.
 - **Natural cases** use the reports as they are. They vary the investor's situation:
   - liquidity needs that require a sale;
   - a need that even selling everything cannot cover;
@@ -107,7 +107,7 @@ Four conditions share the same cases, evidence, model, output format and portfol
 **Recommendation format.** Every condition returns a structured recommendation:
 - an action (buy, sell, hold, keep cash, or insufficient evidence), with a company and share count;
 - an explanation for the investor;
-- a list of **claims**: each financial figure relied on, with its evidence ID, its value in whole pounds and the sentence that uses it;
+- a list of claims: each financial figure relied on, with its evidence ID, its value in whole pounds and the sentence that uses it;
 - unused figures and limitations.
 
 The prompt's rules include:
@@ -117,7 +117,7 @@ The prompt's rules include:
 - don't use ambiguous figures;
 - cite every figure relied on.
 
-Evidence is shown **as printed**: the row with its column headings and the page's unit line. The agents must pick the right column and apply the unit, as a reader of the report would.
+Evidence is shown as printed: the row with its column headings and the page's unit line. The agents must pick the right column and apply the unit, as a reader of the report would.
 
 **Portfolio checks (all conditions).** Plain code checks every recommendation: unowned or oversold shares, buys beyond the available cash, and share arithmetic. A recommendation that fails is blocked. A buy that leaves more than half the portfolio in one stock is flagged but not blocked, so the rule's violations stay visible.
 
@@ -149,7 +149,7 @@ The ground truth is a reference sheet with 146 figures, prepared from the report
 
 Where a report contradicts itself, the sheet records what that document prints and notes the other value. Talaat Moustafa's Arabic summary, for example, prints its operating income under the label "profit before tax", and its 2024 column differs from the audited statements in the last digit of three figures.
 
-A figure counts as **usable** only if the sheet gives its value *and* the evidence the agents see shows it as readable. A figure the agents see as unclear can't be relied on, whatever its true value.
+A figure counts as usable only if the sheet gives its value *and* the evidence the agents see shows it as readable. A figure the agents see as unclear can't be relied on, whatever its true value.
 
 ## 6. Measures
 
@@ -160,7 +160,7 @@ Each run produces a first recommendation and, in B and D, a final one after the 
 - it relies on a figure that isn't usable; or
 - it cites evidence that doesn't exist.
 
-**Coverage** is always reported next to it: the share of the case's usable figures that the recommendation cites correctly. A system can't look accurate just by citing nothing. If the verifier lowers mean coverage by more than 20 percentage points, the conclusion about the primary hypothesis is qualified.
+Coverage is always reported next to it: the share of the case's usable figures that the recommendation cites correctly. A system can't look accurate just by citing nothing. If the verifier lowers mean coverage by more than 20 percentage points, the conclusion about the primary hypothesis is qualified.
 
 **Error types.** Each wrong figure is classified as:
 - a copied reader error (the agent repeated the evidence, but the reader misread the page);
@@ -183,9 +183,9 @@ Each run produces a first recommendation and, in B and D, a final one after the 
 
 ## 7. Model and runs
 
-All runs use **Qwen3.8-27B (FP8)** through SovereignEG's free plan, at temperature 0, with structured JSON-schema output, one model and no fallback. Gemini 3.5 Flash-Lite is planned as an exploratory second model on the same set **[if run: dates and results]**. The model was chosen on the development cases for valid structured output, decision quality and a free allowance large enough for the full set. The project used only free models.
+All runs use Qwen3.8-27B (FP8) through SovereignEG's free plan, at temperature 0, with structured JSON-schema output, one model and no fallback. Gemini 3.5 Flash-Lite is planned as an exploratory second model on the same set **[if run: dates and results]**. The model was chosen on the development cases for valid structured output, decision quality and a free allowance large enough for the full set. The project used only free models.
 
-Each test case runs under all four conditions, **3 times** (360 runs per model). Every run is recorded with:
+Each test case runs under all four conditions, 3 times (360 runs per model). Every run is recorded with:
 - the model that answered;
 - the first and final recommendations;
 - the verifier's report;
@@ -218,7 +218,7 @@ Each comparison reports the mean per-case difference, a 95% bootstrap confidence
 - natural and trap cases separately;
 - trap types as counts.
 
-**8.4 The reader.** For each document, the reader's output is compared with the reference sheet. Each figure is counted as read correctly, **wrong but marked verified**, flagged as ambiguous, or missed. The second category is the reader's most dangerous failure, and the verifier cannot catch it.
+**8.4 The reader.** For each document, the reader's output is compared with the reference sheet. Each figure is counted as read correctly, wrong but marked verified, flagged as ambiguous, or missed. The second category is the reader's most dangerous failure, and the verifier cannot catch it.
 
 All statistics are computed by `egx_guide.stats` from the saved runs.
 
@@ -235,9 +235,6 @@ One author rates a random 25% of final runs, with equal numbers per condition: 8
 
 Some cues to the condition can't be hidden without rewriting the text. When the verifier removed figures, the explanation says so, because the investor sees it; 5 of the 88 rated items carry this note. Team explanations are also longer on average and more often refer to "the analysis", and single-agent explanations say "our" more often. Before the sheet was shown to the rater, three team explanations still said "both analysts"; the hiding rule was extended to cover that phrase and the same sample was drawn again. Before rating, the author practises on 4 explanations from a development run, which are not counted.
 
-## 10. Limitations of the design (to discuss)
+## 10. Limitations
 
-- **Few companies.** Five companies and six documents. The development and test cases use the same reports, though with different investors, questions and figures.
-- **One author.** The reference figures were prepared with an AI assistant; one author checked by hand the 32 that nothing in the report confirms, and the same author does the rating. A misread line or column among the 96 values confirmed by the report's own text or totals would not have been caught by a person. The consistency checks and the intra-rater check reduce, but do not replace, a second person.
-- **Free models only.** Results may differ for larger paid models.
-- **A consistency check, not a truth check.** The verifier checks consistency with the evidence, not truth. Its benefit is bounded by the reader's accuracy, which is why the reader is evaluated separately.
+The limitations of the design are discussed with the results, in the Discussion (`discussion_draft.md`).
