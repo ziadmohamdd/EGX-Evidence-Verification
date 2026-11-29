@@ -33,7 +33,7 @@ It works in two steps.
 
 **Proposal.** A free model proposes the figures on each page: the label, the number as printed, the period and the unit line.
 - English text pages are read by a free vision model (NVIDIA Nemotron 3.5 Super VL via OpenRouter).
-- Arabic scans are first read with local OCR (EasyOCR, Arabic and English); a free text model (Gemini 3.5 Flash) then proposes the figures. Free vision models invented content on Arabic scans in early tests, so they are not used for them.
+- Arabic scans are first read with local OCR (EasyOCR; JaidedAI), for Arabic and English; a free text model (Gemini 3.5 Flash) then proposes the figures. Free vision models invented content on Arabic scans in early tests, so they are not used for them.
 
 **Checks in plain code.** No model decides whether a figure can be trusted. A figure is *verified* only if:
 1. the printed number is found in the page text;
@@ -201,17 +201,17 @@ A run that failed was run again in the same folder, keeping the runs that had al
 ## 8. Analysis
 
 **8.1 Primary comparisons.** For each case and condition, the 3 repeats are averaged. Comparisons are paired by case:
-- **H1:** B against A, and D against C, Holm-corrected;
+- **H1:** B against A, and D against C, Holm-corrected (Holm, 1979);
 - **H2 (exploratory):** C against A and D against B;
 - **H3 (exploratory):** the interaction, (B − A) − (D − C).
 
-Each comparison reports the mean per-case difference, a 95% bootstrap confidence interval (10,000 resamples of cases) and a two-sided Wilcoxon signed-rank test.
+Each comparison reports the mean per-case difference, a 95% bootstrap confidence interval (Efron, 1979; 10,000 resamples of cases) and a two-sided Wilcoxon signed-rank test (Wilcoxon, 1945).
 
 **8.2 Sensitivity analyses:**
 - failed runs counted as wrong;
-- an exact McNemar test on each case's majority outcome;
+- an exact McNemar test (McNemar, 1947) on each case's majority outcome;
 - tolerances of 0.05% and 2%;
-- a logistic model over all runs, with runs of the same case correlated (GEE, exchangeable correlation, robust errors). The effect is reported as not estimable when a condition has no wrong figures.
+- a logistic model over all runs, with runs of the same case correlated (GEE; Liang and Zeger, 1986; exchangeable correlation, robust errors). The effect is reported as not estimable when a condition has no wrong figures.
 
 **8.3 Further analyses:**
 - repeatability: the share of cases whose repeats disagree;
@@ -231,7 +231,7 @@ One author rates a random 25% of final runs, with equal numbers per condition: 8
   - yes/no: are unused or unclear figures disclosed?
   - yes/no: is the effect on the portfolio described correctly?
   - yes/no: is the advice consistent with the investor's profile?
-- **Consistency:** at least a week later, the same author re-rates a random 20% without seeing the first ratings. Cohen's kappa is reported for each item.
+- **Consistency:** at least a week later, the same author re-rates a random 20% without seeing the first ratings. Cohen's kappa (Cohen, 1960) is reported for each item.
 
 Some cues to the condition can't be hidden without rewriting the text. When the verifier removed figures, the explanation says so, because the investor sees it; 5 of the 88 rated items carry this note. Team explanations are also longer on average and more often refer to "the analysis", and single-agent explanations say "our" more often. Before the sheet was shown to the rater, three team explanations still said "both analysts"; the hiding rule was extended to cover that phrase and the same sample was drawn again. Before rating, the author practises on 4 explanations from a development run, which are not counted.
 
