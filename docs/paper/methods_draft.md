@@ -1,6 +1,6 @@
 # Methods (draft)
 
-*Draft written on 26 November 2026, from the evaluation plan (v0.2) and the code. Parts marked **[after test runs]** are filled in once the frozen runs are done. Numbers here describe the design, not results.*
+*Draft written on 26 November 2026 from the evaluation plan (v0.2) and the code; run details added on 29 November 2026 after the frozen test runs. Results are in `results_draft.md`.*
 
 ## 1. Disclosures
 
@@ -183,7 +183,7 @@ Each run produces a first recommendation and, in B and D, a final one after the 
 
 ## 7. Model and runs
 
-All runs use **Qwen3.8-27B (FP8)** through SovereignEG's free plan, at temperature 0, with structured JSON-schema output, one model and no fallback. Gemini 3.5 Flash-Lite runs the same set as an exploratory second model. The model was chosen on the development cases for valid structured output, decision quality and a free allowance large enough for the full set. The project used only free models.
+All runs use **Qwen3.8-27B (FP8)** through SovereignEG's free plan, at temperature 0, with structured JSON-schema output, one model and no fallback. Gemini 3.5 Flash-Lite is planned as an exploratory second model on the same set **[if run: dates and results]**. The model was chosen on the development cases for valid structured output, decision quality and a free allowance large enough for the full set. The project used only free models.
 
 Each test case runs under all four conditions, **3 times** (360 runs per model). Every run is recorded with:
 - the model that answered;
@@ -192,9 +192,11 @@ Each test case runs under all four conditions, **3 times** (360 runs per model).
 - the portfolio check;
 - calls, tokens and time.
 
-**[after test runs]:** run dates, failed runs and reruns.
+The test runs took place on 28 and 29 November 2026, one repeat after another, one request at a time. The first two repeats finished on 28 November. The third stopped after 8 runs that day because the plan's free daily allowance ran out; paying beyond the allowance was switched off, so the service refused the remaining calls and nothing was charged. Those runs were resumed after the allowance reset at midnight Cairo time and finished early on 29 November.
 
-**Freezing.** Before the test runs, the code, prompts, verifier rules, cases, reference figures, evaluation plan and model ID are fixed in a git tag (`freeze-v1`). The test runs use only that tag. Changes made before the freeze are listed in the plan's deviation log. **[after test runs]:** any change after the freeze, which would require all runs to be redone.
+A run that failed was run again in the same folder, keeping the runs that had already succeeded. Twice the model wrote until it reached the output length limit, so its answer could not be read (condition A, one case in repeat 1 and one in repeat 3). Both succeeded on the second attempt. In the end all 360 runs produced a scored answer, and each retry is recorded in the run folder.
+
+**Freezing.** Before the test runs, the code, prompts, verifier rules, cases, reference figures, evaluation plan and model ID are fixed in a git tag (`freeze-v1`). The test runs use only that tag. Changes made before the freeze are listed in the plan's deviation log. Nothing that affects a run or its score changed after the freeze. One later change concerns only the human rating: a rule that hides role names was extended before the rating sheet was shown to the rater (§9).
 
 ## 8. Analysis
 
@@ -222,7 +224,7 @@ All statistics are computed by `egx_guide.stats` from the saved runs.
 
 ## 9. Human rating of explanations
 
-One author rates a random 25% of final runs, with equal numbers per condition (about 90 explanations).
+One author rates a random 25% of final runs, with equal numbers per condition: 88 explanations, 22 per condition (a quarter of 90 runs, rounded down).
 - **Blinding:** condition labels are removed, the agents' role names are replaced with neutral words, and the order is shuffled.
 - **Rubric, per explanation:**
   - the number of factual claims about the company that the evidence supports, doesn't support, or contradicts;
@@ -231,7 +233,7 @@ One author rates a random 25% of final runs, with equal numbers per condition (a
   - yes/no: is the advice consistent with the investor's profile?
 - **Consistency:** at least a week later, the same author re-rates a random 20% without seeing the first ratings. Cohen's kappa is reported for each item.
 
-One cue to the condition can't be hidden. When the verifier removed figures, the explanation says so, because the investor sees it. **[after test runs]:** how many rated items carry it.
+Some cues to the condition can't be hidden without rewriting the text. When the verifier removed figures, the explanation says so, because the investor sees it; 5 of the 88 rated items carry this note. Team explanations are also longer on average and more often refer to "the analysis", and single-agent explanations say "our" more often. Before the sheet was shown to the rater, three team explanations still said "both analysts"; the hiding rule was extended to cover that phrase and the same sample was drawn again. Before rating, the author practises on 4 explanations from a development run, which are not counted.
 
 ## 10. Limitations of the design (to discuss)
 
