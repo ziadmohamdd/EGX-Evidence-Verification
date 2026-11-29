@@ -18,6 +18,9 @@ def test_role_names_are_removed():
         assert word not in t.lower()
     assert t.startswith("The analysis's view")  # sentence start keeps reading naturally enough
     assert blind("Revenue grew 20%.") == "Revenue grew 20%."
+    assert blind("Both analysts' figures match; the two analysts agree.") == \
+        "Both analyses figures match; both analyses agree."
+    assert blind("No analyst estimates are available.") == "No analyst estimates are available."  # not a role
 
 
 def test_sample_has_equal_numbers_per_condition_and_is_shuffled():

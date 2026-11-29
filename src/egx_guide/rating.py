@@ -48,6 +48,7 @@ VERIFIER_NOTE = "could not be verified and were not used"
 
 # role names that would reveal a multi-agent condition, replaced by neutral words
 _ROLES = [
+    (r"(?i)\b(?:both|the two|two) analysts'?", "both analyses"),
     (r"(?i)\bthe (?:investor[- ]?)?(?:suitability|financial|portfolio|investor) analyst'?s\b", "the analysis's"),
     (r"(?i)\b(?:the |a )?(?:investor[- ]?)?(?:suitability|financial|portfolio|investor) analyst\b", "the analysis"),
     (r"(?i)\b(?:the |a )?decision agent\b", "the decision"),
