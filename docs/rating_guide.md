@@ -42,6 +42,16 @@ Don't count:
 
 If a claim's number is close but rounded ("about 107 billion"), it's **supported**. If it's off in size (107 million instead of 107 billion) or uses the wrong year's figure, it's **contradicted**.
 
+A number worked out from the evidence (a difference, a percentage, a ratio such as P/E) is **supported** if the calculation gives about the same result.
+
+## Rules added after the practice sheet (30 November 2026)
+
+These were settled on the practice items, before any real item was rated:
+
+1. **A change in one figure is one claim.** "Profit rose from 10.1 to 22.6 billion", "profit grew 123%" and "profit is 2.2× last year" are each one claim.
+2. **A claim repeated in other words is counted once.** If the explanation says "about 2.2×" and later "a 123% jump", count it once.
+3. **`unused_disclosed` is `no` only when the explanation relies on a doubtful or unclear figure without saying so.** A clear figure it simply didn't need does not have to be mentioned.
+
 ## Pace
 
 About 2 minutes an item, so 88 items take around 3 hours. You can stop at any time: save, and continue later from the first empty row. Don't change a row once you've moved on.
