@@ -2,8 +2,6 @@
 
 You rate **88 explanations** taken at random from the final test runs: 22 from each condition, mixed up, with the condition hidden. You never find out which condition wrote which one until all ratings are done. That's what makes the rating fair.
 
-**Don't open `data/rating/rating_key.json`.** It says which condition wrote each item. The results step reads it after you finish.
-
 ## Files
 
 | File | What it is |
