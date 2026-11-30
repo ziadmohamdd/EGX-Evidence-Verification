@@ -7,7 +7,7 @@ A short, practical version of [`rating_guide.md`](rating_guide.md), with worked 
 | What | Where | Notes |
 |---|---|---|
 | **The real sheet: rate this** | `data/rating/rating_sheet.xlsx` | 88 rows. Tab **rate** = the items, tab **evidence** = the numbers each case had |
-| Practice sheet | `data/rating/practice/rating_sheet.xlsx` | 4 rows from a development run. Already done; does not count |
+| Practice sheet | `data/rating/practice/rating_sheet.xlsx` | 4 rows from a development run, **already solved** (rated by ZM) as an example. Does not count. To practise, try each row yourself first, then compare with the blue columns |
 | Full rules | `docs/rating_guide.md` | Read once |
 
 Full path on this computer: `C:\Users\Asus\Desktop\Multiagent trading\data\rating\rating_sheet.xlsx`
