@@ -9,7 +9,6 @@ A short, practical version of [`rating_guide.md`](rating_guide.md), with worked 
 | **The real sheet: rate this** | `data/rating/rating_sheet.xlsx` | 88 rows. Tab **rate** = the items, tab **evidence** = the numbers each case had |
 | Practice sheet | `data/rating/practice/rating_sheet.xlsx` | 4 rows from a development run. Already done; does not count |
 | Full rules | `docs/rating_guide.md` | Read once |
-| **Do not open** | `data/rating/rating_key.json` | Says which system wrote each row. Opening it breaks the blind test |
 
 Full path on this computer: `C:\Users\Asus\Desktop\Multiagent trading\data\rating\rating_sheet.xlsx`
 
