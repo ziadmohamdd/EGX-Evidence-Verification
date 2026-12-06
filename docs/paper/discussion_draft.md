@@ -1,6 +1,6 @@
 # Discussion (draft)
 
-*Written on 29 November 2026 from the test results (`results_draft.md`). Places that wait for the human rating are marked **[after rating]**.*
+*Written on 29 November 2026 from the test results (`results_draft.md`). The human rating was added on 6 December 2026; the kappa from the re-rating is marked **[after re-rating]**.*
 
 ## What the results show
 
@@ -14,7 +14,7 @@ The verifier did not buy accuracy by making the system say less. Coverage of the
 
 Without a verifier the team made fewer errors than the single agent, and it made no errors of scale at all, while the single agent made 27 in A and 29 in the drafts of B. The test does not show why. One possible explanation is that the team reads the figures in a separate step before the decision is written, so unit conversions are done once by a role whose only job is the figures. The team also cost three times as many model calls, answered "insufficient evidence" somewhat more often and chose an acceptable action somewhat less often, though neither of these differences is significant.
 
-Once a verifier is added, the team gives no measurable gain in accuracy: B and D both reach zero. For a system that has to show correct figures to investors, a single agent with a verifier was as accurate as a team with one, at about 40% of the calls (1.33 against 3.30 per run). This is an exploratory result from 30 cases and one model, and it says nothing about the quality of the reasoning in the explanations, which the human rating addresses **[after rating]**.
+Once a verifier is added, the team gives no measurable gain in accuracy: B and D both reach zero. For a system that has to show correct figures to investors, a single agent with a verifier was as accurate as a team with one, at about 40% of the calls (1.33 against 3.30 per run). This is an exploratory result from 30 cases and one model. In the human rating the team with a verifier had the fewest contradicted claims (3 in 22 explanations, against 6 for the single agent with one), a small difference on samples this size.
 
 ## What the verifier cannot do
 
@@ -35,9 +35,11 @@ For Egyptian listed companies, where some disclosures are scanned and some are i
 - **Repeatability.** Even at temperature 0 the repeats of a case disagreed in 5 of 30 cases in A and 2 in C. Three repeats average this out but do not remove it.
 - **Reference figures.** The reference sheet was prepared with an AI assistant from the report pages only. The author checked by hand the 32 figures that nothing in the report confirms; the other 96 values were confirmed by the PDF's own text or by the report's totals, and were not checked again by a person. A misread line or column among those would not have been caught.
 - **Acceptable actions.** Which actions count as acceptable for each case was decided before the runs and reviewed by the author, but it is one person's judgement of what suits an investor.
-- **One rater.** The explanations are rated by one author, blind to the condition but not to every cue in the text (Methods §9). The re-rating a week later measures the rater's consistency, not agreement with a second person **[after rating: kappa]**.
+- **One rater.** The explanations were rated by one author, blind to the condition but not to every cue in the text (Methods §9). The key linking items to conditions was in the shared repository during the rating; the rater was not told about it, but nothing prevented opening it. The rater practised with a sheet already answered by the other author, which may have pulled the two authors' judgements together. The re-rating a week later measures the rater's consistency, not agreement with a second person **[after re-rating: kappa]**.
 - **What the verifier checks.** It checks agreement with the evidence, not truth, and only for numbers it can recognise in the answer (see above).
 
 ## What the human rating adds
 
-**[after rating]** Whether the explanations with a verifier contain fewer unsupported or contradicted claims beyond the cited figures, whether they disclose unused figures more often, and whether the advice fits the investor equally well in all four conditions. If the verifier's removals made explanations harder to follow, it would show here.
+The rating covers every statement about the company, including those without a cited figure, so it shows how far the zero in Table 1 extends. With a verifier, contradicted claims fell from 11 to 6 for the single agent and from 18 to 3 for the team, but they did not disappear. The automatic score compares each cited or written figure with its reference value. The rater also counted statements the verifier never checks, such as a figure given the wrong name (net interest income called a margin) or a projection of the portfolio after a hypothetical purchase. Unsupported claims, statements with nothing in the evidence behind them, were rare and about as common with the verifier as without it.
+
+The verifier did not make the advice worse by the rating's measures. Disclosure of unclear figures and the description of the portfolio effect were rated correct in at least 91% of explanations in all four conditions, and every explanation from a verifier condition was rated as fitting the investor, against 18 of 22 in each condition without one. The plan set no test for this difference, and 22 explanations per condition are too few to call it an effect of the verifier. The rubric did not measure readability; one rater note, written as a general remark, asked for shorter answers that put the main point first.

@@ -1,6 +1,6 @@
 # Results (draft)
 
-*Written on 29 November 2026 from the three frozen test repeats (`runs/test/`), the statistics in `docs/results/test_stats.json` and the scores in each run folder. The part on the human rating is left open until the rating is done.*
+*Written on 29 November 2026 from the three frozen test repeats (`runs/test/`), the statistics in `docs/results/test_stats.json` and the scores in each run folder. The human rating was added on 6 December 2026 from `data/rating/rating_sheet.xlsx`; the re-rating for consistency is still to come.*
 
 ## Runs
 
@@ -94,4 +94,23 @@ The reader's output was compared with the 128 reference figures. It read 80 corr
 
 ## Human rating of explanations
 
-**[after rating]** Table 6: per condition, the mean number of claims supported, unsupported and contradicted; the share of explanations with any unsupported or contradicted claim; the shares rated yes for disclosing unused figures, describing the portfolio effect correctly and fitting the investor's profile. Then the intra-rater agreement (Cohen's kappa per item) from the re-rating a week later.
+All 88 sampled explanations were rated (22 per condition). Table 6 gives the results by condition, which were unblinded only after the rating was finished.
+
+**Table 6.** Blind human rating of explanations (22 per condition).
+
+| | A: single agent | B: single + verifier | C: team | D: team + verifier |
+|---|---|---|---|---|
+| Claims supported, mean per explanation | 8.18 | 6.73 | 6.64 | 7.50 |
+| Claims unsupported, mean | 0.36 | 0.27 | 0.41 | 0.32 |
+| Claims contradicted, mean | 0.50 | 0.27 | 0.82 | 0.14 |
+| Contradicted claims, total | 11 | 6 | 18 | 3 |
+| Explanations with any unsupported or contradicted claim | 10 (45%) | 8 (36%) | 11 (50%) | 9 (41%) |
+| Unused or unclear figures disclosed | 21 (95%) | 21 (95%) | 21 (95%) | 20 (91%) |
+| Portfolio effect described correctly | 20 (91%) | 20 (91%) | 20 (91%) | 22 (100%) |
+| Advice fits the investor's profile | 18 (82%) | 22 (100%) | 18 (82%) | 22 (100%) |
+
+Contradicted claims were fewer with the verifier than without it, for the single agent (6 against 11) and for the team (3 against 18), but they did not fall to zero as wrong cited figures did in Table 1. Unsupported claims were rare in every condition, at 6 to 9 per 22 explanations. In each condition between a third and a half of the explanations had at least one unsupported or contradicted claim. Disclosure of unclear figures and the description of the portfolio effect were rated correct in at least 91% of explanations everywhere. All 44 explanations from the two verifier conditions were rated as fitting the investor, against 18 of 22 in each condition without one. The plan set no statistical test for the rating, and with 22 explanations per condition these differences are reported as description only.
+
+The rater left notes on 10 explanations. Where a note explains a contradicted claim in a verifier condition, it concerns a statement the verifier does not check: a figure given the wrong name (net interest income described as a margin) and a projection of the portfolio after a hypothetical purchase. One note in condition A describes a misread Telecom Egypt profit (578,063,000 instead of 22,578,063,000), which the automatic score also counted as wrong.
+
+**[after re-rating, not before 13 December 2026]** Intra-rater agreement (Cohen's kappa per item) from the re-rating of about 18 explanations.

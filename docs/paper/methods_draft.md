@@ -224,16 +224,16 @@ All statistics are computed by `egx_guide.stats` from the saved runs.
 
 ## 9. Human rating of explanations
 
-One author rates a random 25% of final runs, with equal numbers per condition: 88 explanations, 22 per condition (a quarter of 90 runs, rounded down).
+One author (A.M.) rated a random 25% of final runs, with equal numbers per condition: 88 explanations, 22 per condition (a quarter of 90 runs, rounded down). The rating was finished on 6 December 2026.
 - **Blinding:** condition labels are removed, the agents' role names are replaced with neutral words, and the order is shuffled.
 - **Rubric, per explanation:**
   - the number of factual claims about the company that the evidence supports, doesn't support, or contradicts;
   - yes/no: are unused or unclear figures disclosed?
   - yes/no: is the effect on the portfolio described correctly?
   - yes/no: is the advice consistent with the investor's profile?
-- **Consistency:** at least a week later, the same author re-rates a random 20% without seeing the first ratings. Cohen's kappa (Cohen, 1960) is reported for each item.
+- **Consistency:** at least a week later, the same rater re-rates a random 20% without seeing the first ratings. Cohen's kappa (Cohen, 1960) is reported for each item.
 
-Some cues to the condition can't be hidden without rewriting the text. When the verifier removed figures, the explanation says so, because the investor sees it; 5 of the 88 rated items carry this note. Team explanations are also longer on average and more often refer to "the analysis", and single-agent explanations say "our" more often. Before the sheet was shown to the rater, three team explanations still said "both analysts"; the hiding rule was extended to cover that phrase and the same sample was drawn again. Before rating, the author practised on 4 explanations from a development run, which are not counted. The practice showed three cases the guide left open, and rules for them were written into the guide before any real item was rated: a change in one figure counts as one claim, a claim repeated in other words counts once, and an explanation fails the disclosure item only if it relies on a doubtful figure without saying so.
+Some cues to the condition can't be hidden without rewriting the text. When the verifier removed figures, the explanation says so, because the investor sees it; 5 of the 88 rated items carry this note. Team explanations are also longer on average and more often refer to "the analysis", and single-agent explanations say "our" more often. Before the sheet was shown to the rater, three team explanations still said "both analysts"; the hiding rule was extended to cover that phrase and the same sample was drawn again. The rubric was first tried by the other author (Z.M.) on 4 explanations from a development run, which are not counted. That practice showed three cases the guide left open, and rules for them were written into the guide before any real item was rated: a change in one figure counts as one claim, a claim repeated in other words counts once, and an explanation fails the disclosure item only if it relies on a doubtful figure without saying so. The rater received the guide, the practice sheet with Z.M.'s answers and a short guide with two worked examples from development runs. The key that links each item to its condition stayed in the project's shared repository; the rater's instructions did not mention it. Five entries with typing slips (missing initials, two values typed into one cell, values shifted by one column) were sent back to the rater, who corrected them; nobody else changed a rating.
 
 ## 10. Limitations
 
