@@ -147,7 +147,11 @@ Trap cases are over-represented, compared with the planned 10 of 30, because dev
 
 ### 3.4 Systems and conditions
 
-Four conditions share the same cases, evidence, model, output format and portfolio rules. They differ only in the number of agents and whether the verifier is on.
+Four conditions share the same cases, evidence, model, output format and portfolio rules. They differ only in the number of agents and whether the verifier is on. Figure 1 shows the whole pipeline.
+
+![The pipeline](figures/figure1_pipeline.png)
+
+**Figure 1.** From disclosures to a recommendation. The report reader turns each statement page into evidence items, which are given to the agents with the case. A single agent (A, B) or a team of three (C, D) writes a draft recommendation. In B and D the verifier compares every figure with the evidence, sends a failing draft back once, and removes what still fails. Portfolio checks then run in all four conditions. Scoring is separate from the system: first drafts and final answers are compared with reference figures read from the reports independently.
 
 | | Agents | Evidence verifier |
 |---|---|---|
@@ -239,7 +243,7 @@ Coverage is always reported next to it: the share of the case's usable figures t
 
 ### 3.7 Model and runs
 
-All runs use Qwen3.8-27B (FP8) through SovereignEG's free plan, at temperature 0, with structured JSON-schema output, one model and no fallback. Gemini 3.5 Flash-Lite is planned as an exploratory second model on the same set **[if run: dates and results]**. The model was chosen on the development cases for valid structured output, decision quality and a free allowance large enough for the full set. The project used only free models.
+All runs use Qwen3.8-27B (FP8) through SovereignEG's free plan, at temperature 0, with structured JSON-schema output, one model and no fallback. The model was chosen on the development cases for valid structured output, decision quality and a free allowance large enough for the full set. The project used only free models.
 
 Each test case runs under all four conditions, 3 times (360 runs per model). Every run is recorded with:
 - the model that answered;
@@ -442,7 +446,7 @@ For Egyptian listed companies, where some disclosures are scanned and some are i
 
 ## 6 Limitations
 
-All test runs used one free model, Qwen3.8-27B. Larger or paid models may make fewer errors to begin with, which would shrink the verifier's effect, or different ones. The planned second model (Gemini 3.5 Flash-Lite) has not been run on the test set **[update if run]**.
+All test runs used one free model, Qwen3.8-27B. Larger or paid models may make fewer errors to begin with, which would shrink the verifier's effect, or different ones. A second model was planned as an exploratory comparison but was not run on the test set.
 
 The cases come from six reports of five companies, and the development and test cases share those reports, though with different investors, questions and figures. Half the test cases were built as traps, so the error rates without a verifier are higher than they would be on ordinary questions; on the natural cases alone they were 11% (A) and 7% (C).
 
