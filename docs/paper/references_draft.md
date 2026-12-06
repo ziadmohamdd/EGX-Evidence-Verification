@@ -1,5 +1,7 @@
 # References (draft)
 
+*Superseded on 6 December 2026 by `paper.md`, which combines all sections; make further changes there.*
+
 *Prepared on 30 November 2026 in author-year style (the style ACL venues use), sorted by first author. Each entry was taken from the publisher's own record: the ACL Anthology, arXiv, or Crossref. The same entries are in `references.bib`, so the list can be re-rendered in any other style once the venue is chosen. Page ranges use a hyphen here; LaTeX prints them with the usual range sign.*
 
 Zhiyu Chen, Wenhu Chen, Charese Smiley, Sameena Shah, Iana Borova, Dylan Langdon, Reema Moussa, Matt Beane, Ting-Hao Huang, Bryan Routledge, and William Yang Wang. 2021. FinQA: A dataset of numerical reasoning over financial data. In *Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing*, pages 3697-3711. https://doi.org/10.18653/v1/2021.emnlp-main.300

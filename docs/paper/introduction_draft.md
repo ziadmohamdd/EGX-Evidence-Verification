@@ -1,5 +1,7 @@
 # Introduction (draft)
 
+*Superseded on 6 December 2026 by `paper.md`, which combines all sections; make further changes there.*
+
 *Written on 29 November 2026. The full list is in `references_draft.md`; the papers named are from the reading list in `PROJECT_AUDIT_SUMMARY.md` §8.1.*
 
 Language models are now used to turn company reports into investment advice for ordinary investors. The advice usually rests on a handful of numbers: revenue, profit, earnings per share, equity. If one of those numbers is wrong, the advice can be wrong in a way the investor has no easy means of noticing, because the explanation reads just as fluently either way.

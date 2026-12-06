@@ -1,5 +1,7 @@
 # Methods (draft)
 
+*Superseded on 6 December 2026 by `paper.md`, which combines all sections; make further changes there.*
+
 *Draft written on 26 November 2026 from the evaluation plan (v0.2) and the code; run details added on 29 November 2026 after the frozen test runs. Results are in `results_draft.md`.*
 
 ## 1. Disclosures

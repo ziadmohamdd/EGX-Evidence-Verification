@@ -1,5 +1,7 @@
 # Related work (draft)
 
+*Superseded on 6 December 2026 by `paper.md`, which combines all sections; make further changes there.*
+
 *Written on 29 November 2026; sources for checking model output added on 30 November. Only papers from the checked reading list in `PROJECT_AUDIT_SUMMARY.md` §8.1 are named, each confirmed on arXiv, the ACL Anthology or the conference site. The full list is in `references_draft.md` and `references.bib`.*
 
 ## Multi-agent LLM systems for finance

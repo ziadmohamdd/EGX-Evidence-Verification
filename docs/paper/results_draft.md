@@ -1,5 +1,7 @@
 # Results (draft)
 
+*Superseded on 6 December 2026 by `paper.md`, which combines all sections; make further changes there.*
+
 *Written on 29 November 2026 from the three frozen test repeats (`runs/test/`), the statistics in `docs/results/test_stats.json` and the scores in each run folder. The human rating was added on 6 December 2026 from `data/rating/rating_sheet.xlsx`; the re-rating for consistency is still to come.*
 
 ## Runs

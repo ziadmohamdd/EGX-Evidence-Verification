@@ -1,5 +1,7 @@
 # Discussion (draft)
 
+*Superseded on 6 December 2026 by `paper.md`, which combines all sections; make further changes there.*
+
 *Written on 29 November 2026 from the test results (`results_draft.md`). The human rating was added on 6 December 2026; the kappa from the re-rating is marked **[after re-rating]**.*
 
 ## What the results show
