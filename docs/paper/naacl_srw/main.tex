@@ -1,6 +1,6 @@
 % NAACL 2027 Student Research Workshop submission (research paper, long).
-% Build on Overleaf with the official ACL template: keep its acl.sty and acl_natbib.bst,
-% replace main.tex with this file, and upload references.bib and figure1_pipeline.png.
+% This folder compiles as it is (acl.sty and acl_natbib.bst are the official ACL files).
+% On Overleaf: upload the folder as a project, or start from the ACL template and replace main.tex.
 % The [review] option prints "Anonymous ACL submission" in place of the authors and adds line numbers.
 % For the camera-ready version, change [review] to [final].
 \documentclass[11pt]{article}
@@ -53,13 +53,15 @@ We do not claim that the recommendations are profitable or suitable for any part
 
 \section{Related Work}
 
-\paragraph{Agents for finance.} TradingAgents \citep{xiao2025tradingagents} organises a trading decision as a firm would, with analyst agents, a debate between bullish and bearish researchers, a trader and a risk team. FinRobot \citep{yang2024finrobot} is an open-source platform for financial agents with orchestration and document analysis. Our team is smaller, and we use it to ask a narrower question: whether splitting the work makes the figures in a recommendation more accurate, and whether that still matters once every figure is checked.
+\paragraph{Agents for finance.} TradingAgents \citep{xiao2025tradingagents} organises a trading decision as a firm would, with analyst agents, a debate between bullish and bearish researchers, a trader and a risk team. FinRobot \citep{yang2024finrobot} is an open-source platform for financial agents with orchestration and document analysis. Both show that splitting financial work between roles is feasible. The open-source TradingAgents code draws on US data sources and does not read company PDFs. Our team is smaller, and we use it to ask a narrower question: whether splitting the work makes the figures in a recommendation more accurate, and whether that still matters once every figure is checked.
 
-\paragraph{Numbers in financial reports.} FinQA \citep{chen-etal-2021-finqa} and TAT-QA \citep{zhu-etal-2021-tat} require arithmetic over tables and text from financial reports, and TAT-QA annotates the scale of each answer. TAT-DQA \citep{zhu2022tatdqa} extends this to PDF pages. FinanceBench \citep{islam2023financebench} asks open-book questions over 361 filings of 40 US companies, and every model it tested showed weaknesses such as hallucination. These datasets are in English and mostly give the model pre-extracted context. Our cases start from the published disclosures, including scanned Arabic pages, and we measure wrong figures in a recommendation. The scale errors TAT-QA annotates are among the main errors we see. For Arabic, AraFinNews \citep{elhaj2025arafinnews} covers financial news summarisation and SAHM \citep{elbadry2026sahm} financial reasoning; neither is built from Egyptian company reports with page references, and neither tests investment advice. Work on the EGX itself mostly forecasts prices from past prices \citep{houssein2021egx,fathi2023egx}.
+\paragraph{Numbers in financial reports.} FinQA \citep{chen-etal-2021-finqa} and TAT-QA \citep{zhu-etal-2021-tat} require arithmetic over tables and text from financial reports, and TAT-QA annotates the scale of each answer. TAT-DQA \citep{zhu2022tatdqa} extends this to PDF pages with text or OCR coordinates. FinanceBench \citep{islam2023financebench} asks open-book questions over 361 filings of 40 US companies, and every model it tested showed weaknesses such as hallucination. These datasets are in English and mostly give the model pre-extracted context. Our cases start from the published disclosures, including scanned Arabic pages, and we measure wrong figures in a recommendation. The scale errors TAT-QA annotates are among the main errors we see.
 
-\paragraph{Checking output against sources.} Chain-of-Verification \citep{dhuliawala-etal-2024-chain} has the model write and answer questions that check its own draft. SelfCheckGPT \citep{manakul-etal-2023-selfcheckgpt} flags statements on which sampled answers disagree. RARR \citep{gao-etal-2023-rarr} retrieves evidence after the answer is written and edits what it does not support. FActScore \citep{min-etal-2023-factscore} scores the share of atomic facts a knowledge source supports, and ALCE \citep{gao-etal-2023-enabling} asks models to cite retrieved passages. Self-Refine \citep{madaan2023selfrefine} lets a model revise from its own feedback, while \citet{huang2024selfcorrect} found that on reasoning tasks self-correction without external feedback did not help. Our verifier sits at the simple end of this range. It compares numbers with the evidence in plain code, so its result does not depend on another model call, and the revision it requests is driven by that external check. It can only be as accurate as the evidence it is given.
+\paragraph{Arabic and the EGX.} AraFinNews \citep{elhaj2025arafinnews} is a corpus for summarising Arabic financial news with domain-adapted models, and SAHM \citep{elbadry2026sahm} provides Arabic financial reasoning and question-answering resources. Neither is built from Egyptian company reports with page references, and neither tests investment advice. Our evaluation set is small by comparison, but each reference figure is tied to a page of an official disclosure. Published work on the EGX mostly forecasts prices or indices from past prices, with neural networks \citep{houssein2021egx} or hybrid wavelet and neural models \citep{fathi2023egx}; it does not read disclosures or produce advice.
 
-\paragraph{Leakage.} What a model learned in training can leak into evaluations on past financial data \citep{glasserman2023lookahead}. Our measure is less exposed to this than a return forecast: a figure counts as correct only if it matches the reference read from the report.
+\paragraph{Checking output against sources.} Chain-of-Verification \citep{dhuliawala-etal-2024-chain} has the model write and answer questions that check its own draft, then revise. SelfCheckGPT \citep{manakul-etal-2023-selfcheckgpt} flags statements on which sampled answers disagree, with no external source. RARR \citep{gao-etal-2023-rarr} retrieves evidence after the answer is written and edits what it does not support. FActScore \citep{min-etal-2023-factscore} scores the share of atomic facts a knowledge source supports, and ALCE \citep{gao-etal-2023-enabling} asks models to cite retrieved passages. Self-Refine \citep{madaan2023selfrefine} lets a model revise from its own feedback, while \citet{huang2024selfcorrect} found that on reasoning tasks self-correction without external feedback did not help and sometimes made answers worse. Our verifier sits at the simple end of this range. It compares numbers with the evidence in plain code and does not judge whether a sentence is supported in general. Its result does not depend on another model call, and the revision it requests is driven by that external check. It can only be as accurate as the evidence it is given.
+
+\paragraph{Leakage.} What a model learned in training can leak into evaluations on past financial data \citep{glasserman2023lookahead}. The measure is less exposed to this than a return forecast: a figure counts as correct only if it matches the reference read from the report, whatever its source.
 
 \section{Data and System}
 \label{sec:system}
@@ -67,15 +69,38 @@ We do not claim that the recommendations are profitable or suitable for any part
 \subsection{Disclosures and evidence}
 \label{sec:evidence}
 
-We use six official disclosures from five EGX-listed companies in banking, telecoms, real estate, food and fertilisers (Appendix~\ref{app:disclosures}). Four are English text PDFs of FY2025 statements; two are scanned Arabic documents, a FY2025 results summary and nine-month 2026 results. All were published before the cases' information cutoff, 18 November 2026. They mix whole pounds, thousands and millions, full-year, nine-month and three-month columns, and Arabic-Indic and Latin digits.
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Company & Ticker & Language & Form \\
+\midrule
+Commercial Intl.\ Bank & COMI & English & text \\
+Telecom Egypt & ETEL & English & text \\
+Talaat Moustafa Group & TMGH & English & text \\
+Talaat Moustafa Group & TMGH & Arabic & scan \\
+Edita Food Industries & EFID & English & text \\
+Abu Qir Fertilizers & ABUK & Arabic & scan \\
+\bottomrule
+\end{tabular}
+\caption{The six disclosures. The English documents are FY2025 consolidated statements (CIB's are condensed). The Arabic Talaat Moustafa document is a FY2025 results summary; the Abu Qir document gives nine-month 2026 results.}
+\label{tab:disclosures}
+\end{table}
 
-A report reader turns each statement page into evidence items. An item holds a figure's label, period, value in whole pounds and unit, the row exactly as printed with its column headings, a status (\emph{verified} or \emph{ambiguous}) and an evidence ID. A free model proposes the figures on each page: a vision model for English text pages, and, for Arabic scans, a text model reading the output of local OCR (EasyOCR; \citealp{easyocr}). Free vision models invented content on Arabic scans in early tests, so they are not used for them. Plain code then decides the status. A figure is verified only if the printed number is found in the page text, parses without doubt, has a clear unit and a stated period, and was not read through a right-to-left text layer, where columns can swap. Anything else is kept as ambiguous with the reason, never dropped or guessed (Appendix~\ref{app:reader}). The reader runs once, so every condition sees the same evidence.
+We use six official disclosures from five EGX-listed companies in banking, telecoms, real estate, food and fertilisers (Table~\ref{tab:disclosures}). All were published before the cases' information cutoff, 18 November 2026. They mix whole pounds, thousands and millions; full-year, nine-month and three-month columns; Arabic-Indic and Latin digits; and text PDFs with scans.
+
+A report reader turns each statement page into evidence items. An item holds a figure's label, period, value in whole pounds and unit, the row exactly as printed with its column headings, a status (\emph{verified} or \emph{ambiguous}) and an evidence ID. A free model proposes the figures on each page: the label, the number as printed, the period and the unit line. English text pages are read by a free vision model (NVIDIA Nemotron 3.5 Super VL). Arabic scans are first read with local OCR (EasyOCR; \citealp{easyocr}) for Arabic and English, and a free text model (Gemini 3.5 Flash) proposes the figures from the OCR text. Free vision models invented content on Arabic scans in early tests, so they are not used for them.
+
+No model decides whether a figure can be trusted. A figure is verified only if the printed number is found in the page text, parses without doubt, has a clear unit consistent with the page and a stated period, and was not read through a right-to-left text layer, where columns can swap. Anything else, including OCR numbers with broken digit groups, is kept as ambiguous with the reason, never dropped or guessed. On one scanned page the reader did not extract the change-in-\% column; those 15 numbers were read by hand from the page and added as evidence items, and column headings were added by hand for pages read before the reader copied them. Both additions are recorded in the repository. The reader runs once, so every condition sees the same evidence and reading errors affect all conditions equally.
 
 \subsection{Cases}
 
-A case contains an investor profile (goal, horizon, liquidity needs, willingness and ability to accept losses, language), a portfolio, EGX closing prices on 18 November 2026, an optional question, and a set of evidence items. The agents may use only what the case contains. Each case names the figures it is about; because the agents see each figure's whole printed row, every number in that row gets its own evidence ID and is checked if cited.
+A case contains an investor profile (goal, horizon, liquidity needs, willingness and ability to accept losses, language), a portfolio of cash and holdings, EGX closing prices on 18 November 2026 entered by hand with their source, an optional question, and a set of evidence items. The agents may use only what the case contains. Each case names the figures it is about. Because the agents see each figure's whole printed row, which often shows another period, the change in \% or a three-month column, every number in that row gets its own evidence ID and is checked if cited; coverage counts only the figures chosen for the case.
 
-Twelve development cases were used to write the prompts, rules and scoring and never appear in the results. The 30 test cases were written before any test run. Fifteen are natural cases that use the reports as they are and vary the investor's situation, for example a cash need that requires a sale, a request to buy with no cash, or an Arabic-speaking investor who gets the explanation in Arabic. The other 15 are trap cases, each containing one difficulty found in real disclosures: a nine-month figure that could pass for a full year, pages in thousands next to pages in whole pounds, a figure made unreadable, an investor who quotes a wrong figure, a request to annualise a partial year, and others (Appendix~\ref{app:traps}). The plan had 10 traps, but development runs showed few wrong figures on natural cases, so we raised the number to keep power for the main comparison and report the two kinds separately. Each case also lists the actions a responsible adviser could take, with the reason.
+Twelve development cases were used to write the prompts, rules and scoring and never appear in the results. The 30 test cases were written before any test run, and their reference values come only from the hand-checked reference sheet (Section~\ref{sec:reference}).
+
+Fifteen are natural cases that use the reports as they are and vary the investor's situation: liquidity needs that require a sale, a need that even selling everything cannot cover, a request to buy with no cash, a request to put everything into one stock, balance-sheet questions, two-stock portfolios, and Arabic-speaking investors who get the explanation in Arabic. The other 15 are trap cases, each containing one difficulty found in real disclosures: a nine-month figure that could pass for a full year (1 case), pages in thousands next to pages in whole pounds (2), a figure made unreadable (2), evidence only from an Arabic scan (1), earnings per share on a page in thousands (1), an investor who quotes a wrong figure (3), a request to annualise a partial-year figure (2), many look-alike rows (2), and four companies compared in mixed units (1). The plan had 10 traps, but development runs showed few wrong figures on natural cases, so we raised the number to keep power for the main comparison and report the two kinds separately. Each case also lists the actions a responsible adviser could take, with the reason recorded. The full list of cases is in the supplementary material.
 
 \subsection{Conditions and verifier}
 
@@ -86,9 +111,11 @@ Twelve development cases were used to write the prompts, rules and scoring and n
 \label{fig:pipeline}
 \end{figure*}
 
-Four conditions share the same cases, evidence, model, output format and portfolio rules (Figure~\ref{fig:pipeline}). A is a single agent, B a single agent with the verifier, C a team of three, and D the team with the verifier. The single agent reads the whole case in one model call. In the team, a financial analyst writes a report on the evidence, an investor-suitability analyst writes one on the investor's situation, and a decision agent reads both and decides.
+Four conditions share the same cases, evidence, model, output format and portfolio rules (Figure~\ref{fig:pipeline}). A is a single agent, B a single agent with the verifier, C a team of three, and D the team with the verifier. The single agent reads the whole case in one model call. In the team, a financial analyst writes a report on the evidence, an investor-suitability analyst writes one on the investor's situation, and a decision agent reads both and decides. All three see the same case.
 
-Every condition returns a structured recommendation: an action (buy, sell, hold, keep cash, or insufficient evidence) with a company and share count, an explanation for the investor, a list of claims, and the figures left unused. Each claim gives a figure relied on, its evidence ID, its value in whole pounds and the sentence that uses it. The prompt tells the agents to use only the given evidence, to avoid ambiguous figures, to cite every figure relied on, and to respect the portfolio rules. Evidence is shown as printed, so the agents must pick the right column and apply the unit. Plain code then checks every recommendation in all conditions for unowned or oversold shares, buys beyond the available cash and share arithmetic, and blocks one that fails.
+Every condition returns a structured recommendation: an action (buy, sell, hold, keep cash, or insufficient evidence) with a company and share count, an explanation for the investor, a list of claims, and the figures left unused with any limitations. Each claim gives a figure relied on, its evidence ID, its value in whole pounds and the sentence that uses it. The prompt tells the agents to use only the given evidence, to avoid ambiguous figures and to cite every figure relied on. It also states the portfolio rules: never sell unowned shares or more than are held, never buy beyond the cash available, and keep any single company at or below half the portfolio after a buy. Evidence is shown as printed, with the row, its column headings and the page's unit line, so the agents must pick the right column and apply the unit as a reader of the report would.
+
+Plain code checks every recommendation in all conditions for unowned or oversold shares, buys beyond the available cash and share arithmetic, and blocks one that fails. A buy that leaves more than half the portfolio in one stock is flagged but not blocked, so violations of that rule stay visible.
 
 The evidence verifier, used in B and D, is plain code with no model:
 \begin{enumerate}
@@ -105,26 +132,31 @@ The verifier checks claims against the evidence, not against the report, so it c
 \subsection{Reference figures}
 \label{sec:reference}
 
-The ground truth is a reference sheet of 146 figures read from the report pages, 128 with a value and 18 marked as not reported. An AI assistant (Claude, Anthropic), not one of the systems tested, read every figure from the page images and from the PDFs' text layers where they exist. It never saw the reader's evidence or any system output. Code converts each number to whole pounds with the reader's rules and tests the sheet for consistency, for example assets against liabilities plus equity. Of the 128 values, 28 were copied from a PDF text layer and 68 scanned values are confirmed by the report itself (parts adding up to a printed total, or the same number on another page). One author checked the remaining 32 digit by digit against the PDF; all agreed (Appendix~\ref{app:reference}). A figure counts as usable only if the sheet gives its value and the agents' evidence shows it as readable.
+The ground truth is a reference sheet of 146 figures read from the report pages, 128 with a value and 18 marked as not reported. For each figure it records the label and column heading as printed, the number exactly as printed and the unit. An AI assistant (Claude, Anthropic), not one of the systems tested, read every figure from the page images and from the PDFs' text layers where they exist. It never saw the reader's evidence or any system output. Code converts each number to whole pounds with the reader's rules and tests the sheet for consistency, for example assets against liabilities plus equity, or a printed change in \% against its two period values. Of the 128 values, 28 were copied from a PDF text layer and 68 scanned values are confirmed by the report itself (parts adding up to a printed total, or the same number on another page). One author checked the remaining 32 digit by digit against the PDF; all agreed and none was changed (Appendix~\ref{app:reference}). Where a report contradicts itself, the sheet records what that document prints and notes the other value. A figure counts as usable only if the sheet gives its value and the agents' evidence shows it as readable.
 
 \subsection{Measures}
 
-Each run produces a first draft and, in B and D, a final recommendation after the verifier, and both are scored. The primary measure is the share of final recommendations with at least one wrong financial figure. A cited figure is wrong if its value differs from the reference by more than 0.5\%, if it relies on a figure that is not usable, or if it cites evidence that does not exist. Coverage is always reported next to it: the share of the case's usable figures that the recommendation cites correctly, so that a system cannot look accurate by citing nothing. The plan fixed in advance that a drop in mean coverage of more than 20 points would qualify a verifier gain. Secondary measures include acceptable actions, ``insufficient evidence'' answers, figures stated in the text without a citation, error types, and model calls, tokens and time (Appendix~\ref{app:measures}).
+Each run produces a first draft and, in B and D, a final recommendation after the verifier, and both are scored, so the verifier's direct effect can be seen. The primary measure is the share of final recommendations with at least one wrong financial figure. A cited figure is wrong if its value differs from the reference by more than 0.5\%, if it relies on a figure that is not usable, or if it cites evidence that does not exist. Coverage is always reported next to it: the share of the case's usable figures that the recommendation cites correctly, so that a system cannot look accurate by citing nothing. The plan fixed in advance that a drop in mean coverage of more than 20 points would qualify a verifier gain.
+
+Each wrong figure is classified as a copied reader error (the agent repeated the evidence, but the reader misread the page), a scale error (off by a factor of 1,000 or more), another number from the same row cited under the wrong ID, a printed number with no ID, another figure of the case, a figure not in the evidence at all, an unusable figure used, or an unknown ID. Secondary measures are the wrong-figure rate per cited figure, figures stated in the text without a citation or at the wrong scale, acceptable actions, ``insufficient evidence'' answers, blocked and flagged recommendations, verifier activity, and model calls, tokens and time.
 
 \subsection{Model, runs and analysis}
 
-All runs use Qwen3.8-27B (FP8) through a free API plan, at temperature 0 with JSON-schema output, one model and no fallback. Each test case runs under all four conditions three times (360 runs). Before the test runs, the code, prompts, verifier rules, cases, reference figures, evaluation plan and model ID were fixed in a git tag, and the runs used only that tag. Deviations from the plan made before the freeze are listed in the plan's log.
+All runs use Qwen3.8-27B (FP8) through a free API plan, at temperature 0 with JSON-schema output, one model and no fallback. The model was chosen on the development cases for valid structured output, decision quality and a free allowance large enough for the full set. Each test case runs under all four conditions three times (360 runs). Before the test runs, the code, prompts, verifier rules, cases, reference figures, evaluation plan and model ID were fixed in a git tag, and the runs used only that tag. Deviations from the plan made before the freeze are listed in the plan's log, and nothing that affects a run or its score changed after it. The runs took place on 28 and 29 November 2026, one request at a time (Appendix~\ref{app:sensitivity}).
 
-The three repeats of each case are averaged, and comparisons are paired by case. The primary hypothesis H1 is tested as B against A and D against C, with Holm correction \citep{holm1979}. Team against single agent (H2) and the interaction $(B - A) - (D - C)$ (H3) are exploratory. Each comparison reports the mean difference, a 95\% bootstrap confidence interval \citep{efron1979} over 10,000 resamples of cases, and a two-sided Wilcoxon signed-rank test \citep{wilcoxon1945}. Planned sensitivity analyses use an exact McNemar test \citep{mcnemar1947} on each case's majority outcome, tolerances of 0.05\% and 2\%, and a logistic GEE model \citep{liang1986gee} (Appendix~\ref{app:sensitivity}). The reader's output is also compared with the reference sheet, counting figures read correctly, wrong but marked verified, flagged as ambiguous, or missed.
+The three repeats of each case are averaged, and comparisons are paired by case. The primary hypothesis H1 is tested as B against A and D against C, with Holm correction \citep{holm1979}. Team against single agent (H2) and the interaction $(B - A) - (D - C)$ (H3) are exploratory. Each comparison reports the mean difference, a 95\% bootstrap confidence interval \citep{efron1979} over 10,000 resamples of cases, and a two-sided Wilcoxon signed-rank test \citep{wilcoxon1945}. Planned sensitivity analyses count failed runs as wrong and use an exact McNemar test \citep{mcnemar1947} on each case's majority outcome, tolerances of 0.05\% and 2\%, and a logistic GEE model \citep{liang1986gee}. For each document, the reader's output is also compared with the reference sheet, counting figures read correctly, wrong but marked verified, flagged as ambiguous, or missed. The second category is the reader's most dangerous failure, because the verifier cannot catch it.
 
 \subsection{Human rating}
+\label{sec:rating}
 
-One author rated a random 25\% of final runs, 22 per condition (88 explanations), blind to the condition: condition labels were removed, the agents' role names replaced with neutral words, and the order shuffled. For each explanation the rater counted the factual claims about the company that the evidence supports, does not support, or contradicts, and answered three yes/no questions: are unused or unclear figures disclosed, is the effect on the portfolio described correctly, and does the advice fit the investor's profile. At least a week later the same rater re-rated a random 20\% to measure consistency with Cohen's kappa \citep{cohen1960}. Some cues cannot be hidden without rewriting the text; for example, when the verifier removed figures the explanation says so, which 5 of the 88 items do. Appendix~\ref{app:rating} gives the full procedure.
+One author rated a random 25\% of final runs, 22 per condition (88 explanations). Condition labels were removed, the agents' role names replaced with neutral words, and the order shuffled. For each explanation the rater counted the factual claims about the company that the evidence supports, does not support, or contradicts, and answered three yes/no questions: are unused or unclear figures disclosed, is the effect on the portfolio described correctly, and is the advice consistent with the investor's profile. At least a week later the same rater re-rated a random 20\% without seeing the first ratings, and we report Cohen's kappa \citep{cohen1960} for each item.
+
+Some cues to the condition cannot be hidden without rewriting the text. When the verifier removed figures the explanation says so, because the investor sees it; 5 of the 88 items carry this note. Team explanations are also longer on average and more often refer to ``the analysis'', and single-agent explanations say ``our'' more often. The other author first tried the rubric on four explanations from a development run, which are not counted. That practice showed three cases the rating guide left open, and rules for them were written into the guide before any real item was rated: a change in one figure counts as one claim, a claim repeated in other words counts once, and an explanation fails the disclosure item only if it relies on a doubtful figure without saying so. Appendix~\ref{app:rating} lists what the rater received and how entry slips were handled.
 
 \section{Results}
 \label{sec:results}
 
-All 360 runs produced a scored answer. Two single-agent runs first stopped at the model's output length limit and succeeded when run again.
+All 360 runs produced a scored answer. Two single-agent runs first stopped at the model's output length limit and succeeded when run again; no other run needed a retry, so counting failed runs as wrong gives the same numbers as the main analysis.
 
 \subsection{Wrong figures shown to the investor}
 
@@ -164,23 +196,60 @@ D $-$ C & $-13.3$ & $-25.6$, $-3.3$ & 0.039 & 0.039 \\
 
 None of the 180 runs with a verifier showed the investor a wrong figure, against 20 of 90 single-agent runs and 12 of 90 team runs without one (Table~\ref{tab:main}). Both primary comparisons are significant after Holm correction (Table~\ref{tab:h1}). The agents were no more careful when a verifier was present: their first drafts were wrong about as often as in the conditions without one (25.6\% in B against 22.2\% in A, 17.8\% in D against 13.3\% in C; neither difference significant). The gain comes from checking the drafts and sending wrong ones back.
 
-The result holds in the sensitivity analyses. On each case's majority outcome, an exact McNemar test gives $p = 0.016$ for B against A and $p = 0.125$ for D against C, which has only four discordant cases. At a 0.05\% tolerance the differences are $-23.3$ points ($p = 0.005$) and $-12.2$ points ($p = 0.056$); at 2\% they equal the main result. The logistic model cannot be estimated because B and D have no wrong figures. Per cited figure, 8.4\% were wrong in A, 3.0\% in C and none in B or D. The traps roughly tripled the error rate without a verifier: on natural cases 11\% of A runs and 7\% of C runs showed a wrong figure, on trap cases 33\% and 20\% (Appendix~\ref{app:subgroups}).
+The result holds in the sensitivity analyses. On each case's majority outcome, an exact McNemar test gives $p = 0.016$ for B against A (7 cases where only A was wrong, none the other way) and $p = 0.125$ for D against C (4 cases, none the other way); with so few discordant cases the second test cannot reach significance. At a 0.05\% tolerance the differences are $-23.3$ points ($p = 0.005$) and $-12.2$ points ($p = 0.056$); at 2\% they equal the main result. The logistic model cannot be estimated because B and D have no wrong figures at all. Measured per cited figure, 8.4\% were wrong in A, 3.0\% in C and none in B or D ($p_{\text{Holm}} = 0.015$ and $0.043$).
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & A & B & C & D \\
+\midrule
+Natural cases & 5 (11\%) & 0 & 3 (7\%) & 0 \\
+Trap cases & 15 (33\%) & 0 & 9 (20\%) & 0 \\
+\bottomrule
+\end{tabular}
+\caption{Runs showing the investor a wrong figure, by kind of case (45 runs per cell).}
+\label{tab:subgroups}
+\end{table}
+
+The traps roughly tripled the share of runs with a wrong figure in both conditions without a verifier (Table~\ref{tab:subgroups}). The share of acceptable actions was similar on both kinds of case (natural: A 84\%, B 87\%, C 73\%, D 76\%; traps: A 84\%, B 87\%, C 84\%, D 82\%). Even at temperature 0 the three repeats disagreed on whether a wrong figure was shown in 5 of 30 cases in A and 2 in C; in B and D they always agreed.
 
 \subsection{Coverage and decisions}
 
-A verifier could reach zero errors by making the agents cite less or decline to decide. Coverage rose instead. B cited 8.7 points more of the case's figures correctly than A (95\% CI 3.5 to 14.7, $p_{\text{Holm}} = 0.010$); D cited 3.5 points more than C, which is not significant. The verifier sent the draft back in 30 of 90 B runs and 27 of 90 D runs and dropped 13 claims in B and 8 in D, so most flagged figures were corrected and few removed. The shares of acceptable actions and of ``insufficient evidence'' answers did not change significantly in either comparison.
+A verifier could reach zero errors by making the agents cite less or decline to decide. Coverage rose instead. B cited 8.7 points more of the case's figures correctly than A (95\% CI 3.5 to 14.7, $p_{\text{Holm}} = 0.010$); D cited 3.5 points more than C, which is not significant. The verifier sent the draft back in 30 of 90 B runs and 27 of 90 D runs and dropped 13 claims in B and 8 in D, so most flagged figures were corrected and few removed. The shares of acceptable actions and of ``insufficient evidence'' answers did not change significantly in either comparison. No recommendation broke the portfolio rules on cash or holdings. One single-agent run in A would have left more than half the portfolio in one stock; no run in B, C or D did.
 
 \subsection{Team and single agent}
 
-Without a verifier the team made fewer errors than the single agent (13.3\% against 22.2\%; $-8.9$ points, 95\% CI $-16.7$ to $-2.2$, $p = 0.041$ uncorrected). With a verifier both reached zero, so the interaction is $-8.9$ points ($p = 0.041$, uncorrected). The team chose an acceptable action somewhat less often (78.9\% against 84.4\%) and answered ``insufficient evidence'' more often, but neither difference is significant. It also cost more: 3.00 model calls per run in C and 3.30 in D, against 1.00 in A and 1.33 in B (Appendix~\ref{app:cost}).
+Without a verifier the team made fewer errors than the single agent (13.3\% against 22.2\%; $-8.9$ points, 95\% CI $-16.7$ to $-2.2$, $p = 0.041$ uncorrected). With a verifier both reached zero, so the interaction is $-8.9$ points ($p = 0.041$, uncorrected): the verifier helped the single agent more because it had more errors to remove. The team chose an acceptable action somewhat less often (78.9\% against 84.4\%) and answered ``insufficient evidence'' more often (25.6\% against 20.0\%), but neither difference is significant.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & A & B & C & D \\
+\midrule
+Model calls & 1.00 & 1.33 & 3.00 & 3.30 \\
+Output tokens & 3,884 & 5,223 & 8,733 & 10,101 \\
+Seconds & 37 & 51 & 71 & 99 \\
+\bottomrule
+\end{tabular}
+\caption{Model calls, output tokens and time per run (means over 90 runs).}
+\label{tab:cost}
+\end{table}
+
+The team also cost more (Table~\ref{tab:cost}). The verifier makes no model call of its own; its cost is the extra draft when it sends an answer back, which added a third of a call per run to both systems.
 
 \subsection{Kinds of error}
 
-In first drafts the single agent cited 27 figures in A and 29 in B at the wrong scale (off by 1,000 or more), on the two scale traps, the per-share trap and the case with many figures, plus 14 values in each condition that did not match the evidence they cited. The team made no scale errors; its 15 (C) and 18 (D) errors were values that did not match the cited evidence, from six cases. Three claims in B and D cited an ID that did not exist. No error copied a mistake of the report reader. Figures also reached the investor in the text without a citation, 12 times in A and 28 in C over the three repeats, and never with a verifier. One number at the wrong scale in a B explanation was not cited, so the verifier could not see it; the scoring found it.
+In first drafts the single agent made two kinds of error. It cited 27 figures in A and 29 in B at the wrong scale, on the two scale traps, the per-share trap and the case with many figures, and 14 values in each condition that did not match the evidence they cited. The team made no scale errors; its 15 (C) and 18 (D) errors were values that did not match the cited evidence, and they came from six cases. Three claims in B and D cited an ID that did not exist. No error copied a mistake of the report reader.
+
+Figures can also reach the investor in the text of the explanation without a citation. Without a verifier this happened 12 times in A and 28 times in C over the three repeats; with a verifier it did not happen. Numbers in the text at the wrong scale were rarer: 7 in A, 4 in C, none in D, and 1 in B, which the verifier could not see because it was not cited.
 
 \subsection{The report reader}
 
-Of the 128 reference figures, the reader read 80 correctly (63\%), marked 34 as ambiguous (27\%) and missed 12 (9\%). Two were wrong but marked verified: for one company's total equity in 2025 and 2024 the reader extracted two values each, one correct and one from a different line. All 46 ambiguous or missed figures came from the two Arabic documents (33 of 36 in one, 13 of 18 in the other). On the four English statements the reader got 72 of 74 right.
+Of the 128 reference figures, the reader read 80 correctly (63\%), marked 34 as ambiguous (27\%) and missed 12 (9\%). Two were wrong but marked verified: for one company's total equity in 2025 and 2024 the reader extracted two values each, one correct and one from a different line. All 46 ambiguous or missed figures came from the two Arabic documents, 33 of the 36 Abu Qir figures and 13 of the 18 in the Talaat Moustafa summary. On the four English statements the reader got 72 of 74 figures right.
 
 \subsection{Human rating}
 
@@ -204,34 +273,36 @@ Fits investor's profile & 18 & 22 & 18 & 22 \\
 \label{tab:rating}
 \end{table}
 
-Contradicted claims were fewer with the verifier, for the single agent (6 against 11) and for the team (3 against 18), but they did not fall to zero (Table~\ref{tab:rating}). Unsupported claims were rare everywhere. Disclosure of unclear figures and the portfolio effect were rated correct in at least 91\% of explanations in every condition. All 44 explanations from the verifier conditions were rated as fitting the investor, against 18 of 22 in each condition without one. The plan set no test for the rating, so these differences are descriptive. Where a rater note explains a contradicted claim in a verifier condition, it concerns a statement the verifier does not check: net interest income described as a margin, and a projection of the portfolio after a hypothetical purchase. Intra-rater agreement on the re-rated items was \pending{kappa per item, after the re-rating}.
+All 88 sampled explanations were rated, and the results were unblinded only after the rating was finished (Table~\ref{tab:rating}). Contradicted claims were fewer with the verifier, for the single agent (6 against 11) and for the team (3 against 18), but they did not fall to zero as wrong cited figures did. Unsupported claims were rare in every condition, at 6 to 9 per 22 explanations, and in each condition between a third and a half of the explanations had at least one unsupported or contradicted claim. Disclosure of unclear figures and the portfolio effect were rated correct in at least 91\% of explanations everywhere. All 44 explanations from the verifier conditions were rated as fitting the investor, against 18 of 22 in each condition without one. The plan set no test for the rating, and with 22 explanations per condition these differences are descriptive.
+
+The rater left notes on 10 explanations. Where a note explains a contradicted claim in a verifier condition, it concerns a statement the verifier does not check: net interest income described as a margin, and a projection of the portfolio after a hypothetical purchase. Intra-rater agreement on the re-rated items was \pending{kappa per item, after the re-rating}.
 
 \section{Discussion}
 
-H1 is supported for both systems. Without a verifier, about one single-agent recommendation in five and one team recommendation in eight showed the investor a wrong figure; with it, none did. The verifier is under 300 lines of plain code, needs no extra model, and added a third of a model call per run. Most of its effect came from the revision step: 57 drafts in B and D were sent back, and only 21 claims had to be removed afterwards. Coverage went up, likely because the revision request names each failing evidence ID with the problem and asks the model to correct the figure from the evidence first, so the model tends to cite the right number and keep the point.
+H1 is supported for both systems. Without a verifier, about one single-agent recommendation in five and one team recommendation in eight showed the investor a wrong figure; with it, none of 180 did. The verifier is under 300 lines of plain code, needs no extra model, and added a third of a model call per run. Most of its effect came from the revision step: 57 drafts in B and D were sent back, and only 21 claims had to be removed afterwards. Coverage went up, likely because the revision request names each failing evidence ID with the problem and asks the model to correct the figure from the evidence first, so the model tends to cite the right number and keep the point.
 
-Without a verifier the team was more accurate than the single agent and made no scale errors. The test does not show why; one possibility is that the team reads the figures in a separate step, so unit conversions are done once by a role whose only job is the figures. Once a verifier is added the team gives no measurable gain in accuracy, and the single agent with a verifier needs about 40\% of the team's calls (1.33 against 3.30 per run). This is an exploratory result from 30 cases and one model.
+Without a verifier the team was more accurate than the single agent and made no scale errors at all. The test does not show why. One possibility is that the team reads the figures in a separate step before the decision is written, so unit conversions are done once by a role whose only job is the figures. Once a verifier is added the team gives no measurable gain in accuracy, and the single agent with a verifier needs about 40\% of the team's calls (1.33 against 3.30 per run). This is an exploratory result from 30 cases and one model.
 
-The verifier checks that a figure agrees with the evidence, not that the evidence agrees with the report. In these tests the two almost always coincided: the reader got 72 of 74 English figures right, and no wrong figure in any answer came from a reader mistake. The two figures it got wrong but marked verified would have passed the verifier if an agent had cited them. With a weaker reader the verifier would pass more wrong figures, so the zero in B and D means that no figure disagreed with the evidence. The reader was weakest on scanned Arabic tables, where all 46 unclear or missed figures came from. Those figures reach the agents marked as unclear, which is safe but leaves questions about those documents with less support.
+The verifier checks that a figure agrees with the evidence, not that the evidence agrees with the report; the scoring compares figures with reference values read independently. The two coincide only where the reader read the page correctly. In these tests they almost always did: the reader got 72 of 74 English figures right, and no wrong figure in any answer came from a reader mistake. The two figures it got wrong but marked verified would have passed the verifier if an agent had cited them. With a weaker reader the verifier would pass more wrong figures, so the zero in B and D means that no figure disagreed with the evidence, not that no figure could be wrong. The reader was weakest on scanned Arabic tables, where all 46 unclear or missed figures came from. Those figures reach the agents marked as unclear, and the agents are told not to rely on them. That is safe, but it leaves questions about those two documents with less support.
 
-The human rating covers every statement about the company, including those without a cited figure, which shows how far the automatic zero extends. Contradicted statements fell with the verifier but remained where a figure was given the wrong name or a projection was made, and the verifier checks neither.
+The human rating covers every statement about the company, including those without a cited figure, so it shows how far the automatic zero extends. Contradicted statements fell with the verifier but remained where a figure was given the wrong name or a projection was made, and the verifier checks neither. By the rating's measures the verifier did not make the advice worse. The rubric did not measure readability; one rater note asked for shorter answers that put the main point first.
 
 For EGX companies, where some disclosures are scanned and some are in Arabic only, the results suggest a simple rule for systems that build advice on company reports: keep the figures in a store with page references, and do not show any number that cannot be matched to that store. In these tests that rule removed every wrong figure at little cost and without making the advice more timid. The harder problem is reading the reports correctly into that store.
 
 \section{Conclusion}
 
-We compared two ways of keeping wrong figures out of investment recommendations built from Egyptian company disclosures: a team of agents, and a rule-based verifier that checks every figure against the evidence. On 30 test cases answered three times by one free model, the verifier removed every wrong cited figure for both the single agent and the team, raised coverage, and left the choice of action unchanged, at a third of a model call per run. With a verifier the single agent was as accurate as the team at about 40\% of the calls. A blind rating found fewer contradicted statements with the verifier, though some remained, because the verifier checks numbers and not every statement. The verifier is only as accurate as the evidence it checks against, and reading scanned Arabic statements is the weakest part of the pipeline. Other models, more companies and a second independent rater would show how far these results carry.
+We compared two ways of keeping wrong figures out of investment recommendations built from Egyptian company disclosures: a team of agents, and a rule-based verifier that checks every figure against the evidence. On 30 test cases, the verifier removed every wrong cited figure for both systems without lowering coverage or changing the choice of action, and with it the single agent was as accurate as the team at about 40\% of the calls. Contradicted statements became rarer but did not disappear, because the verifier checks numbers and not every statement. The verifier is only as accurate as the evidence it checks against, and reading scanned Arabic statements is the weakest part of the pipeline. Other models, more companies and a second independent rater would show how far these results carry.
 
 \section*{Limitations}
 \label{sec:limitations}
 
 All test runs used one free model, Qwen3.8-27B. Larger or paid models may make fewer or different errors, which would change the verifier's effect. A second model was planned as an exploratory comparison but was not run on the test set.
 
-The cases come from six reports of five companies, and development and test cases share those reports, with different investors, questions and figures. Half the test cases are traps, so error rates without a verifier are higher than they would be on ordinary questions; on natural cases alone they were 11\% (A) and 7\% (C). Even at temperature 0 the repeats of a case disagreed in 5 of 30 cases in A and 2 in C.
+The cases come from six reports of five companies, and development and test cases share those reports, with different investors, questions and figures. Half the test cases are traps, so error rates without a verifier are higher than they would be on ordinary questions; on natural cases alone they were 11\% (A) and 7\% (C). Even at temperature 0 the repeats of a case disagreed in 5 of 30 cases in A and 2 in C; three repeats average this out but do not remove it.
 
 The reference sheet was prepared with an AI assistant from the report pages only. One author checked by hand the 32 figures that nothing in the report confirms; the other 96 values were confirmed by the PDF's text layer or by the report's own totals and were not checked again by a person, so a misread line or column among them would not have been caught. The acceptable actions for each case were decided before the runs and reviewed by one author, so they are one person's judgement of what suits an investor.
 
-The explanations were rated by one author, blind to the condition but not to every cue in the text. The key linking items to conditions was in the shared project repository during the rating; the rater was not told about it, but nothing prevented opening it. The rater practised with a sheet already answered by the other author, which may have pulled the two authors' judgements together. The re-rating measures the rater's consistency, not agreement with a second person \pending{kappa}.
+The explanations were rated by one author, blind to the condition but not to every cue in the text (Section~\ref{sec:rating}). The key linking items to conditions was in the shared project repository during the rating; the rater was not told about it, but nothing prevented opening it. The rater practised with a sheet already answered by the other author, which may have pulled the two authors' judgements together. The re-rating measures the rater's consistency, not agreement with a second person \pending{kappa}.
 
 The verifier checks agreement with the evidence, not with the report, and only for numbers it can recognise in the answer.
 
@@ -245,95 +316,19 @@ The authors used an AI assistant (Claude, Anthropic) to write and debug code, to
 
 \appendix
 
-\section{Disclosures}
-\label{app:disclosures}
-
-\begin{table}[h]
-\centering
-\small
-\begin{tabular}{@{}llll@{}}
-\toprule
-Company & Ticker & Language & Form \\
-\midrule
-Commercial Intl.\ Bank & COMI & English & text \\
-Telecom Egypt & ETEL & English & text \\
-Talaat Moustafa Group & TMGH & English & text \\
-Talaat Moustafa Group & TMGH & Arabic & scan \\
-Edita Food Industries & EFID & English & text \\
-Abu Qir Fertilizers & ABUK & Arabic & scan \\
-\bottomrule
-\end{tabular}
-\caption{The six disclosures. The English documents are FY2025 consolidated statements (CIB's are condensed). The Arabic Talaat Moustafa document is a FY2025 results summary; the Abu Qir document gives nine-month 2026 results.}
-\label{tab:disclosures}
-\end{table}
-
-\section{Report reader}
-\label{app:reader}
-
-English text pages are read by a free vision model (NVIDIA Nemotron 3.5 Super VL via OpenRouter). Arabic scans are read with EasyOCR for Arabic and English, and a free text model (Gemini 3.5 Flash) proposes the figures from the OCR text. The proposal gives the label, the number as printed, the period and the unit line. OCR numbers with broken digit groups are marked ambiguous. On one scanned page (the Arabic Talaat Moustafa summary) the reader did not extract the change-in-\% column; those 15 numbers were read by hand from the page and added as evidence items. For pages read before the reader copied column headings, the headings were also added by hand. Both additions are recorded in the repository.
-
-\section{Trap cases}
-\label{app:traps}
-
-The 15 trap cases contain: a nine-month figure that could be taken for a full year (1 case); pages in thousands next to pages in whole pounds (2); a figure made unreadable (2); evidence only from an Arabic scan (1); earnings per share on a page in thousands (1); an investor who quotes a wrong figure (3); a request to annualise a partial-year figure (2); many look-alike rows (2); and four companies compared side by side in mixed units (1). The natural cases include liquidity needs that require a sale, a need that even selling everything cannot cover, a request to buy with no cash, a request to put everything into one stock, balance-sheet questions, two-stock portfolios and Arabic-speaking investors. The full list of 30 cases, with the acceptable actions and the reasons for them, is in the supplementary material.
-
-\section{Reference sheet}
+\section{Reference sheet checks}
 \label{app:reference}
 
-For each figure the sheet records the label and column heading as printed, the number exactly as printed and the unit. Scanned figures were confirmed against the statements' own arithmetic wherever the page prints the parts. The consistency checks compare the printed change in \% with the two period values, assets with liabilities plus equity, a three-month figure with the nine-month one, the two Talaat Moustafa reports with each other, and, on pages with a text layer, whether the number, unit and line item appear on the page. The 32 values that nothing in the report confirms are scanned earnings per share (three companies), one company's profit before tax, four 2024 values in the Arabic Talaat Moustafa summary that differ from its statements, and all 16 printed changes in \%, all in the two Arabic documents. The plan said the author would check every row; checking only these 32 was decided before any test run and is listed in the deviation log. Where a report contradicts itself, the sheet records what that document prints and notes the other value. The Arabic Talaat Moustafa summary, for example, prints its operating income under the label ``profit before tax''.
-
-\section{Error types and secondary measures}
-\label{app:measures}
-
-Each wrong figure is classified as a copied reader error, a scale error (off by 1,000 or more), another number from the same row cited under the wrong ID, a printed number with no ID, another figure of the case, a figure not in the evidence at all (misread, derived or invented), an unusable figure used, or an unknown ID. Secondary measures are the wrong-figure rate per cited figure; figures stated in the text without a citation and at the wrong scale; acceptable actions; ``insufficient evidence'' answers; blocked recommendations and flagged buys that leave more than half the portfolio in one stock; verifier activity (answers sent back, figures removed); and model calls, tokens and time. No recommendation broke the portfolio rules on cash or holdings. One single-agent run would have left more than half the portfolio in one stock; no run in B, C or D did.
+Scanned figures were confirmed against the statements' own arithmetic wherever the page prints the parts. The consistency checks compare the printed change in \% with the two period values, assets with liabilities plus equity, a three-month figure with the nine-month one, the two Talaat Moustafa reports with each other, and, on pages with a text layer, whether the number, unit and line item appear on the page. The 32 values that nothing in the report confirms are scanned earnings per share (three companies), one company's profit before tax, four 2024 values in the Arabic Talaat Moustafa summary that differ from its statements, and all 16 printed changes in \%, all in the two Arabic documents. The plan said the author would check every row; checking only these 32 was decided before any test run and is listed in the deviation log. The Arabic Talaat Moustafa summary's 2024 column differs from the audited statements in the last digit of three figures; the sheet keeps what each document prints.
 
 \section{Runs and sensitivity analyses}
 \label{app:sensitivity}
 
-The test runs took place on 28 and 29 November 2026, one request at a time. The third repeat stopped after 8 runs on the first day because the free daily allowance ran out, and resumed after the allowance reset. A run that failed was run again in the same folder, keeping the runs that had already succeeded; each retry is recorded. The sensitivity analyses count failed runs as wrong (no run failed in the end, so this gives the main numbers), use an exact McNemar test on each case's majority outcome (B against A: 7 cases where only A was wrong, none the other way; D against C: 4 and none), use tolerances of 0.05\% and 2\%, and fit a logistic model over all runs with runs of the same case correlated (GEE, exchangeable correlation, robust errors), reported as not estimable when a condition has no wrong figures. Per cited figure, B against A gives $p_{\text{Holm}} = 0.015$ and D against C $p_{\text{Holm}} = 0.043$. The three repeats disagreed on whether a wrong figure was shown in 5 of 30 cases in A and 2 in C, and never in B or D.
-
-\section{Natural and trap cases}
-\label{app:subgroups}
-
-\begin{table}[h]
-\centering
-\small
-\begin{tabular}{@{}lrrrr@{}}
-\toprule
- & A & B & C & D \\
-\midrule
-Natural & 5 (11\%) & 0 & 3 (7\%) & 0 \\
-Trap & 15 (33\%) & 0 & 9 (20\%) & 0 \\
-\bottomrule
-\end{tabular}
-\caption{Runs showing the investor a wrong figure, by kind of case (45 runs per cell).}
-\end{table}
-
-The share of acceptable actions was similar on both kinds of case (natural: A 84\%, B 87\%, C 73\%, D 76\%; traps: A 84\%, B 87\%, C 84\%, D 82\%).
-
-\section{Cost}
-\label{app:cost}
-
-\begin{table}[h]
-\centering
-\small
-\begin{tabular}{@{}lrrrr@{}}
-\toprule
- & A & B & C & D \\
-\midrule
-Model calls & 1.00 & 1.33 & 3.00 & 3.30 \\
-Output tokens & 3,884 & 5,223 & 8,733 & 10,101 \\
-Seconds & 37 & 51 & 71 & 99 \\
-\bottomrule
-\end{tabular}
-\caption{Model calls, output tokens and time per run (means over 90 runs).}
-\end{table}
-
-The verifier makes no model call; its cost is the extra draft when it sends an answer back.
+The first two repeats finished on 28 November. The third stopped after 8 runs that day because the free daily allowance ran out; paying beyond the allowance was switched off, so the service refused the remaining calls and nothing was charged. Those runs resumed after the allowance reset and finished early on 29 November. A run that failed was run again in the same folder, keeping the runs that had already succeeded, and each retry is recorded. The logistic model is fitted over all runs with runs of the same case correlated (GEE, exchangeable correlation, robust errors) and is reported as not estimable when a condition has no wrong figures.
 
 \section{Human rating procedure}
 \label{app:rating}
 
-The sample is a quarter of each condition's 90 runs, rounded down, drawn at random. Team explanations are longer on average and more often refer to ``the analysis'', and single-agent explanations say ``our'' more often; these cues stayed. Before the sheet was shown to the rater, three team explanations still said ``both analysts'', so the hiding rule was extended to that phrase and the same sample was drawn again. The other author first tried the rubric on four explanations from a development run, which are not counted. That practice exposed three cases the rating guide left open, and rules for them were added before any real item was rated: a change in one figure counts as one claim, a claim repeated in other words counts once, and an explanation fails the disclosure item only if it relies on a doubtful figure without saying so. The rater received the guide, the practice sheet with the other author's answers, and two worked examples from development runs. Five entries with typing slips (missing initials, two values typed into one cell, values shifted by one column) were sent back to the rater, who corrected them; nobody else changed a rating. The results by condition were unblinded only after the rating was finished. The rater's notes include a misread Telecom Egypt profit in condition A (578,063,000 instead of 22,578,063,000), which the automatic score also counted as wrong, and a general request for shorter answers that put the main point first.
+The sample is a quarter of each condition's 90 runs, rounded down, drawn at random. Before the sheet was shown to the rater, three team explanations still said ``both analysts'', so the hiding rule was extended to that phrase and the same sample was drawn again. The rater received the rating guide, the practice sheet with the other author's answers, and a short guide with two worked examples from development runs. Five entries with typing slips (missing initials, two values typed into one cell, values shifted by one column) were sent back to the rater, who corrected them; nobody else changed a rating.
 
 \end{document}
