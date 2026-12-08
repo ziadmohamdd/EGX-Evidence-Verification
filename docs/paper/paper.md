@@ -1,6 +1,10 @@
 # Evaluating Evidence Verification in Multi-Agent Investment Recommendations Using Arabic and English Egyptian Financial Disclosures
 
-**[Authors and affiliations]**
+Ziad Mohamed and Ahmed Mohamed
+
+Egypt-Japan University of Science and Technology (E-JUST), Alexandria, Egypt
+
+ziad.320230025@ejust.edu.eg, ahmed.320230062@ejust.edu.eg
 
 ## Abstract
 
@@ -468,7 +472,7 @@ The verifier can only be as accurate as the evidence it checks against, and the 
 
 ## Code and data availability
 
-The code, prompts, cases, reference figures, run outputs and rating sheet are in the project repository **[link]**. The test runs used the version tagged `freeze-v1`. The company reports themselves are not redistributed; the repository lists each file's source and fingerprint.
+The code, prompts, cases, reference figures, run outputs and rating sheet are in the project repository, https://github.com/ziadmohamdd/EGX-Evidence-Verification. The test runs used the version tagged `freeze-v1`. The company reports themselves are not redistributed; the repository lists each file's source and fingerprint.
 
 ## References
 
