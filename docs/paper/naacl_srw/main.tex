@@ -223,6 +223,7 @@ For EGX companies, where some disclosures are scanned and some are in Arabic onl
 We compared two ways of keeping wrong figures out of investment recommendations built from Egyptian company disclosures: a team of agents, and a rule-based verifier that checks every figure against the evidence. On 30 test cases answered three times by one free model, the verifier removed every wrong cited figure for both the single agent and the team, raised coverage, and left the choice of action unchanged, at a third of a model call per run. With a verifier the single agent was as accurate as the team at about 40\% of the calls. A blind rating found fewer contradicted statements with the verifier, though some remained, because the verifier checks numbers and not every statement. The verifier is only as accurate as the evidence it checks against, and reading scanned Arabic statements is the weakest part of the pipeline. Other models, more companies and a second independent rater would show how far these results carry.
 
 \section*{Limitations}
+\label{sec:limitations}
 
 All test runs used one free model, Qwen3.8-27B. Larger or paid models may make fewer or different errors, which would change the verifier's effect. A second model was planned as an exploratory comparison but was not run on the test set.
 
