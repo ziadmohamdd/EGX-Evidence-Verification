@@ -2,6 +2,15 @@
 
 A short, practical version of [`rating_guide.md`](rating_guide.md), with worked examples. If the two ever disagree, `rating_guide.md` is the official one.
 
+## Re-rating (from 13 December 2026)
+
+The second round checks that the rating is consistent. Rate the 18 rows in `data/rating/rating_recheck.xlsx` (full path: `C:\Users\Asus\Desktop\Multiagent trading\data\rating\rating_recheck.xlsx`).
+
+- Use the same rules and the same blue columns as the first round, and write `AM` in `rated_by`.
+- Do not open your first sheet (`data/rating/rating_sheet.xlsx`), the results in `docs/results/`, or the paper's results while you re-rate. Rate each row fresh, as if you had never seen it.
+- The rows are in a new order. Some item IDs also appear in the practice sheet, but they are different explanations; rate what is in the row.
+- When you finish, save, close Excel, push the file, and tell Ziad.
+
 ## The files
 
 | What | Where | Notes |
