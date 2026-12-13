@@ -15,9 +15,6 @@
 \usepackage{booktabs}
 \usepackage{amsmath}
 
-% Gaps that are filled in later. Remove before submitting.
-\newcommand{\pending}[1]{\textbf{[#1]}}
-
 \title{Evaluating Evidence Verification in Multi-Agent Investment Recommendations Using Arabic and English Egyptian Financial Disclosures}
 
 \author{Ziad Mohamed \and Ahmed Mohamed \\
@@ -53,7 +50,7 @@ We do not claim that the recommendations are profitable or suitable for any part
 
 \section{Related Work}
 
-\paragraph{Agents for finance.} TradingAgents \citep{xiao2025tradingagents} organises a trading decision as a firm would, with analyst agents, a debate between bullish and bearish researchers, a trader and a risk team. FinRobot \citep{yang2024finrobot} is an open-source platform for financial agents with orchestration and document analysis. Both show that splitting financial work between roles is feasible. The open-source TradingAgents code draws on US data sources and does not read company PDFs. Our team is smaller, and we use it to ask a narrower question: whether splitting the work makes the figures in a recommendation more accurate, and whether that still matters once every figure is checked.
+\paragraph{Agents for finance.} TradingAgents \citep{xiao2025tradingagents} organises a trading decision as a firm would, with analyst agents, a debate between bullish and bearish researchers, a trader and a risk team. FinRobot \citep{yang2024finrobot} is an open-source platform for financial agents with orchestration and document analysis. The open-source TradingAgents code draws on US data sources and does not read company PDFs. Our team is smaller, and we use it to ask a narrower question: whether splitting the work makes the figures in a recommendation more accurate, and whether that still matters once every figure is checked.
 
 \paragraph{Numbers in financial reports.} FinQA \citep{chen-etal-2021-finqa} and TAT-QA \citep{zhu-etal-2021-tat} require arithmetic over tables and text from financial reports, and TAT-QA annotates the scale of each answer. TAT-DQA \citep{zhu2022tatdqa} extends this to PDF pages with text or OCR coordinates. FinanceBench \citep{islam2023financebench} asks open-book questions over 361 filings of 40 US companies, and every model it tested showed weaknesses such as hallucination. These datasets are in English and mostly give the model pre-extracted context. Our cases start from the published disclosures, including scanned Arabic pages, and we measure wrong figures in a recommendation. The scale errors TAT-QA annotates are among the main errors we see.
 
@@ -149,7 +146,7 @@ The three repeats of each case are averaged, and comparisons are paired by case.
 \subsection{Human rating}
 \label{sec:rating}
 
-One author rated a random 25\% of final runs, 22 per condition (88 explanations). Condition labels were removed, the agents' role names replaced with neutral words, and the order shuffled. For each explanation the rater counted the factual claims about the company that the evidence supports, does not support, or contradicts, and answered three yes/no questions: are unused or unclear figures disclosed, is the effect on the portfolio described correctly, and is the advice consistent with the investor's profile. At least a week later the same rater re-rated a random 20\% without seeing the first ratings, and we report Cohen's kappa \citep{cohen1960} for each item.
+One author rated a random 25\% of final runs, 22 per condition (88 explanations). Condition labels were removed, the agents' role names replaced with neutral words, and the order shuffled. For each explanation the rater counted the factual claims about the company that the evidence supports, does not support, or contradicts, and answered three yes/no questions: are unused or unclear figures disclosed, is the effect on the portfolio described correctly, and is the advice consistent with the investor's profile. At least a week later the same rater re-rated a random 20\% without seeing the first ratings, and we report Cohen's kappa \citep{cohen1960} for each yes/no item and exact agreement for the claim counts.
 
 Some cues to the condition cannot be hidden without rewriting the text. When the verifier removed figures the explanation says so, because the investor sees it; 5 of the 88 items carry this note. Team explanations are also longer on average and more often refer to ``the analysis'', and single-agent explanations say ``our'' more often. The other author first tried the rubric on four explanations from a development run, which are not counted. That practice showed three cases the rating guide left open, and rules for them were written into the guide before any real item was rated: a change in one figure counts as one claim, a claim repeated in other words counts once, and an explanation fails the disclosure item only if it relies on a doubtful figure without saying so. Appendix~\ref{app:rating} lists what the rater received and how entry slips were handled.
 
@@ -213,7 +210,7 @@ Trap cases & 15 (33\%) & 0 & 9 (20\%) & 0 \\
 \label{tab:subgroups}
 \end{table}
 
-The traps roughly tripled the share of runs with a wrong figure in both conditions without a verifier (Table~\ref{tab:subgroups}). The share of acceptable actions was similar on both kinds of case (natural: A 84\%, B 87\%, C 73\%, D 76\%; traps: A 84\%, B 87\%, C 84\%, D 82\%). Even at temperature 0 the three repeats disagreed on whether a wrong figure was shown in 5 of 30 cases in A and 2 in C; in B and D they always agreed.
+The traps roughly tripled the share of runs with a wrong figure in both conditions without a verifier (Table~\ref{tab:subgroups}). The share of acceptable actions was similar on both kinds of case (natural: A 84\%, B 87\%, C 73\%, D 76\%; traps: A 84\%, B 87\%, C 84\%, D 82\%).
 
 \subsection{Coverage and decisions}
 
@@ -243,7 +240,7 @@ The team also cost more (Table~\ref{tab:cost}). The verifier makes no model call
 
 \subsection{Kinds of error}
 
-In first drafts the single agent made two kinds of error. It cited 27 figures in A and 29 in B at the wrong scale, on the two scale traps, the per-share trap and the case with many figures, and 14 values in each condition that did not match the evidence they cited. The team made no scale errors; its 15 (C) and 18 (D) errors were values that did not match the cited evidence, and they came from six cases. Three claims in B and D cited an ID that did not exist. No error copied a mistake of the report reader.
+In first drafts the single agent made two kinds of error. It cited 27 figures in A and 29 in B at the wrong scale, on the two scale traps, the per-share trap and the case with many figures, and 14 values in each condition that did not match the evidence they cited. The team made no scale errors; its 15 (C) and 18 (D) errors were values that did not match the cited evidence, and they came from six cases. Three claims in B and D cited an ID that did not exist.
 
 Figures can also reach the investor in the text of the explanation without a citation. Without a verifier this happened 12 times in A and 28 times in C over the three repeats; with a verifier it did not happen. Numbers in the text at the wrong scale were rarer: 7 in A, 4 in C, none in D, and 1 in B, which the verifier could not see because it was not cited.
 
@@ -275,7 +272,7 @@ Fits investor's profile & 18 & 22 & 18 & 22 \\
 
 All 88 sampled explanations were rated, and the results were unblinded only after the rating was finished (Table~\ref{tab:rating}). Contradicted claims were fewer with the verifier, for the single agent (6 against 11) and for the team (3 against 18), but they did not fall to zero as wrong cited figures did. Unsupported claims were rare in every condition, at 6 to 9 per 22 explanations, and in each condition between a third and a half of the explanations had at least one unsupported or contradicted claim. Disclosure of unclear figures and the portfolio effect were rated correct in at least 91\% of explanations everywhere. All 44 explanations from the verifier conditions were rated as fitting the investor, against 18 of 22 in each condition without one. The plan set no test for the rating, and with 22 explanations per condition these differences are descriptive.
 
-The rater left notes on 10 explanations. Where a note explains a contradicted claim in a verifier condition, it concerns a statement the verifier does not check: net interest income described as a margin, and a projection of the portfolio after a hypothetical purchase. Intra-rater agreement on the re-rated items was \pending{kappa per item, after the re-rating}.
+The rater left notes on 10 explanations. Where a note explains a contradicted claim in a verifier condition, it concerns a statement the verifier does not check: net interest income described as a margin, and a projection of the portfolio after a hypothetical purchase. The rater re-rated 18 of the explanations at least seven days after the first round, without seeing the first answers. Cohen's kappa was 0.82 for disclosure of unclear figures (17 of 18 answers the same) and 0.44 for fit to the investor's profile (16 of 18 the same; with only two ``no'' answers in the first round, kappa stays low even at this agreement). Every portfolio answer was ``yes'' in both rounds, so kappa is not defined for that item. Claim counts matched exactly in 14 (supported), 12 (unsupported) and 14 (contradicted) of the 18 explanations. Whether an explanation had any unsupported or contradicted claim agreed in 14 of 18 (kappa 0.57); in all four changes the second round found a problem the first had not.
 
 \section{Discussion}
 
@@ -285,7 +282,7 @@ Without a verifier the team was more accurate than the single agent and made no 
 
 The verifier checks that a figure agrees with the evidence, not that the evidence agrees with the report; the scoring compares figures with reference values read independently. The two coincide only where the reader read the page correctly. In these tests they almost always did: the reader got 72 of 74 English figures right, and no wrong figure in any answer came from a reader mistake. The two figures it got wrong but marked verified would have passed the verifier if an agent had cited them. With a weaker reader the verifier would pass more wrong figures, so the zero in B and D means that no figure disagreed with the evidence, not that no figure could be wrong. The reader was weakest on scanned Arabic tables, where all 46 unclear or missed figures came from. Those figures reach the agents marked as unclear, and the agents are told not to rely on them. That is safe, but it leaves questions about those two documents with less support.
 
-The human rating covers every statement about the company, including those without a cited figure, so it shows how far the automatic zero extends. Contradicted statements fell with the verifier but remained where a figure was given the wrong name or a projection was made, and the verifier checks neither. By the rating's measures the verifier did not make the advice worse. The rubric did not measure readability; one rater note asked for shorter answers that put the main point first.
+The human rating covers every statement about the company, including those without a cited figure, so it shows how far the automatic zero extends. Contradicted statements fell with the verifier but remained where a figure was given the wrong name or a projection was made, and the verifier checks neither. By the rating's measures the verifier did not make the advice worse.
 
 For EGX companies, where some disclosures are scanned and some are in Arabic only, the results suggest a simple rule for systems that build advice on company reports: keep the figures in a store with page references, and do not show any number that cannot be matched to that store. In these tests that rule removed every wrong figure at little cost and without making the advice more timid. The harder problem is reading the reports correctly into that store.
 
@@ -302,7 +299,7 @@ The cases come from six reports of five companies, and development and test case
 
 The reference sheet was prepared with an AI assistant from the report pages only. One author checked by hand the 32 figures that nothing in the report confirms; the other 96 values were confirmed by the PDF's text layer or by the report's own totals and were not checked again by a person, so a misread line or column among them would not have been caught. The acceptable actions for each case were decided before the runs and reviewed by one author, so they are one person's judgement of what suits an investor.
 
-The explanations were rated by one author, blind to the condition but not to every cue in the text (Section~\ref{sec:rating}). The key linking items to conditions was in the shared project repository during the rating; the rater was not told about it, but nothing prevented opening it. The rater practised with a sheet already answered by the other author, which may have pulled the two authors' judgements together. The re-rating measures the rater's consistency, not agreement with a second person \pending{kappa}.
+The explanations were rated by one author, blind to the condition but not to every cue in the text (Section~\ref{sec:rating}). The key linking items to conditions was in the shared project repository during the rating; the rater was not told about it, but nothing prevented opening it. The rater practised with a sheet already answered by the other author, which may have pulled the two authors' judgements together. The re-rating measures the rater's consistency, not agreement with a second person. It covers only 18 explanations, so each kappa is uncertain, and the second round found an unsupported or contradicted claim in four explanations the first round had counted as clean, which suggests the first-round counts of such claims may be low.
 
 The verifier checks agreement with the evidence, not with the report, and only for numbers it can recognise in the answer.
 

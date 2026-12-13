@@ -295,7 +295,7 @@ One author (A.M.) rated a random 25% of final runs, with equal numbers per condi
   - yes/no: are unused or unclear figures disclosed?
   - yes/no: is the effect on the portfolio described correctly?
   - yes/no: is the advice consistent with the investor's profile?
-- **Consistency:** at least a week later, the same rater re-rates a random 20% without seeing the first ratings. Cohen's kappa (Cohen, 1960) is reported for each item.
+- **Consistency:** at least a week later, the same rater re-rates a random 20% without seeing the first ratings. Cohen's kappa (Cohen, 1960) is reported for each yes/no item, and exact agreement for the claim counts.
 
 Some cues to the condition can't be hidden without rewriting the text. When the verifier removed figures, the explanation says so, because the investor sees it; 5 of the 88 rated items carry this note. Team explanations are also longer on average and more often refer to "the analysis", and single-agent explanations say "our" more often. Before the sheet was shown to the rater, three team explanations still said "both analysts"; the hiding rule was extended to cover that phrase and the same sample was drawn again. The rubric was first tried by the other author (Z.M.) on 4 explanations from a development run, which are not counted. That practice showed three cases the guide left open, and rules for them were written into the guide before any real item was rated: a change in one figure counts as one claim, a claim repeated in other words counts once, and an explanation fails the disclosure item only if it relies on a doubtful figure without saying so. The rater received the guide, the practice sheet with Z.M.'s answers and a short guide with two worked examples from development runs. The key that links each item to its condition stayed in the project's shared repository; the rater's instructions did not mention it. Five entries with typing slips (missing initials, two values typed into one cell, values shifted by one column) were sent back to the rater, who corrected them; nobody else changed a rating.
 
@@ -412,7 +412,7 @@ Contradicted claims were fewer with the verifier than without it, for the single
 
 The rater left notes on 10 explanations. Where a note explains a contradicted claim in a verifier condition, it concerns a statement the verifier does not check: a figure given the wrong name (net interest income described as a margin) and a projection of the portfolio after a hypothetical purchase. One note in condition A describes a misread Telecom Egypt profit (578,063,000 instead of 22,578,063,000), which the automatic score also counted as wrong.
 
-**[after re-rating, not before 13 December 2026]** Intra-rater agreement (Cohen's kappa per item) from the re-rating of about 18 explanations.
+The rater re-rated 18 of the explanations at least seven days after the first round, without seeing the first answers. Cohen's kappa was 0.82 for disclosure of unclear figures (17 of 18 answers the same) and 0.44 for fit to the investor's profile (16 of 18 the same; with only two "no" answers in the first round, kappa stays low even at this agreement). Every portfolio answer was "yes" in both rounds, so kappa is not defined for that item. Claim counts matched exactly in 14 (supported), 12 (unsupported) and 14 (contradicted) of the 18 explanations, and unsupported and contradicted counts were never more than one apart. Whether an explanation had any unsupported or contradicted claim agreed in 14 of 18 (kappa 0.57); in all four changes the second round found a problem the first had not.
 
 ## 5 Discussion
 
@@ -460,7 +460,7 @@ The reference sheet was prepared with an AI assistant from the report pages only
 
 Which actions count as acceptable for each case was decided before the runs and reviewed by one author (Z.M.), but it is one person's judgement of what suits an investor.
 
-The explanations were rated by one author, blind to the condition but not to every cue in the text (Section 3.9). The key linking items to conditions was in the shared repository during the rating; the rater was not told about it, but nothing prevented opening it. The rater practised with a sheet already answered by the other author, which may have pulled the two authors' judgements together. The re-rating a week later measures the rater's consistency, not agreement with a second person **[after re-rating: kappa]**.
+The explanations were rated by one author, blind to the condition but not to every cue in the text (Section 3.9). The key linking items to conditions was in the shared repository during the rating; the rater was not told about it, but nothing prevented opening it. The rater practised with a sheet already answered by the other author, which may have pulled the two authors' judgements together. The re-rating measures the rater's consistency, not agreement with a second person. It covers only 18 explanations, so each kappa is uncertain, and the second round found an unsupported or contradicted claim in four explanations the first round had counted as clean, which suggests the first-round counts of such claims may be low.
 
 It checks agreement with the evidence, not truth, and only for numbers it can recognise in the answer (see above).
 
