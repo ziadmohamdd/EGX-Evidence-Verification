@@ -1,4 +1,4 @@
-# Evaluating Evidence Verification in Multi-Agent Investment Recommendations Using Arabic and English Egyptian Financial Disclosures
+# Checking Every Figure: Evidence Verification for LLM Investment Recommendations on Arabic and English Disclosures
 
 Ziad Mohamed and Ahmed Mohamed
 
