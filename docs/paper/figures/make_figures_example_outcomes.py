@@ -22,8 +22,13 @@ GREY, INK, WHITE = "#EFEFEF", "#1a1a1a", "#ffffff"
 FONT = "font-family=\"Times New Roman, Times, serif\""
 
 
+HATCH = ('<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+         f'<rect width="7" height="7" fill="{LIGHT_ORANGE}"/><line x1="0" y1="0" x2="0" y2="7" stroke="{DARK_ORANGE}" stroke-width="1.6"/>'
+         '</pattern></defs>')
+
+
 def svg(w, h, body):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" {FONT}>'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" {FONT}>' + HATCH +
             f'<rect width="{w}" height="{h}" fill="#ffffff"/>' + "".join(body) + "</svg>")
 
 
@@ -63,7 +68,7 @@ def example():
     y = card(y, "First draft", ["cites it as CIB net profit = 82,258,815"], DARK_ORANGE, INK, "bad")
     y = down(y)
     y = card(y, "Verifier", ["stated 8.23e7, evidence 8.23e10: looks like a", "scale error by 1,000; draft sent back once"],
-             LIGHT_ORANGE, INK)
+             LIGHT_TEAL, INK)
     y = down(y)
     y = card(y, "Revised answer", ["cites CIB net profit = 82,258,815,000", "action unchanged: buy 117 CIB shares"],
              DARK_TEAL, WHITE, "ok")
@@ -88,7 +93,7 @@ def outcome_counts():
 def outcomes():
     cnt = outcome_counts()
     cats = [("shown", DARK_ORANGE, INK, "Wrong figure shown"),
-            ("removed", LIGHT_ORANGE, INK, "Wrong in draft, figure removed"),
+            ("removed", "url(#hatch)", INK, "Wrong in draft, figure removed"),
             ("fixed", LIGHT_TEAL, INK, "Wrong in draft, corrected"),
             ("clean", DARK_TEAL, WHITE, "No wrong figure in draft")]
     names = {"A": "A single", "B": "B single + verifier", "C": "C team", "D": "D team + verifier"}
