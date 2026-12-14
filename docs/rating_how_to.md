@@ -17,7 +17,7 @@ A second person rates the same 18 explanations as the re-rating, so the paper ca
 
 - Read "The blue columns", "Counting rules" and both worked examples first. Count each from-to change, each % and each P/E as its own fact.
 - Use the same rules and blue columns as A.M., and write `ZM` in `rated_by`.
-- Do not open `rating_sheet.xlsx`, `rating_recheck.xlsx`, `rating_key.json`, the files in `docs/results/`, or the run folders while you rate, and do not discuss items with Ahmed until you have finished.
+- Do not open `rating_sheet.xlsx`, `rating_recheck.xlsx`, `rating_key.json`, the files in `docs/results/`, or the run folders while you rate, and do not discuss items with A.M. until you have finished.
 - Rate what is in each row and use only its case's evidence tab.
 - When you finish, save, close Excel and push the file. The agreement is then computed with `python -m egx_guide.rating agreement --first data/rating/rating_sheet.xlsx --second data/rating/rating_second_rater.xlsx`.
 
