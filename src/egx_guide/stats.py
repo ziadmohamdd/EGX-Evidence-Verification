@@ -5,7 +5,8 @@ reference answers, then the repeats of a case under a condition are averaged, gi
 value per case and condition. Conditions are compared **paired by case**:
 
 - primary (H1): B vs A and D vs C, Holm-corrected;
-- exploratory: C vs A and D vs B (H2), and the interaction (B - A) - (D - C) (H3).
+- exploratory: C vs A and D vs B (H2), and the interaction (B - A) - (D - C) (H3);
+- added after the main runs, when condition E's runs are given: E vs A and E vs B (LLM self-check).
 
 For each comparison: the mean per-case difference with a 95% bootstrap confidence interval
 (10,000 resamples of cases, fixed seed) and a two-sided Wilcoxon signed-rank test. As
@@ -35,6 +36,8 @@ N_BOOT = 10_000
 SEED = 20261126
 PRIMARY = [("B", "A"), ("D", "C")]
 EXPLORATORY = [("C", "A"), ("D", "B")]
+# condition E (LLM self-check), added after the main runs: compared only when its runs are given
+SELF_CHECK = [("E", "A"), ("E", "B")]
 
 # measure name -> (value of one scored record, or None to leave it out; higher is worse?)
 MEASURES = {
@@ -159,7 +162,7 @@ def clustered_logistic(repeats: list[list[RecordScore]]) -> dict:
 
     rows = [{"case": r.case_id, "verifier": int(r.condition in "BD"), "team": int(r.condition in "CD"),
              "cond": r.condition, "wrong": int(r.final.has_incorrect)}
-            for rows_ in repeats for r in rows_ if r.scored]
+            for rows_ in repeats for r in rows_ if r.scored and r.condition in "ABCD"]
     df = pd.DataFrame(rows)
 
     def fit(data: pd.DataFrame, formula: str, terms: list[str]) -> dict:
@@ -204,6 +207,8 @@ def analyse(repeats: list[list[RecordScore]]) -> dict:
             "primary": prim,
             "exploratory": [compare(vals, a, b) for a, b in EXPLORATORY] + [interaction(vals)],
         }
+        if vals.get("E"):
+            result["measures"][name]["self_check"] = [compare(vals, a, b) for a, b in SELF_CHECK]
     failed = per_case(repeats, "wrong_figure", failed_as_wrong=True)
     result["sensitivity"] = {
         "failed_runs_as_wrong": [compare(failed, a, b) for a, b in PRIMARY],
@@ -231,7 +236,7 @@ def markdown(result: dict) -> str:
         means = " | ".join(f"{c} {v:.1%}" for c, v in m["per_condition_mean"].items())
         lines += [f"### {name}", f"Per-case mean: {means}", "",
                   "| Comparison | Cases | Mean difference | 95% CI | p (Wilcoxon) | p (Holm) |", "|---|---|---|---|---|---|"]
-        for r in m["primary"] + m["exploratory"]:
+        for r in m["primary"] + m["exploratory"] + m.get("self_check", []):
             ci = f"{r['ci95'][0]:+.1%} to {r['ci95'][1]:+.1%}" if r.get("ci95") else "n/a"
             lines.append(f"| {r['comparison']} | {r['n_cases']} | {_f(r['mean_difference'])} | {ci} | "
                          f"{_f(r['p_wilcoxon'], False)} | {_f(r.get('p_holm'), False) if 'p_holm' in r else '–'} |")

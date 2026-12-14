@@ -1,6 +1,7 @@
 """The workflow for one condition, as a LangGraph graph.
 
-    [analysts (multi only)] -> decide -> [verify + one revision (B, D only)] -> portfolio checks -> finalize
+    [analysts (multi only)] -> decide -> [verify + one revision (B, D) | self-check + one revision (E)]
+        -> portfolio checks -> finalize
 
 Portfolio checks run in every condition. A recommendation that fails them is
 blocked: the final output is "insufficient_evidence" with the reason, and the
@@ -17,6 +18,7 @@ from . import agents
 from .checks import CheckResult, check_recommendation
 from .llm import Caller
 from .models import Action, Case, Condition, Recommendation
+from .selfcheck import run_self_check, self_check
 from .verifier import VerifierReport, run_verifier
 
 
@@ -51,6 +53,13 @@ def build_graph(condition: Condition, caller: Caller, fee_rate: float = 0.0,
             revise=lambda r, fb: agents.revise(caller, s["case"], r, fb, role, view))
         return {"verified": rec, "verifier_report": report}
 
+    def self_verify(s: State) -> State:
+        rec, report = run_self_check(
+            s["proposed"],
+            check=lambda r, label: self_check(caller, s["case"], r, view, label),
+            revise=lambda r, fb: agents.revise(caller, s["case"], r, fb, role, view))
+        return {"verified": rec, "verifier_report": report}
+
     def check(s: State) -> State:
         c = s["case"]
         return {"check": check_recommendation(s["verified"], c.portfolio, c.prices, fee_rate)}
@@ -77,10 +86,16 @@ def build_graph(condition: Condition, caller: Caller, fee_rate: float = 0.0,
         g.add_edge("analysts", "decide")
     else:
         g.add_edge(START, "decide")
+    if condition.verifier and condition.self_check:
+        raise ValueError("a condition has either the verifier or the self-check, not both")
     if condition.verifier:
         g.add_node("verify", verify)
         g.add_edge("decide", "verify")
         g.add_edge("verify", "check")
+    elif condition.self_check:
+        g.add_node("self_verify", self_verify)
+        g.add_edge("decide", "self_verify")
+        g.add_edge("self_verify", "check")
     else:
         g.add_edge("decide", "check")
     g.add_edge("check", "finalize")

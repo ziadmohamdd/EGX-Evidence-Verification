@@ -156,6 +156,7 @@ The reader's extraction accuracy is reported on its own, using `python -m egx_gu
 
 | Date | Change | Reason | Runs redone? |
 |---|---|---|---|
+| 2026-12-14 | Exploratory condition E (single agent with an LLM self-check) added after the main runs (§13). | To compare the rule-based verifier with asking the model to check itself. | No; A to D unchanged, E runs separately |
 | 2026-12-06 | The exploratory second model (Gemini 3.5 Flash-Lite) was not run on the test set; the paper reports one model and says the second was planned but not run. | Decided by the authors to finish the paper on time; the run would have taken several days of free quota and was never part of the primary analysis. | No test runs affected |
 | 2026-12-06 | The 88 explanations were rated by the second author (A.M.), not by the author who prepared the references and ran the study (Z.M.), as §8 and the 2026-11-21 entry had planned. A.M. received the guide, the practice sheet with Z.M.'s answers and a quick-start guide with two worked examples from development runs. The key file stayed in the shared repository and the rater's instructions did not mention it. Five entries with typing slips were sent back to A.M. and corrected by him. The re-rating for consistency is done by A.M. as well. | Decided by the authors on 30 November 2026, after the practice items; Z.M. had rated no real item. | No; rating only |
 | 2026-11-30 | Three counting rules added to `docs/rating_guide.md` after the practice sheet and before any real item was rated: a change in one figure (from X to Y, a % or a multiple) is one claim; a claim repeated in other words is counted once; `unused_disclosed` is "no" only when the explanation relies on a doubtful or unclear figure without saying so. | The practice items showed the guide left these cases open (the author was first shown a count of 8 on one practice item that the guide's own rule makes 6). Written down so every item is counted the same way. | No; rating only, nothing rated yet |
@@ -171,6 +172,16 @@ The reader's extraction accuracy is reported on its own, using `python -m egx_gu
 | 2026-11-26 | Final model: Qwen3.8-27B (SovereignEG free plan, json_schema output), one model, no fallback (§10). Gemini 3.5 Flash-Lite as an exploratory second model. Confirmed by the author on 26 November 2026, together with the 15 + 15 test split. | On the development cases it gave acceptable actions in 47 of 48 answers, cited 80–92% of the usable figures, and its free daily allowance covers a full set of runs in about a day. | – |
 | 2026-11-22 | Final runs use one fixed free model instead of paid Claude (§10). | No budget; the project spends no money | No runs yet |
 | 2026-11-21 | One author does all reference figures and ratings. An AI-assisted check of the sheet against the page images replaces the second author's check, and intra-rater reliability replaces inter-rater agreement (§7, §8). | The work is done by one author | No runs yet |
+
+## 13. Addendum (14 December 2026): condition E, LLM self-check (exploratory)
+
+Written before any run of E. The main analysis (§1 to §9, tag `freeze-v1`) is unchanged and is not re-run.
+
+- **Why.** A reader will ask whether asking the model to check its own draft would do as well as the rule-based verifier.
+- **Condition E.** The single agent of A and B, with the verifier replaced by the same model checking its own draft (`egx_guide.selfcheck`). E follows B's procedure: the model checks the draft against the same evidence view; if it reports problems, the draft is sent back once with the verifier's feedback wording; the model checks the revision; claims still flagged are removed, as in B. No number is compared in code.
+- **Runs.** The 30 test cases, three repeats, the same model, settings and evidence view (`printed`) as the main runs, from the code at tag `selfcheck-v1`. Three new run folders; A and B are not re-run.
+- **Measures and analysis.** The primary measure (§4) and coverage, scored as in §4 to §6. Paired by case: E vs A (does a self-check reduce wrong figures?) and E vs B (rule-based check vs self-check), each with the bootstrap CI and Wilcoxon test of §5. Both comparisons are exploratory, outside the Holm family of H1, and the paper reports them as a later addition.
+- **Limits.** A and B ran on 28 and 29 November; E runs later, on the same model ID. The provider could have changed the model behind the ID in between; the paper says so.
 
 ## Still to build
 

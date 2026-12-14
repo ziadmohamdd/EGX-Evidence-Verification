@@ -189,3 +189,34 @@ def test_resume_adds_conditions_and_refuses_a_different_model(case, tmp_path):
     assert json.loads((run_dir / "manifest.json").read_text())["conditions"] == ["A", "C"]
     with pytest.raises(SystemExit, match="differ"):
         run([case], ["B"], ScriptedModel(script=[buy()]), tmp_path, {"provider": "other"}, 0.0, resume=run_dir)
+
+
+# ------------------------------------------------- condition E: the model checks itself
+
+
+def test_self_check_passes_a_draft_it_finds_correct(case):
+    from egx_guide.selfcheck import SelfCheck
+    llm = ScriptedModel(script=[buy(), SelfCheck(problems=[])])
+    state, caller = run_case(case, CONDITIONS["E"], llm)
+    assert state["final"].claims[0].stated_value == 1.25e9 and not state["verifier_report"].revised
+    assert [c.role for c in caller.calls] == ["single_agent", "self_check"]
+
+
+def test_self_check_revises_once_then_removes_what_it_still_flags(case):
+    from egx_guide.selfcheck import SelfCheck, SelfCheckProblem
+    flag = SelfCheck(problems=[SelfCheckProblem(evidence_id="SYNA-FY24-np", problem="scale error")])
+    llm = ScriptedModel(script=[buy(value=1250), flag, buy(value=1250), flag])
+    state, caller = run_case(case, CONDITIONS["E"], llm)
+    report = state["verifier_report"]
+    assert report.revised and report.dropped == ["SYNA-FY24-np"]
+    assert state["final"].claims == [] and state["final"].unused_figures == ["SYNA-FY24-np"]
+    assert [c.role for c in caller.calls] == ["single_agent", "self_check", "single_agent_revision",
+                                              "self_check_after_revision"]
+    # the revision request uses the verifier's wording, so B and E differ only in who checks
+    assert "The evidence check found problems" in llm.seen[2][-1].content
+
+
+def test_self_check_misses_what_the_model_misses(case):
+    from egx_guide.selfcheck import SelfCheck
+    state, _ = run_case(case, CONDITIONS["E"], ScriptedModel(script=[buy(value=1250), SelfCheck(problems=[])]))
+    assert state["final"].claims[0].stated_value == 1250  # no rule in code catches it in E

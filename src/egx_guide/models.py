@@ -167,9 +167,10 @@ class Case(_Strict):
 
 
 class Condition(_Strict):
-    name: Literal["A", "B", "C", "D"]
+    name: Literal["A", "B", "C", "D", "E"]
     multi_agent: bool
     verifier: bool
+    self_check: bool = False  # E: the model checks its own draft instead of the rule-based verifier
 
 
 CONDITIONS = {
@@ -177,4 +178,6 @@ CONDITIONS = {
     "B": Condition(name="B", multi_agent=False, verifier=True),
     "C": Condition(name="C", multi_agent=True, verifier=False),
     "D": Condition(name="D", multi_agent=True, verifier=True),
+    # exploratory, added after the main test runs (docs/evaluation_plan.md, addendum)
+    "E": Condition(name="E", multi_agent=False, verifier=False, self_check=True),
 }
