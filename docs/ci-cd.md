@@ -1,6 +1,6 @@
 # CI/CD pipeline: simple partner guide
 
-*Converted on 30 November 2026 from Ahmed's `docs/ci-cd.pdf` (added in commit 372a7c9), which this file replaces because the repository keeps no PDFs. The text below is the guide as written.*
+*Converted on 30 November 2026 from A.M.'s `docs/ci-cd.pdf` (added in commit 372a7c9), which this file replaces because the repository keeps no PDFs. The text below is the guide as written.*
 
 > **Status (added at conversion):** only the test part of this guide is set up, as `.github/workflows/tests.yml` (commit dd114b8). It installs the package with `.[dev,stats]` and runs `python -m pytest -q -p no:cacheprovider` on `windows-latest` for pushes to `main`, pull requests and manual runs. The build and artifact job (step 6) was left out because the paper does not need a package. As of 30 November 2026 GitHub reports "Actions has been disabled for this user", so the workflow does not run until Actions is enabled on the account.
 
