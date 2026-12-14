@@ -21,7 +21,16 @@ A second person rates the same 18 explanations, so the paper can report agreemen
 - The rows are in a third order. Rate what is in each row and use only its case's evidence tab.
 - When you finish, save, close Excel and push the file. The agreement is then computed with `python -m egx_guide.rating agreement --first data/rating/rating_sheet.xlsx --second data/rating/rating_second_rater.xlsx`.
 
-## Discussing the disagreements (Ziad and Ahmed, from 14 December 2026)
+## Second rater, round 2 (Ziad, from 14 December 2026)
+
+Ziad chose to rate the same 18 again instead of the discussion below. Rate `data/rating/rating_second_rater_round2.xlsx` (a fourth order, all rating columns empty).
+
+- Reread "The blue columns", "Counting rules" and both worked examples first. Count each from-to change, each % and each P/E as its own fact.
+- Write `ZM` in `rated_by`. Don't open any other rating file, your first round, the discussion file or `docs/results/` while you rate.
+- Don't change `rating_second_rater.xlsx`: it stays as the first independent round.
+- Save, close Excel, push the file and tell Claude.
+
+## Discussing the disagreements (not used; Ziad re-rated instead)
 
 Both ratings are finished and stay as they are: never edit `rating_sheet.xlsx`, `rating_recheck.xlsx` or `rating_second_rater.xlsx` again. The paper reports the agreement from those independent ratings.
 
