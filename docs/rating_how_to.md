@@ -21,6 +21,17 @@ A second person rates the same 18 explanations, so the paper can report agreemen
 - The rows are in a third order. Rate what is in each row and use only its case's evidence tab.
 - When you finish, save, close Excel and push the file. The agreement is then computed with `python -m egx_guide.rating agreement --first data/rating/rating_sheet.xlsx --second data/rating/rating_second_rater.xlsx`.
 
+## Discussing the disagreements (Ziad and Ahmed, from 14 December 2026)
+
+Both ratings are finished and stay as they are: never edit `rating_sheet.xlsx`, `rating_recheck.xlsx` or `rating_second_rater.xlsx` again. The paper reports the agreement from those independent ratings.
+
+Open `data/rating/rating_discussion.xlsx` together. It has the 9 rows where you gave a different yes/no answer, a different unsupported count or a different contradicted count. For each blue item it shows Ahmed's answer, Ziad's answer and an empty `agreed` column, with the differences in yellow. The evidence tab is the same as before.
+
+1. Agree first on how to count facts. Supported counts differ on 17 of the 18 rows (Ziad about 3 per row, Ahmed about 7). Reread "Counting rules" and the two worked examples, and settle on one row before going on.
+2. For each row, go through the yellow cells. Check the fact against the evidence and write the answer you both accept in the `agreed` column. Fill `agreed` for the other columns of the row too, even where you already agreed.
+3. Write a few words in `discussion_note` when the cause was a rule that could be read two ways (for example "growth % counted as a separate fact" or "rounded figure counted as unsupported").
+4. Save, close Excel, push the file and tell Claude.
+
 ## The files
 
 | What | Where | Notes |

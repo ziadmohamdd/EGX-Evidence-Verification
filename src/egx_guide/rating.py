@@ -27,6 +27,7 @@ Usage:
     python -m egx_guide.rating agreement --first data/rating/rating_sheet.xlsx --second data/rating/rating_recheck.xlsx
     python -m egx_guide.rating second --sheet data/rating/rating_recheck.xlsx --out data/rating
     python -m egx_guide.rating agreement --first data/rating/rating_sheet.xlsx --second data/rating/rating_second_rater.xlsx
+    python -m egx_guide.rating discussion --first data/rating/rating_sheet.xlsx --second data/rating/rating_second_rater.xlsx
     python -m egx_guide.rating results --sheet data/rating/rating_sheet.xlsx --key data/rating/rating_key.json
 """
 
@@ -211,6 +212,54 @@ def second_rater(sheet: Path, out: Path, seed: int = SEED + 3) -> int:
     return _blank_copy(sheet, out / "rating_second_rater.xlsx", 1.0, seed)
 
 
+def discussion(first: Path, second: Path, path: Path, names: tuple[str, str] = ("AM", "ZM")) -> int:
+    """The items two raters disagree on (any yes/no item, or the unsupported or contradicted count), each
+    rubric column shown as first rater / second rater / agreed, the agreed column empty, differences in yellow."""
+    from openpyxl import Workbook, load_workbook
+    from openpyxl.styles import Alignment, Font, PatternFill
+
+    a, b = read_ratings(first), read_ratings(second)
+    order = [str(r[0]) for r in load_workbook(second, read_only=True)["rate"].iter_rows(min_row=2, values_only=True) if r[0]]
+
+    def differs(i, c):
+        f = _yes if c in YES_NO else _int
+        return f(a[i].get(c)) != f(b[i].get(c))
+
+    rows = [i for i in order if i in a and any(differs(i, c) for c in [*YES_NO, "claims_unsupported", "claims_contradicted"])]
+    shown = ["item", "case", "investor", "portfolio", "action", "explanation", "limitations", "unused_figures"]
+    rubric = [*COUNTS, *YES_NO]
+    head = shown + [f"{c} {n}" for c in rubric for n in (*names, "agreed")] + ["discussion_note"]
+    wb = Workbook()
+    ws = wb.active
+    ws.title = "discuss"
+    ws.append(head)
+    yellow = PatternFill("solid", fgColor="FFF2CC")
+    for i in rows:
+        ws.append([b[i].get(c) or "" for c in shown]
+                  + [v for c in rubric for v in (a[i].get(c), b[i].get(c), "")] + [""])
+        for k, c in enumerate(rubric):
+            if differs(i, c):
+                for j in (0, 1):
+                    ws.cell(row=ws.max_row, column=len(shown) + 3 * k + j + 1).fill = yellow
+    for k, name in enumerate(head, 1):
+        cell = ws.cell(row=1, column=k)
+        cell.font = Font(bold=True)
+        ws.column_dimensions[cell.column_letter].width = {"explanation": 90, "investor": 30, "portfolio": 30,
+                                                          "limitations": 40, "discussion_note": 40}.get(name, 12)
+    for row in ws.iter_rows(min_row=2):
+        for cell in row:
+            cell.alignment = Alignment(wrap_text=True, vertical="top")
+    ws.freeze_panes = "B2"
+    ev = wb.create_sheet("evidence")
+    for r in load_workbook(second, read_only=True)["evidence"].iter_rows(values_only=True):
+        ev.append(list(r))
+    for letter, w in zip("ABCDEFGH", (10, 34, 8, 40, 24, 10, 70, 30)):
+        ev.column_dimensions[letter].width = w
+    path.parent.mkdir(parents=True, exist_ok=True)
+    wb.save(path)
+    return len(rows)
+
+
 def _yes(v) -> bool | None:
     s = str(v or "").strip().lower()
     return True if s in ("yes", "y", "نعم") else False if s in ("no", "n", "لا") else None
@@ -290,6 +339,10 @@ def main(argv=None):
     sr = sub.add_parser("second")
     sr.add_argument("--sheet", type=Path, required=True)
     sr.add_argument("--out", type=Path, default=Path("data/rating"))
+    dz = sub.add_parser("discussion")
+    dz.add_argument("--first", type=Path, required=True)
+    dz.add_argument("--second", type=Path, required=True)
+    dz.add_argument("--out", type=Path, default=Path("data/rating/rating_discussion.xlsx"))
     g = sub.add_parser("agreement")
     g.add_argument("--first", type=Path, required=True)
     g.add_argument("--second", type=Path, required=True)
@@ -311,6 +364,10 @@ def main(argv=None):
         if (a.out / "rating_second_rater.xlsx").exists():
             raise SystemExit(f"{a.out / 'rating_second_rater.xlsx'} already exists. Choose another --out.")
         print(f"{second_rater(a.sheet, a.out)} items written to {a.out / 'rating_second_rater.xlsx'}")
+    elif a.cmd == "discussion":
+        if a.out.exists():
+            raise SystemExit(f"{a.out} already exists. Choose another --out.")
+        print(f"{discussion(a.first, a.second, a.out)} items written to {a.out}")
     elif a.cmd == "agreement":
         print(json.dumps(agreement(a.first, a.second), indent=2))
     else:

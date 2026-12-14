@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 from openpyxl import load_workbook
 
-from egx_guide.rating import agreement, blind, cohen_kappa, draw_sample, recheck, results, sample, second_rater
+from egx_guide.rating import agreement, blind, cohen_kappa, draw_sample, recheck, results, sample, second_rater, discussion
 from egx_guide.verifier import REMOVED
 
 CASES_DIR = Path(__file__).parent / "fixtures" / "cases"
@@ -107,3 +107,25 @@ def test_second_rater_sheet_has_the_same_items_blank_in_a_new_order(tmp_path):
     rows_b = list(b.iter_rows(min_row=2, values_only=True))
     assert sorted(items_a) == sorted(r[0] for r in rows_b)
     assert all(r[head.index(c)] in (None, "") for r in rows_b for c in ("claims_supported", "rated_by"))
+
+
+def test_discussion_sheet_lists_only_disagreements(tmp_path):
+    run = tmp_path / "run"
+    write_run(run)
+    sample([run], CASES_DIR, tmp_path / "rating", fraction=0.5)
+    sheet = tmp_path / "rating" / "rating_sheet.xlsx"
+    base = {"claims_supported": lambda i: 3, "claims_unsupported": lambda i: 0, "claims_contradicted": lambda i: 0,
+            "unused_disclosed": lambda i: "yes", "portfolio_effect_correct": lambda i: "yes", "fits_profile": lambda i: "yes"}
+    fill(sheet, base)
+    recheck(sheet, tmp_path / "rating", fraction=0.5)
+    second = tmp_path / "rating" / "rating_recheck.xlsx"
+    items = [r[0] for r in load_workbook(second)["rate"].iter_rows(min_row=2, values_only=True)]
+    fill(second, {**base, "claims_supported": lambda i: 1,
+                  "fits_profile": lambda i: "no" if i == items[0] else "yes"})
+    out = tmp_path / "discuss.xlsx"
+    assert discussion(sheet, second, out) == 1
+    ws = load_workbook(out)["discuss"]
+    head = [c.value for c in ws[1]]
+    row = [c.value for c in ws[2]]
+    assert row[0] == items[0] and row[head.index("fits_profile AM")] == "yes" and row[head.index("fits_profile ZM")] == "no"
+    assert row[head.index("fits_profile agreed")] in (None, "")
