@@ -6,8 +6,10 @@
    each item back to its run. The rater must not open the key.
 2. ``recheck``: at least a week later, a random 20% of the rated items in a new order, without the
    first ratings.
-3. ``agreement``: Cohen's kappa between the first and second rating of each rubric item.
-4. ``results``: joins the first ratings with the key and summarises them per condition.
+3. ``second``: the same items as a given sheet (normally the recheck sheet), in a new order and with
+   the rating columns empty, for a second rater; ``agreement`` then gives the inter-rater kappa.
+4. ``agreement``: Cohen's kappa between two ratings of each rubric item.
+5. ``results``: joins the first ratings with the key and summarises them per condition.
 
 Rubric per explanation (filled in by the rater):
 - ``claims_supported`` / ``claims_unsupported`` / ``claims_contradicted``: how many factual claims
@@ -23,6 +25,8 @@ Usage:
     python -m egx_guide.rating sample runs/<r1> runs/<r2> runs/<r3> --cases data/cases/test --out data/rating
     python -m egx_guide.rating recheck --sheet data/rating/rating_sheet.xlsx --out data/rating
     python -m egx_guide.rating agreement --first data/rating/rating_sheet.xlsx --second data/rating/rating_recheck.xlsx
+    python -m egx_guide.rating second --sheet data/rating/rating_recheck.xlsx --out data/rating
+    python -m egx_guide.rating agreement --first data/rating/rating_sheet.xlsx --second data/rating/rating_second_rater.xlsx
     python -m egx_guide.rating results --sheet data/rating/rating_sheet.xlsx --key data/rating/rating_key.json
 """
 
@@ -182,8 +186,8 @@ def read_ratings(path: Path) -> dict[str, dict]:
     return out
 
 
-def recheck(sheet: Path, out: Path, fraction: float = 0.2, seed: int = SEED + 2) -> int:
-    """A random share of the items in a new order, with the rating columns empty."""
+def _blank_copy(sheet: Path, path: Path, fraction: float, seed: int) -> int:
+    """A random share of the sheet's items in a new order, with the rating columns empty."""
     from openpyxl import load_workbook
 
     wb = load_workbook(sheet)
@@ -193,8 +197,18 @@ def recheck(sheet: Path, out: Path, fraction: float = 0.2, seed: int = SEED + 2)
     chosen = rng.sample(rows, max(1, round(fraction * len(rows))))
     items = [{c: r.get(c) or "" for c in SHOWN_COLUMNS} for r in chosen]
     evidence = [[c.value for c in row] for row in wb["evidence"].iter_rows(min_row=2)]
-    _write_sheet(out / "rating_recheck.xlsx", items, evidence)
+    _write_sheet(path, items, evidence)
     return len(items)
+
+
+def recheck(sheet: Path, out: Path, fraction: float = 0.2, seed: int = SEED + 2) -> int:
+    """A random share of the items in a new order, with the rating columns empty."""
+    return _blank_copy(sheet, out / "rating_recheck.xlsx", fraction, seed)
+
+
+def second_rater(sheet: Path, out: Path, seed: int = SEED + 3) -> int:
+    """All items of ``sheet`` in a new order, with the rating columns empty, for a second rater."""
+    return _blank_copy(sheet, out / "rating_second_rater.xlsx", 1.0, seed)
 
 
 def _yes(v) -> bool | None:
@@ -273,6 +287,9 @@ def main(argv=None):
     r.add_argument("--sheet", type=Path, required=True)
     r.add_argument("--out", type=Path, default=Path("data/rating"))
     r.add_argument("--fraction", type=float, default=0.2)
+    sr = sub.add_parser("second")
+    sr.add_argument("--sheet", type=Path, required=True)
+    sr.add_argument("--out", type=Path, default=Path("data/rating"))
     g = sub.add_parser("agreement")
     g.add_argument("--first", type=Path, required=True)
     g.add_argument("--second", type=Path, required=True)
@@ -290,6 +307,10 @@ def main(argv=None):
         if (a.out / "rating_recheck.xlsx").exists():
             raise SystemExit(f"{a.out / 'rating_recheck.xlsx'} already exists. Choose another --out.")
         print(f"{recheck(a.sheet, a.out, a.fraction)} items written to {a.out / 'rating_recheck.xlsx'}")
+    elif a.cmd == "second":
+        if (a.out / "rating_second_rater.xlsx").exists():
+            raise SystemExit(f"{a.out / 'rating_second_rater.xlsx'} already exists. Choose another --out.")
+        print(f"{second_rater(a.sheet, a.out)} items written to {a.out / 'rating_second_rater.xlsx'}")
     elif a.cmd == "agreement":
         print(json.dumps(agreement(a.first, a.second), indent=2))
     else:

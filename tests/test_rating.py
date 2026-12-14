@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 from openpyxl import load_workbook
 
-from egx_guide.rating import agreement, blind, cohen_kappa, draw_sample, recheck, results, sample
+from egx_guide.rating import agreement, blind, cohen_kappa, draw_sample, recheck, results, sample, second_rater
 from egx_guide.verifier import REMOVED
 
 CASES_DIR = Path(__file__).parent / "fixtures" / "cases"
@@ -89,3 +89,21 @@ def test_sample_recheck_agreement_and_results(tmp_path):
     assert ag["items"] == 4 and ag["claims_supported_exact_agreement"] == 1.0
     res = results(sheet, tmp_path / "rating" / "rating_key.json")
     assert set(res) == set("ABCD") and all(r["rated"] == 2 and r["share_unused_disclosed"] == 1.0 for r in res.values())
+
+
+def test_second_rater_sheet_has_the_same_items_blank_in_a_new_order(tmp_path):
+    run = tmp_path / "run"
+    write_run(run)
+    sample([run], CASES_DIR, tmp_path / "rating", fraction=0.5)
+    sheet = tmp_path / "rating" / "rating_sheet.xlsx"
+    fill(sheet, {"claims_supported": lambda i: 3, "unused_disclosed": lambda i: "yes", "rated_by": lambda i: "AM"})
+    recheck(sheet, tmp_path / "rating", fraction=0.5)
+    first = tmp_path / "rating" / "rating_recheck.xlsx"
+    assert second_rater(first, tmp_path / "out") == 4
+    a = load_workbook(first)["rate"]
+    b = load_workbook(tmp_path / "out" / "rating_second_rater.xlsx")["rate"]
+    head = [c.value for c in b[1]]
+    items_a = [r[0] for r in a.iter_rows(min_row=2, values_only=True)]
+    rows_b = list(b.iter_rows(min_row=2, values_only=True))
+    assert sorted(items_a) == sorted(r[0] for r in rows_b)
+    assert all(r[head.index(c)] in (None, "") for r in rows_b for c in ("claims_supported", "rated_by"))

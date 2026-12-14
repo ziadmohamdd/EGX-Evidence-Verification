@@ -11,6 +11,16 @@ The second round checks that the rating is consistent. Rate the 18 rows in `data
 - The rows are in a new order. Some item IDs also appear in the practice sheet, but they are different explanations; rate what is in the row.
 - When you finish, save, close Excel, push the file, and tell Ziad.
 
+## Second rater (Ziad, from 14 December 2026)
+
+A second person rates the same 18 explanations, so the paper can report agreement between two raters. Ziad rates the 18 rows in `data/rating/rating_second_rater.xlsx` (full path: `C:\Users\Asus\Desktop\Multiagent trading\data\rating\rating_second_rater.xlsx`).
+
+- Read this whole guide first, including the counting rules and the two worked examples, and rate the practice sheet if you have not rated before.
+- Use the same rules and blue columns as Ahmed, and write `ZM` in `rated_by`.
+- Do not open `rating_sheet.xlsx`, `rating_recheck.xlsx`, `rating_key.json`, the files in `docs/results/`, or the run folders while you rate, and do not discuss items with Ahmed until you have finished.
+- The rows are in a third order. Rate what is in each row and use only its case's evidence tab.
+- When you finish, save, close Excel and push the file. The agreement is then computed with `python -m egx_guide.rating agreement --first data/rating/rating_sheet.xlsx --second data/rating/rating_second_rater.xlsx`.
+
 ## The files
 
 | What | Where | Notes |
