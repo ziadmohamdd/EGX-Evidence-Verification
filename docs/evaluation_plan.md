@@ -156,6 +156,7 @@ The reader's extraction accuracy is reported on its own, using `python -m egx_gu
 
 | Date | Change | Reason | Runs redone? |
 |---|---|---|---|
+| 2026-12-14 | Second free model (MiniMax M3.1 Flash via NVIDIA) run on the test cases under A to D, three repeats (§14). | The main runs use one model. | No; the main runs are unchanged |
 | 2026-12-14 | Exploratory condition E (single agent with an LLM self-check) added after the main runs (§13). | To compare the rule-based verifier with asking the model to check itself. | No; A to D unchanged, E runs separately |
 | 2026-12-06 | The exploratory second model (Gemini 3.5 Flash-Lite) was not run on the test set; the paper reports one model and says the second was planned but not run. | Decided by the authors to finish the paper on time; the run would have taken several days of free quota and was never part of the primary analysis. | No test runs affected |
 | 2026-12-06 | The 88 explanations were rated by the second author (A.M.), not by the author who prepared the references and ran the study (Z.M.), as §8 and the 2026-11-21 entry had planned. A.M. received the guide, the practice sheet with Z.M.'s answers and a quick-start guide with two worked examples from development runs. The key file stayed in the shared repository and the rater's instructions did not mention it. Five entries with typing slips were sent back to A.M. and corrected by him. The re-rating for consistency is done by A.M. as well. | Decided by the authors on 30 November 2026, after the practice items; Z.M. had rated no real item. | No; rating only |
@@ -182,6 +183,15 @@ Written before any run of E. The main analysis (§1 to §9, tag `freeze-v1`) is 
 - **Runs.** The 30 test cases, three repeats, the same model, settings and evidence view (`printed`) as the main runs, from the code at tag `selfcheck-v1`. Three new run folders; A and B are not re-run.
 - **Measures and analysis.** The primary measure (§4) and coverage, scored as in §4 to §6. Paired by case: E vs A (does a self-check reduce wrong figures?) and E vs B (rule-based check vs self-check), each with the bootstrap CI and Wilcoxon test of §5. Both comparisons are exploratory, outside the Holm family of H1, and the paper reports them as a later addition.
 - **Limits.** A and B ran on 28 and 29 November; E runs later, on the same model ID. The provider could have changed the model behind the ID in between; the paper says so.
+
+## 14. Addendum (14 December 2026): a second free model (exploratory)
+
+Written before any test run with this model. The main analysis (tag `freeze-v1`) is unchanged.
+
+- **Why.** The main runs use one model; a second model from another family shows whether the verifier's effect depends on it.
+- **Model.** MiniMax M3.1 Flash (`minimaxai/minimax-m3.1-flash`) through NVIDIA's free API, temperature 0, json_schema output, no fallback. Chosen on 14 December 2026 from the free models available that day: on two development cases it returned valid answers in about 20 seconds per call, in English and Arabic. Nemotron 3.5 Super was tried as well; GLM 5.3 Flash and Mistral Large had timed out in earlier tests.
+- **Runs.** The 30 test cases under A, B, C and D, three repeats, evidence view `printed`, code at tag `second-model-v1` (the code of `selfcheck-v1`; nothing the four conditions use has changed since `freeze-v1` except the added condition E). Repeats run in order; if the free service stops the runs, failed runs are retried, and repeats that cannot be completed are reported as incomplete.
+- **Analysis.** As in §4 to §6 and §5: B vs A and D vs C with bootstrap CIs and Wilcoxon tests, reported for this model separately. The paper reports it as a replication added after the main runs, outside the pre-registered analysis.
 
 ## Still to build
 
