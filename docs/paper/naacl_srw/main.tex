@@ -30,11 +30,18 @@ Investment advice that a language model writes from company reports rests on a f
 
 \section{Introduction}
 
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figure_example.png}
+\caption{A real run with the verifier (condition B, case test\_017). The draft cites CIB's 2025 net profit at the printed value, which the report gives in thousands. The verifier matches the cited figure with the evidence and sends the draft back once; the revised answer cites the right value and keeps the same action.}
+\label{fig:example}
+\end{figure}
+
 Language models are now used to turn company reports into investment advice for ordinary investors. The advice usually rests on a handful of numbers: revenue, profit, earnings per share, equity. If one of those numbers is wrong, the advice can be wrong in a way the investor cannot easily notice, because the explanation reads just as fluently either way.
 
 Egyptian company disclosures add their own difficulties. Some reports are text PDFs in English, others are scanned pages in Arabic with Arabic-Indic digits. Units change from page to page within one report (whole pounds on one statement, thousands on the next), and quarterly results put nine-month and three-month columns side by side. A model that reads ``22 578 063'' from a page headed ``L.E. (000)'' has to know it means about 22.6 billion pounds, and a model asked about the year has to avoid the nine-month column.
 
-Multi-agent systems are one proposed answer. Frameworks such as TradingAgents \citep{xiao2025tradingagents} and FinRobot \citep{yang2024finrobot} split the work between specialist agents before a final decision is made. A simpler answer is to check every figure the system shows against the evidence it was given, in plain code, and refuse to show what does not match. This paper compares the two and their combination.
+Multi-agent systems are one proposed answer. Frameworks such as TradingAgents \citep{xiao2025tradingagents} and FinRobot \citep{yang2024finrobot} split the work between specialist agents before a final decision is made. A simpler answer is to check every figure the system shows against the evidence it was given, in plain code, and refuse to show what does not match (Figure~\ref{fig:example}). This paper compares the two and their combination.
 
 We ask whether an evidence verifier reduces wrong financial figures in investment recommendations, for a single agent and for a team of three agents, without making the advice less useful. The test material is six official disclosures from five companies listed on the Egyptian Exchange (EGX), two of them scanned Arabic documents. Thirty test cases each give an investor, a portfolio, a question and the evidence read from the reports; half contain a known difficulty, such as a page in thousands next to one in whole pounds. Four conditions (single agent or team, with or without the verifier) answer every case three times with the same free model. Code, prompts, cases and reference figures were fixed in a git tag before the test runs, and the reference figures were read from the reports independently of the system.
 
@@ -193,24 +200,16 @@ D $-$ C & $-13.3$ & $-25.6$, $-3.3$ & 0.039 & 0.039 \\
 
 None of the 180 runs with a verifier showed the investor a wrong figure, against 20 of 90 single-agent runs and 12 of 90 team runs without one (Table~\ref{tab:main}). Both primary comparisons are significant after Holm correction (Table~\ref{tab:h1}). The agents were no more careful when a verifier was present: their first drafts were wrong about as often as in the conditions without one (25.6\% in B against 22.2\% in A, 17.8\% in D against 13.3\% in C; neither difference significant).
 
-The result holds in the sensitivity analyses. On each case's majority outcome, an exact McNemar test gives $p = 0.016$ for B against A (7 cases where only A was wrong, none the other way) and $p = 0.125$ for D against C (4 cases, none the other way); with so few discordant cases the second test cannot reach significance. At a 0.05\% tolerance the differences are $-23.3$ points ($p = 0.005$) and $-12.2$ points ($p = 0.056$); at 2\% they equal the main result. The logistic model cannot be estimated because B and D have no wrong figures at all. Measured per cited figure, 8.4\% were wrong in A, 3.0\% in C and none in B or D ($p_{\text{Holm}} = 0.015$ and $0.043$).
+The result holds in the sensitivity analyses (Appendix~\ref{app:sensitivity}).
 
-\begin{table}[t]
+\begin{figure}[t]
 \centering
-\small
-\begin{tabular}{@{}lrrrr@{}}
-\toprule
- & A & B & C & D \\
-\midrule
-Natural cases & 5 (11\%) & 0 & 3 (7\%) & 0 \\
-Trap cases & 15 (33\%) & 0 & 9 (20\%) & 0 \\
-\bottomrule
-\end{tabular}
-\caption{Runs showing the investor a wrong figure, by kind of case (45 runs per cell).}
-\label{tab:subgroups}
-\end{table}
+\includegraphics[width=\columnwidth]{figure_outcomes.png}
+\caption{All 360 test runs by condition and kind of case. A run is wrong in the draft if any cited figure was wrong; in ``removed'' runs the verifier deleted at least one figure after the revision. The unlabelled segment is one run.}
+\label{fig:outcomes}
+\end{figure}
 
-The traps roughly tripled the share of runs with a wrong figure in both conditions without a verifier (Table~\ref{tab:subgroups}). The share of acceptable actions was similar on both kinds of case (natural: A 84\%, B 87\%, C 73\%, D 76\%; traps: A 84\%, B 87\%, C 84\%, D 82\%).
+The traps roughly tripled the share of runs with a wrong figure in both conditions without a verifier (Figure~\ref{fig:outcomes}). The share of acceptable actions was similar on both kinds of case (natural: A 84\%, B 87\%, C 73\%, D 76\%; traps: A 84\%, B 87\%, C 84\%, D 82\%).
 
 \subsection{Coverage and decisions}
 
@@ -220,23 +219,8 @@ A verifier could reach zero errors by making the agents cite less or decline to 
 
 Without a verifier the team made fewer errors than the single agent (13.3\% against 22.2\%; $-8.9$ points, 95\% CI $-16.7$ to $-2.2$, $p = 0.041$ uncorrected). With a verifier both reached zero, so the interaction is $-8.9$ points ($p = 0.041$, uncorrected): the verifier helped the single agent more because it had more errors to remove. The team chose an acceptable action somewhat less often (78.9\% against 84.4\%) and answered ``insufficient evidence'' more often (25.6\% against 20.0\%), but neither difference is significant.
 
-\begin{table}[t]
-\centering
-\small
-\begin{tabular}{@{}lrrrr@{}}
-\toprule
- & A & B & C & D \\
-\midrule
-Model calls & 1.00 & 1.33 & 3.00 & 3.30 \\
-Output tokens & 3,884 & 5,223 & 8,733 & 10,101 \\
-Seconds & 37 & 51 & 71 & 99 \\
-\bottomrule
-\end{tabular}
-\caption{Model calls, output tokens and time per run (means over 90 runs).}
-\label{tab:cost}
-\end{table}
 
-The team also cost more (Table~\ref{tab:cost}). The verifier makes no model call of its own; its cost is the extra draft when it sends an answer back, which added a third of a call per run to both systems.
+The team also cost more. Per run, conditions A to D used 1.00, 1.33, 3.00 and 3.30 model calls, 3,884, 5,223, 8,733 and 10,101 output tokens, and 37, 51, 71 and 99 seconds. The verifier makes no model call of its own; its cost is the extra draft when it sends an answer back, which added a third of a call per run to both systems.
 
 \subsection{Kinds of error}
 
@@ -282,9 +266,7 @@ Without a verifier the team was more accurate than the single agent and made no 
 
 The verifier compares figures with the reader's evidence, while the scoring compares them with reference values read independently from the reports. The two coincide only where the reader read the page correctly. In these tests they almost always did: the reader got 72 of 74 English figures right, and no wrong figure in any answer came from a reader mistake. The two figures it got wrong but marked verified would have passed the verifier if an agent had cited them. With a weaker reader the verifier would pass more wrong figures, so the zero in B and D shows only that no figure disagreed with the evidence. The reader was weakest on scanned Arabic tables, where all 46 unclear or missed figures came from. Those figures reach the agents marked as unclear, and the agents are told not to rely on them. That is safe, but it leaves questions about those two documents with less support.
 
-The human rating covers every statement about the company, including those without a cited figure, so it shows how far the automatic zero extends. Contradicted statements fell with the verifier but remained where a figure was given the wrong name or a projection was made, and the verifier checks neither. By the rating's measures the verifier did not make the advice worse.
-
-For EGX companies, where some disclosures are scanned and some are in Arabic only, the results suggest a simple rule for systems that build advice on company reports: keep the figures in a store with page references, and do not show any number that cannot be matched to that store. In these tests that rule removed every wrong figure at little cost and without making the advice more timid. The harder problem is reading the reports correctly into that store.
+For EGX companies, where some disclosures are scanned and some are in Arabic only, the results suggest a simple rule for systems that build advice on company reports: keep the figures in a store with page references, and do not show any number that cannot be matched to that store. The harder problem is reading the reports correctly into that store.
 
 \section{Conclusion}
 
@@ -322,6 +304,8 @@ Scanned figures were confirmed against the statements' own arithmetic wherever t
 \label{app:sensitivity}
 
 The first two repeats finished on 28 November. The third stopped after 8 runs that day because the free daily allowance ran out; paying beyond the allowance was switched off, so the service refused the remaining calls and nothing was charged. Those runs resumed after the allowance reset and finished early on 29 November. A run that failed was run again in the same folder, keeping the runs that had already succeeded, and each retry is recorded. The logistic model is fitted over all runs with runs of the same case correlated (GEE, exchangeable correlation, robust errors) and is reported as not estimable when a condition has no wrong figures.
+
+On each case's majority outcome, an exact McNemar test gives $p = 0.016$ for B against A (7 cases where only A was wrong, none the other way) and $p = 0.125$ for D against C (4 cases, none the other way); with so few discordant cases the second test cannot reach significance. At a 0.05\% tolerance the differences are $-23.3$ points ($p = 0.005$) and $-12.2$ points ($p = 0.056$); at 2\% they equal the main result. The logistic model cannot be estimated because B and D have no wrong figures at all. Measured per cited figure, 8.4\% were wrong in A, 3.0\% in C and none in B or D ($p_{\text{Holm}} = 0.015$ and $0.043$).
 
 \section{Human rating procedure}
 \label{app:rating}

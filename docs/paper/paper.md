@@ -157,6 +157,10 @@ Four conditions share the same cases, evidence, model, output format and portfol
 
 **Figure 1.** From disclosures to a recommendation. The report reader turns each statement page into evidence items, which are given to the agents with the case. A single agent (A, B) or a team of three (C, D) writes a draft recommendation. In B and D the verifier compares every figure with the evidence, sends a failing draft back once, and removes what still fails. Portfolio checks then run in all four conditions. Scoring is separate from the system: first drafts and final answers are compared with reference figures read from the reports independently.
 
+![A run with the verifier](figures/figure_example.png)
+
+**Figure 2.** A real run with the verifier (condition B, case test_017). The draft cites CIB's 2025 net profit at the printed value, which the report gives in thousands. The verifier matches the cited figure with the evidence and sends the draft back once; the revised answer cites the right value and keeps the same action.
+
 | | Agents | Evidence verifier |
 |---|---|---|
 | A | single agent | off |
@@ -359,7 +363,11 @@ Without a verifier the team made fewer mistakes than the single agent: 13.3% aga
 | Natural cases | 5 (11%) | 0 | 3 (7%) | 0 |
 | Trap cases | 15 (33%) | 0 | 9 (20%) | 0 |
 
-The traps roughly tripled the share of runs with a wrong figure in both conditions without a verifier. The share of acceptable actions was similar on both kinds of case (natural: A 84%, B 87%, C 73%, D 76%; traps: A 84%, B 87%, C 84%, D 82%).
+![Runs by outcome](figures/figure_outcomes.png)
+
+**Figure 3.** All 360 test runs by condition and kind of case. A run is wrong in the draft if any cited figure was wrong; in "removed" runs the verifier deleted at least one figure after the revision. The unlabelled segment is one run.
+
+The traps roughly tripled the share of runs with a wrong figure in both conditions without a verifier (Table 4, Figure 3). The share of acceptable actions was similar on both kinds of case (natural: A 84%, B 87%, C 73%, D 76%; traps: A 84%, B 87%, C 84%, D 82%).
 
 ### 4.6 Kinds of error
 
