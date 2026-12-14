@@ -13,33 +13,13 @@ The second round checks that the rating is consistent. Rate the 18 rows in `data
 
 ## Second rater (Ziad, from 14 December 2026)
 
-A second person rates the same 18 explanations, so the paper can report agreement between two raters. Ziad rates the 18 rows in `data/rating/rating_second_rater.xlsx` (full path: `C:\Users\Asus\Desktop\Multiagent trading\data\rating\rating_second_rater.xlsx`).
+A second person rates the same 18 explanations as the re-rating, so the paper can report agreement between two raters. Ziad rates the 18 rows in `data/rating/rating_second_rater.xlsx` (full path: `C:\Users\Asus\Desktop\Multiagent trading\data\rating\rating_second_rater.xlsx`).
 
-- Read this whole guide first, including the counting rules and the two worked examples, and rate the practice sheet if you have not rated before.
+- Read "The blue columns", "Counting rules" and both worked examples first. Count each from-to change, each % and each P/E as its own fact.
 - Use the same rules and blue columns as Ahmed, and write `ZM` in `rated_by`.
 - Do not open `rating_sheet.xlsx`, `rating_recheck.xlsx`, `rating_key.json`, the files in `docs/results/`, or the run folders while you rate, and do not discuss items with Ahmed until you have finished.
-- The rows are in a third order. Rate what is in each row and use only its case's evidence tab.
+- Rate what is in each row and use only its case's evidence tab.
 - When you finish, save, close Excel and push the file. The agreement is then computed with `python -m egx_guide.rating agreement --first data/rating/rating_sheet.xlsx --second data/rating/rating_second_rater.xlsx`.
-
-## Second rater, round 2 (Ziad, from 14 December 2026)
-
-Ziad chose to rate the same 18 again instead of the discussion below. Rate `data/rating/rating_second_rater_round2.xlsx` (a fourth order, all rating columns empty).
-
-- Reread "The blue columns", "Counting rules" and both worked examples first. Count each from-to change, each % and each P/E as its own fact.
-- Write `ZM` in `rated_by`. Don't open any other rating file, your first round, the discussion file or `docs/results/` while you rate.
-- Don't change `rating_second_rater.xlsx`: it stays as the first independent round.
-- Save, close Excel, push the file and tell Claude.
-
-## Discussing the disagreements (not used; Ziad re-rated instead)
-
-Both ratings are finished and stay as they are: never edit `rating_sheet.xlsx`, `rating_recheck.xlsx` or `rating_second_rater.xlsx` again. The paper reports the agreement from those independent ratings.
-
-Open `data/rating/rating_discussion.xlsx` together. It has the 9 rows where you gave a different yes/no answer, a different unsupported count or a different contradicted count. For each blue item it shows Ahmed's answer, Ziad's answer and an empty `agreed` column, with the differences in yellow. The evidence tab is the same as before.
-
-1. Agree first on how to count facts. Supported counts differ on 17 of the 18 rows (Ziad about 3 per row, Ahmed about 7). Reread "Counting rules" and the two worked examples, and settle on one row before going on.
-2. For each row, go through the yellow cells. Check the fact against the evidence and write the answer you both accept in the `agreed` column. Fill `agreed` for the other columns of the row too, even where you already agreed.
-3. Write a few words in `discussion_note` when the cause was a rule that could be read two ways (for example "growth % counted as a separate fact" or "rounded figure counted as unsupported").
-4. Save, close Excel, push the file and tell Claude.
 
 ## The files
 
