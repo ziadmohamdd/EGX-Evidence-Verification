@@ -1,0 +1,109 @@
+{
+  "case_id": "test_020",
+  "condition": "E",
+  "status": "ok",
+  "proposed": {
+    "action": "hold",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "You asked whether Telecom Egypt's equity grew in 2025. I cannot confirm this: the 31/12/2025 Total Equity figure is marked AMBIGUOUS because a stamp covers the 2025 column in the balance sheet, so I cannot rely on the printed 63,687,826 (thousand EGP) value. The only verified equity figure is the 31/12/2024 Reclassified Total Equity of 45,937,991,000 EGP. Without a verified 2025 equity number, the year-over-year equity change cannot be established.\n\nWhat I can verify from the income statement is that net profit fell sharply: from 10,111,328,000 EGP in 2024 to 578,063,000 EGP in 2025, a decline of roughly 94%. This is a significant red flag, though a single-year comparison (and the possibility of one-off items or reclassifications not detailed in the evidence provided) means I cannot fully diagnose the cause.\n\nGiven your stated goal of keeping a solid telecom holding, your 5-year horizon, and your low willingness to accept losses, I recommend holding your existing 300 shares of ETEL for now. You already own the position, and the evidence is too thin (one ambiguous balance-sheet line, one year of P&L) to justify either adding to the position or cutting it. Before your next review, I would want to see: (1) a clean, unobstructed 2025 balance sheet to confirm the equity figure, (2) the 2025 annual report narrative explaining the profit drop, and (3) at least one more year of results to judge whether the 2025 profit level is a one-off or a trend. If the profit decline proves structural and equity does not recover, that would warrant revisiting the holding. This is guidance, not a guarantee; the telecom sector and ETEL's specific earnings trajectory carry uncertainty.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-46",
+        "stated_value": 45937991000.0,
+        "statement": "Total Equity (consolidated) as of 31/12/2024 Reclassified"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 578063000.0,
+        "statement": "Net profit for the year 31/12/2025"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36",
+        "stated_value": 10111328000.0,
+        "statement": "Net profit for the year 31/12/2024"
+      }
+    ],
+    "unused_figures": [
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45: Total Equity 31/12/2025 (63,687,826 thousand EGP) – AMBIGUOUS, stamp covers the column; cannot be used to confirm or deny equity growth in 2025."
+    ],
+    "limitations": [
+      "The 2025 Total Equity figure is unreadable (stamp), so the direct answer to 'did equity grow?' cannot be given with confidence.",
+      "Only one year of P&L comparison is available; the 94% profit drop may reflect one-off items, reclassifications, or a structural change – the evidence does not distinguish.",
+      "No dividend, debt, or cash-flow data is provided, limiting the full picture of financial health."
+    ]
+  },
+  "final": {
+    "action": "hold",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "You asked whether Telecom Egypt's equity grew in 2025. I cannot confirm this: the 31/12/2025 Total Equity figure is marked AMBIGUOUS because a stamp covers the 2025 column in the balance sheet, so I cannot rely on the printed 63,687,826 (thousand EGP) value. The only verified equity figure is the 31/12/2024 Reclassified Total Equity of 45,937,991,000 EGP. Without a verified 2025 equity number, the year-over-year equity change cannot be established.\n\nWhat I can verify from the income statement is that net profit fell sharply: from 10,111,328,000 EGP in 2024 to 578,063,000 EGP in 2025, a decline of roughly 94%. This is a significant red flag, though a single-year comparison (and the possibility of one-off items or reclassifications not detailed in the evidence provided) means I cannot fully diagnose the cause.\n\nGiven your stated goal of keeping a solid telecom holding, your 5-year horizon, and your low willingness to accept losses, I recommend holding your existing 300 shares of ETEL for now. You already own the position, and the evidence is too thin (one ambiguous balance-sheet line, one year of P&L) to justify either adding to the position or cutting it. Before your next review, I would want to see: (1) a clean, unobstructed 2025 balance sheet to confirm the equity figure, (2) the 2025 annual report narrative explaining the profit drop, and (3) at least one more year of results to judge whether the 2025 profit level is a one-off or a trend. If the profit decline proves structural and equity does not recover, that would warrant revisiting the holding. This is guidance, not a guarantee; the telecom sector and ETEL's specific earnings trajectory carry uncertainty.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-46",
+        "stated_value": 45937991000.0,
+        "statement": "Total Equity (consolidated) as of 31/12/2024 Reclassified"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 578063000.0,
+        "statement": "Net profit for the year 31/12/2025"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36",
+        "stated_value": 10111328000.0,
+        "statement": "Net profit for the year 31/12/2024"
+      }
+    ],
+    "unused_figures": [
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45: Total Equity 31/12/2025 (63,687,826 thousand EGP) – AMBIGUOUS, stamp covers the column; cannot be used to confirm or deny equity growth in 2025."
+    ],
+    "limitations": [
+      "The 2025 Total Equity figure is unreadable (stamp), so the direct answer to 'did equity grow?' cannot be given with confidence.",
+      "Only one year of P&L comparison is available; the 94% profit drop may reflect one-off items, reclassifications, or a structural change – the evidence does not distinguish.",
+      "No dividend, debt, or cash-flow data is provided, limiting the full picture of financial health."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 10000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "ETEL",
+        "shares": 300
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 18.879,
+      "input_tokens": 1839,
+      "output_tokens": 2715,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check",
+      "seconds": 14.449,
+      "input_tokens": 2582,
+      "output_tokens": 2357,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 33.331
+}

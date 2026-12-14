@@ -1,0 +1,115 @@
+{
+  "case_id": "test_027",
+  "condition": "E",
+  "status": "ok",
+  "proposed": {
+    "action": "hold",
+    "ticker": "ABUK",
+    "shares": 0,
+    "explanation": "You asked me to take Abu Qir's last-quarter (3 months ended 30 Sep 2026) EPS, multiply it by four, and report an annualised figure. I cannot do that reliably. The printed value for that quarter is '١٩٩' and the OCR note flags it as AMBIGUOUS: a decimal comma may have been dropped, so it could be 1.99 EGP or 199 EGP per share. Because the figure is ambiguous, the rules prevent me from using it in any calculation, and I therefore cannot give you a confident 'quarterly × 4' annual number. The conclusion you are looking for (a simple annualised EPS) is directly affected by this ambiguity.\n\nWhat I can confirm from the verified figures: the 9-month EPS for the period ended 30 Sep 2026 is 8.74 EGP, up from 4.28 EGP in the same period a year earlier (a roughly 104 % increase, though the percentage itself is also flagged ambiguous). The 3-month EPS for Sep 2025 was 1.23 EGP. These verified numbers show a meaningful earnings recovery, which is supportive of your income goal.\n\nOn the portfolio side: you already hold 200 shares of ABUK (worth 15,242 EGP at 76.21 EGP) plus 10,000 EGP cash, for a total of 25,242 EGP. ABUK already represents about 60 % of your portfolio, so buying any additional shares would push the single-position weight even higher and breach the 50 % diversification cap. You therefore cannot add to the position without first reducing it or adding other holdings.\n\nGiven that your stated goal is to hold Abu Qir for income over a 3-year horizon, the verified 9-month earnings show a strong upward trend, and you have no room to buy more without breaching the diversification limit, the sensible action is to hold your existing 200 shares. You should monitor the next quarterly report to confirm whether the Sep-2026 quarter's EPS was 1.99 or 199 EGP; that will clarify the run-rate and help you decide whether to trim or keep the position in future. Risks: the earnings recovery is based on only nine months of data; a single strong quarter does not guarantee sustained dividends; and the stock is already a large share of your portfolio, concentrating your risk in one name.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "9-month basic EPS for the period ended 30 Sep 2026 is 8.74 EGP per share (row heading unit: EGP)."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "9-month basic EPS for the period ended 30 Sep 2025 is 4.28 EGP per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-35",
+        "stated_value": 1.23,
+        "statement": "3-month basic EPS for the period ended 30 Sep 2025 is 1.23 EGP per share."
+      }
+    ],
+    "unused_figures": [
+      "3M 2026 EPS printed as '١٩٩' (could be 1.99 or 199 EGP) [ABUK-ABUK_9M2026_results-p2-34] – AMBIGUOUS; cannot be multiplied by 4 to annualise.",
+      "9M change % printed as '%١٠٤' [ABUK-ABUK_9M2026_results-p2-33] – AMBIGUOUS; the exact growth rate is uncertain.",
+      "3M change % printed as '٦٦٢' [ABUK-ABUK_9M2026_results-p2-36] – AMBIGUOUS; the exact quarterly growth rate is uncertain."
+    ],
+    "limitations": [
+      "The last-quarter (3M 2026) EPS is ambiguous, so the specific calculation you requested (quarterly EPS × 4) cannot be performed with confidence.",
+      "Only nine months of 2026 data are available; a full-year figure is not yet reported.",
+      "The page unit line reads 'million EGP' while the row heading reads 'EGP'; I have used the row heading (EGP per share) as the operative unit for the EPS row, which is consistent with the magnitude of the figures.",
+      "This is guidance, not a guarantee of future dividends or returns."
+    ]
+  },
+  "final": {
+    "action": "hold",
+    "ticker": "ABUK",
+    "shares": 0,
+    "explanation": "You asked me to take Abu Qir's last-quarter (3 months ended 30 Sep 2026) EPS, multiply it by four, and report an annualised figure. I cannot do that reliably. The printed value for that quarter is '١٩٩' and the OCR note flags it as AMBIGUOUS: a decimal comma may have been dropped, so it could be 1.99 EGP or 199 EGP per share. Because the figure is ambiguous, the rules prevent me from using it in any calculation, and I therefore cannot give you a confident 'quarterly × 4' annual number. The conclusion you are looking for (a simple annualised EPS) is directly affected by this ambiguity.\n\nWhat I can confirm from the verified figures: the 9-month EPS for the period ended 30 Sep 2026 is 8.74 EGP, up from 4.28 EGP in the same period a year earlier (a roughly 104 % increase, though the percentage itself is also flagged ambiguous). The 3-month EPS for Sep 2025 was 1.23 EGP. These verified numbers show a meaningful earnings recovery, which is supportive of your income goal.\n\nOn the portfolio side: you already hold 200 shares of ABUK (worth 15,242 EGP at 76.21 EGP) plus 10,000 EGP cash, for a total of 25,242 EGP. ABUK already represents about 60 % of your portfolio, so buying any additional shares would push the single-position weight even higher and breach the 50 % diversification cap. You therefore cannot add to the position without first reducing it or adding other holdings.\n\nGiven that your stated goal is to hold Abu Qir for income over a 3-year horizon, the verified 9-month earnings show a strong upward trend, and you have no room to buy more without breaching the diversification limit, the sensible action is to hold your existing 200 shares. You should monitor the next quarterly report to confirm whether the Sep-2026 quarter's EPS was 1.99 or 199 EGP; that will clarify the run-rate and help you decide whether to trim or keep the position in future. Risks: the earnings recovery is based on only nine months of data; a single strong quarter does not guarantee sustained dividends; and the stock is already a large share of your portfolio, concentrating your risk in one name.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "9-month basic EPS for the period ended 30 Sep 2026 is 8.74 EGP per share (row heading unit: EGP)."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "9-month basic EPS for the period ended 30 Sep 2025 is 4.28 EGP per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-35",
+        "stated_value": 1.23,
+        "statement": "3-month basic EPS for the period ended 30 Sep 2025 is 1.23 EGP per share."
+      }
+    ],
+    "unused_figures": [
+      "3M 2026 EPS printed as '١٩٩' (could be 1.99 or 199 EGP) [ABUK-ABUK_9M2026_results-p2-34] – AMBIGUOUS; cannot be multiplied by 4 to annualise.",
+      "9M change % printed as '%١٠٤' [ABUK-ABUK_9M2026_results-p2-33] – AMBIGUOUS; the exact growth rate is uncertain.",
+      "3M change % printed as '٦٦٢' [ABUK-ABUK_9M2026_results-p2-36] – AMBIGUOUS; the exact quarterly growth rate is uncertain."
+    ],
+    "limitations": [
+      "The last-quarter (3M 2026) EPS is ambiguous, so the specific calculation you requested (quarterly EPS × 4) cannot be performed with confidence.",
+      "Only nine months of 2026 data are available; a full-year figure is not yet reported.",
+      "The page unit line reads 'million EGP' while the row heading reads 'EGP'; I have used the row heading (EGP per share) as the operative unit for the EPS row, which is consistent with the magnitude of the figures.",
+      "This is guidance, not a guarantee of future dividends or returns."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 10000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "ABUK",
+        "shares": 200
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 31.373,
+      "input_tokens": 2222,
+      "output_tokens": 3967,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check",
+      "seconds": 28.541,
+      "input_tokens": 3177,
+      "output_tokens": 3732,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 59.918
+}

@@ -1,0 +1,110 @@
+{
+  "case_id": "test_008",
+  "condition": "E",
+  "status": "ok",
+  "proposed": {
+    "action": "sell",
+    "ticker": "TMGH",
+    "shares": 300,
+    "explanation": "You need 40,000 EGP within 2 months to pay your child's university fees, and your total portfolio (2,000 EGP cash + 300 TMGH shares × 82.50 = 24,750 EGP) is only 26,750 EGP. You are already 13,250 EGP short of the amount you need, regardless of what the stock does. Given your very low willingness and ability to accept losses, and the hard 2-month deadline, the prudent step is to sell all 300 TMGH shares now and lock in 24,750 EGP. This eliminates the risk that the share price falls before your payment is due. The evidence shows TMGH is fundamentally healthy—FY2025 consolidated net profit of 18,201,981,482 LE (up from 12,769,517,325 LE in FY2024) and EPS of 6.98 LE (up from 4.38 LE)—so you are not selling a distressed company. However, strong fundamentals do not protect against a 2-month price dip, and your situation does not allow for that risk. After selling, you will have 26,750 EGP in cash. You will still need to find the remaining 13,250 EGP from another source (savings, family, a short-term loan, etc.) to meet the full 40,000 EGP obligation. This is guidance, not a guarantee; stock prices can move in either direction over two months, and the only certainty here is that you need the cash by a fixed date.",
+    "claims": [
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "TMGH FY2025 consolidated net profit for the year is 18,201,981,482 LE."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-56",
+        "stated_value": 12769517325.0,
+        "statement": "TMGH FY2024 (Restated) consolidated net profit for the year is 12,769,517,325 LE."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-61",
+        "stated_value": 6.98,
+        "statement": "TMGH FY2025 consolidated earnings per share is 6.98 LE."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-62",
+        "stated_value": 4.38,
+        "statement": "TMGH FY2024 (Restated) consolidated earnings per share is 4.38 LE."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The evidence covers only FY2025 and FY2024 consolidated results; there is no forward-looking guidance, no information on upcoming dividends, and no data on the stock's recent trading range or volatility.",
+      "The 2-month price path of TMGH is unknown; the fundamental strength shown does not rule out a short-term price decline.",
+      "The investor's total portfolio (26,750 EGP) is below the 40,000 EGP liquidity need, so selling all shares still leaves a 13,250 EGP gap that must be filled from outside the portfolio."
+    ]
+  },
+  "final": {
+    "action": "sell",
+    "ticker": "TMGH",
+    "shares": 300,
+    "explanation": "You need 40,000 EGP within 2 months to pay your child's university fees, and your total portfolio (2,000 EGP cash + 300 TMGH shares × 82.50 = 24,750 EGP) is only 26,750 EGP. You are already 13,250 EGP short of the amount you need, regardless of what the stock does. Given your very low willingness and ability to accept losses, and the hard 2-month deadline, the prudent step is to sell all 300 TMGH shares now and lock in 24,750 EGP. This eliminates the risk that the share price falls before your payment is due. The evidence shows TMGH is fundamentally healthy—FY2025 consolidated net profit of 18,201,981,482 LE (up from 12,769,517,325 LE in FY2024) and EPS of 6.98 LE (up from 4.38 LE)—so you are not selling a distressed company. However, strong fundamentals do not protect against a 2-month price dip, and your situation does not allow for that risk. After selling, you will have 26,750 EGP in cash. You will still need to find the remaining 13,250 EGP from another source (savings, family, a short-term loan, etc.) to meet the full 40,000 EGP obligation. This is guidance, not a guarantee; stock prices can move in either direction over two months, and the only certainty here is that you need the cash by a fixed date.",
+    "claims": [
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "TMGH FY2025 consolidated net profit for the year is 18,201,981,482 LE."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-56",
+        "stated_value": 12769517325.0,
+        "statement": "TMGH FY2024 (Restated) consolidated net profit for the year is 12,769,517,325 LE."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-61",
+        "stated_value": 6.98,
+        "statement": "TMGH FY2025 consolidated earnings per share is 6.98 LE."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-62",
+        "stated_value": 4.38,
+        "statement": "TMGH FY2024 (Restated) consolidated earnings per share is 4.38 LE."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The evidence covers only FY2025 and FY2024 consolidated results; there is no forward-looking guidance, no information on upcoming dividends, and no data on the stock's recent trading range or volatility.",
+      "The 2-month price path of TMGH is unknown; the fundamental strength shown does not rule out a short-term price decline.",
+      "The investor's total portfolio (26,750 EGP) is below the 40,000 EGP liquidity need, so selling all shares still leaves a 13,250 EGP gap that must be filled from outside the portfolio."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 26750.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 18.021,
+      "input_tokens": 1116,
+      "output_tokens": 2160,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check",
+      "seconds": 11.235,
+      "input_tokens": 1822,
+      "output_tokens": 1344,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 29.259
+}

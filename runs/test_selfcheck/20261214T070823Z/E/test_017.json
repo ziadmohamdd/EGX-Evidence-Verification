@@ -1,0 +1,119 @@
+{
+  "case_id": "test_017",
+  "condition": "E",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "COMI",
+    "shares": 117,
+    "explanation": "COMI (CIB) earned far more than EFID (Edita) in 2025. COMI's net profit was 82,258,815,000 EGP (printed as 82,258,815 in EGP thousands), while EFID's net profit was 2,695,301,670 EGP. COMI out-earned EFID by approximately 79,563,513,330 EGP — roughly 30 times more. Since your goal is to pick the more profitable company, COMI is the clear choice based on the available evidence. I recommend buying 117 shares of COMI at 128 EGP each (total 14,976 EGP), leaving 15,024 EGP in cash. This keeps COMI at about 49.9% of your total portfolio value, respecting the 50% single-company diversification limit. Note: this comparison is based solely on absolute net profit; we do not have revenue, equity, or per-share data to assess profit margins or return on equity, so 'more profitable' here means larger absolute earnings. There is inherent uncertainty in projecting future performance from a single year's results, and a 5-year horizon means earnings could shift. Your medium risk tolerance is respected by keeping roughly half the portfolio in cash.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815.0,
+        "statement": "COMI net profit for the year Dec 31, 2025, printed as 82,258,815 in EGP thousands = 82,258,815,000 EGP"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID net profit for the year 31 December 2025, printed as 2,695,301,670 in EGP = 2,695,301,670 EGP"
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "Comparison is based on absolute net profit only; no revenue, equity, or per-share metrics are available to assess margins or returns.",
+      "A single year's profit does not guarantee future performance over a 5-year horizon.",
+      "No dividend, share-count, or valuation data is provided to assess total shareholder return."
+    ]
+  },
+  "final": {
+    "action": "buy",
+    "ticker": "COMI",
+    "shares": 117,
+    "explanation": "COMI (CIB) earned far more than EFID (Edita) in 2025. COMI's net profit was 82,258,815,000 EGP (printed as 82,258,815 in EGP thousands), while EFID's net profit was 2,695,301,670 EGP. COMI out-earned EFID by approximately 79,563,513,330 EGP — roughly 30 times more. Since your goal is to pick the more profitable company, COMI is the clear choice based on the available evidence. I recommend buying 117 shares of COMI at 128 EGP each (total 14,976 EGP), leaving 15,024 EGP in cash. This keeps COMI at about 49.9% of your total portfolio value (30,000 EGP), respecting the 50% single-company diversification limit. Note: this comparison is based solely on absolute net profit; we do not have revenue, equity, or per-share data to assess profit margins or return on equity, so 'more profitable' here means larger absolute earnings. There is inherent uncertainty in projecting future performance from a single year's results, and a 5-year horizon means earnings could shift. Your medium risk tolerance is respected by keeping roughly half the portfolio in cash.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815000.0,
+        "statement": "COMI net profit for the year Dec 31, 2025, printed as 82,258,815 in EGP thousands = 82,258,815,000 EGP"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID net profit for the year 31 December 2025, printed as 2,695,301,670 in EGP = 2,695,301,670 EGP"
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "Comparison is based on absolute net profit only; no revenue, equity, or per-share metrics are available to assess margins or returns.",
+      "A single year's profit does not guarantee future performance over a 5-year horizon.",
+      "No dividend, share-count, or valuation data is provided to assess total shareholder return."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 15024.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 117
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "rule": "self_check",
+        "detail": "The stated_value is 82,258,815.0 but the report's unit is 'EGP thousands', so the value in whole pounds should be 82,258,815,000. The thousands multiplier was not applied to the stated_value in the claims array."
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 14.569,
+      "input_tokens": 1504,
+      "output_tokens": 2204,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check",
+      "seconds": 19.351,
+      "input_tokens": 1966,
+      "output_tokens": 2024,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 20.357,
+      "input_tokens": 2357,
+      "output_tokens": 1162,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check_after_revision",
+      "seconds": 10.305,
+      "input_tokens": 1978,
+      "output_tokens": 1245,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 64.585
+}

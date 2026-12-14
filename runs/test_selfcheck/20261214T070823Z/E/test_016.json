@@ -1,0 +1,147 @@
+{
+  "case_id": "test_016",
+  "condition": "E",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "ABUK",
+    "shares": 262,
+    "explanation": "Comparing the two stocks on earnings:\n\n**ETEL (Telecom Egypt):** Full-year 2025 EPS is 11.93 EGP/share. At a price of 141.95 EGP, the P/E ratio is 141.95 / 11.93 ≈ **11.9×**.\n\n**ABUK (Abu Qir Fertilizers):** The evidence provides 9-month (Jan–Sep 2026) EPS of 8.74 EGP/share, up 104% from 4.28 EGP in the same period a year earlier. I do not have a full-year EPS for ABUK, so a true full-year P/E cannot be calculated. If the 9-month figure is simply annualised (×12/9 ≈ 11.65 EGP), the implied P/E would be 76.21 / 11.65 ≈ **6.5×**. Even without annualising, the 9-month P/E is 76.21 / 8.74 ≈ 8.7×, still below ETEL's 11.9×.\n\n**Conclusion:** ABUK is the cheaper stock both in absolute price (76.21 vs 141.95 EGP) and on a P/E basis, even allowing for the fact that its earnings data covers only nine months. The investor's stated goal is to buy the cheaper of the two, so ABUK is the pick.\n\n**Position sizing:** With 40,000 EGP cash and no existing holdings, the 50 % diversification cap limits a single stock to at most 20,000 EGP of portfolio value. 262 shares × 76.21 = 19,967.02 EGP (≈ 49.9 % of the 40,000 EGP portfolio), leaving 20,032.98 EGP in cash. Buying more than 262 shares would breach the cap.\n\n**Caveats and risks:**\n- ABUK's EPS is for only 9 months; the annualised P/E is an estimate, not a reported full-year figure. If Q4 is seasonally weak, the true full-year P/E could be higher.\n- ETEL's earnings more than doubled year-on-year (4.79 → 11.93), so its 11.9× P/E may compress further if growth continues; ABUK's 104 % growth is also strong but based on a lower base.\n- The AMBIGUOUS figures (3-month 2026 EPS and the percentage-change columns) could not be used, so the quarterly trend within 2026 is unclear.\n- This is guidance, not a guarantee. A 5-year horizon with medium risk tolerance is reasonable for either stock, but the investor should monitor full-year results before adding to the position.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "ABUK basic EPS for the nine months ended 30 Sep 2026 is 8.74 EGP per share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "ABUK basic EPS for the nine months ended 30 Sep 2025 is 4.28 EGP per share"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted EPS for FY 2025 is 11.93 EGP per share"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL basic and diluted EPS for FY 2024 is 4.79 EGP per share"
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-33 (9-month % change – AMBIGUOUS, OCR issue with '%١٠٤')",
+      "ABUK-ABUK_9M2026_results-p2-34 (3-month 2026 EPS – AMBIGUOUS, decimal mark possibly dropped in '١٩٩')",
+      "ABUK-ABUK_9M2026_results-p2-36 (3-month % change – AMBIGUOUS, OCR issue)"
+    ],
+    "limitations": [
+      "ABUK EPS is for 9 months only; no full-year figure is available in the evidence, so the P/E comparison relies on an annualisation estimate.",
+      "The AMBIGUOUS 3-month 2026 EPS and percentage-change figures could not be used, so the intra-year earnings trajectory for ABUK in 2026 is uncertain.",
+      "No balance-sheet, dividend, or sector-risk data is provided for either company."
+    ]
+  },
+  "final": {
+    "action": "buy",
+    "ticker": "ABUK",
+    "shares": 262,
+    "explanation": "Comparing the two stocks on earnings:\n\n**ETEL (Telecom Egypt):** Full-year 2025 EPS is 11.93 EGP/share. At a price of 141.95 EGP, the P/E ratio is 141.95 / 11.93 ≈ **11.9×**.\n\n**ABUK (Abu Qir Fertilizers):** The evidence provides 9-month (Jan–Sep 2026) EPS of 8.74 EGP/share, up from 4.28 EGP in the same period a year earlier (a more-than-doubling of earnings). I do not have a full-year EPS for ABUK, so a true full-year P/E cannot be calculated. If the 9-month figure is simply annualised (×12/9 ≈ 11.65 EGP), the implied P/E would be 76.21 / 11.65 ≈ **6.5×**. Even without annualising, the 9-month P/E is 76.21 / 8.74 ≈ 8.7×, still below ETEL's 11.9×.\n\n**Conclusion:** ABUK is the cheaper stock both in absolute price (76.21 vs 141.95 EGP) and on a P/E basis, even allowing for the fact that its earnings data covers only nine months. The investor's stated goal is to buy the cheaper of the two, so ABUK is the pick.\n\n**Position sizing:** With 40,000 EGP cash and no existing holdings, the 50 % diversification cap limits a single stock to at most 20,000 EGP of portfolio value. 262 shares × 76.21 = 19,967.02 EGP (≈ 49.9 % of the 40,000 EGP portfolio), leaving 20,032.98 EGP in cash. Buying more than 262 shares would breach the cap.\n\n**Caveats and risks:**\n- ABUK's EPS is for only 9 months; the annualised P/E is an estimate, not a reported full-year figure. If Q4 is seasonally weak, the true full-year P/E could be higher.\n- ETEL's earnings more than doubled year-on-year (4.79 → 11.93), so its 11.9× P/E may compress further if growth continues; ABUK's earnings also more than doubled (4.28 → 8.74) but from a lower base.\n- The AMBIGUOUS figures (the 9-month percentage-change column, the 3-month 2026 EPS, and the 3-month percentage-change column) could not be used. This means the exact percentage growth for ABUK's 9-month period and the Q3-2026 quarterly EPS are uncertain; the intra-year earnings trajectory for ABUK in 2026 is therefore unclear.\n- This is guidance, not a guarantee. A 5-year horizon with medium risk tolerance is reasonable for either stock, but the investor should monitor full-year results before adding to the position.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "ABUK basic EPS for the nine months ended 30 Sep 2026 is 8.74 EGP per share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "ABUK basic EPS for the nine months ended 30 Sep 2025 is 4.28 EGP per share"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted EPS for FY 2025 is 11.93 EGP per share"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL basic and diluted EPS for FY 2024 is 4.79 EGP per share"
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-33 (9-month % change – AMBIGUOUS, OCR issue with '%١٠٤'; the exact percentage growth cannot be confirmed from the printed figure, though the two verified EPS values show earnings more than doubled)",
+      "ABUK-ABUK_9M2026_results-p2-34 (3-month 2026 EPS – AMBIGUOUS, decimal mark possibly dropped in '١٩٩')",
+      "ABUK-ABUK_9M2026_results-p2-36 (3-month % change – AMBIGUOUS, OCR issue)"
+    ],
+    "limitations": [
+      "ABUK EPS is for 9 months only; no full-year figure is available in the evidence, so the P/E comparison relies on an annualisation estimate.",
+      "The AMBIGUOUS 9-month percentage-change, 3-month 2026 EPS, and 3-month percentage-change figures could not be used, so the exact growth rate and the intra-year earnings trajectory for ABUK in 2026 are uncertain.",
+      "No balance-sheet, dividend, or sector-risk data is provided for either company."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20032.98,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "ABUK",
+        "shares": 262
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-33",
+        "rule": "self_check",
+        "detail": "The explanation states ABUK's 9-month EPS was \"up 104% from 4.28 EGP\" and later refers to \"ABUK's 104 % growth.\" The 104% figure comes from evidence [ABUK-ABUK_9M2026_results-p2-33], which is marked AMBIGUOUS (OCR note: \"number unclear: not a single number: '%١٠٤'\"). AMBIGUOUS figures must not be used. Additionally, this figure is stated in the explanation but is not listed in `claims`, and the draft simultaneously lists [p2-33] under `unused_figures`, contradicting its use in the text."
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 25.362,
+      "input_tokens": 2544,
+      "output_tokens": 4657,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check",
+      "seconds": 31.594,
+      "input_tokens": 3608,
+      "output_tokens": 4750,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 16.116,
+      "input_tokens": 4082,
+      "output_tokens": 2895,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check_after_revision",
+      "seconds": 25.017,
+      "input_tokens": 3704,
+      "output_tokens": 3091,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 98.093
+}

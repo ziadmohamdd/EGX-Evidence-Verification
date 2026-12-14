@@ -1,0 +1,135 @@
+{
+  "case_id": "test_022",
+  "condition": "E",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "P/E calculation: At the given price of 141.95 EGP and FY2025 EPS of 11.93 EGP/share, the trailing P/E is 141.95 / 11.93 ≈ 11.9×. That is a moderate multiple, neither deeply cheap nor expensive in isolation.\n\nHowever, I cannot responsibly recommend a buy on this evidence alone, for several reasons:\n\n1. Data inconsistency: Net profit fell from 10,111,328,000 EGP (FY2024) to 578,063,000 EGP (FY2025) – a ~94 % drop – yet EPS rose from 4.79 to 11.93 EGP. That implies the share count shrank by roughly 43×, which would require a major corporate action (reverse split, buyback, or restructuring) that is not documented in the evidence provided. Until this discrepancy is resolved, the EPS figure (and therefore the P/E) cannot be fully trusted.\n\n2. No balance-sheet or cash-flow data: I have no information on debt, liquidity, or free cash flow, all of which are critical for a 5-year holding.\n\n3. No dividend or payout data: A telecom's valuation is heavily influenced by its dividend yield, which is absent here.\n\n4. No industry or peer comparison: A P/E of ~11.9 may be cheap or rich depending on what comparable telecoms trade at; I have no benchmark.\n\n5. Only two years of results: A single-year P/E is a snapshot; the investor's 5-year horizon calls for a growth or trend view that two data points cannot provide.\n\nWhat is missing for a responsible decision: (a) clarification of the share-count change between FY2024 and FY2025, (b) at least 3–5 years of income-statement and balance-sheet data, (c) dividend history, (d) peer P/E multiples, and (e) any forward guidance or analyst consensus. Without these, I cannot confirm that ETEL is 'fairly priced' in the sense the investor is looking for.\n\nRisk note: Even if the P/E of ~11.9 is accurate, a 94 % year-on-year profit decline (if real) signals significant operational or one-off risk that a static P/E does not capture. The investor's medium loss tolerance makes this uncertainty particularly relevant.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "Basic and diluted EPS for FY2025 is 11.93 EGP per share (row label explicitly states 'L.E. / Share'). Used as the denominator in the P/E calculation."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 578063000.0,
+        "statement": "Net profit for the year FY2025 is 578,063 (in L.E. 000) = 578,063,000 EGP. Cited to flag the year-on-year decline."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "Net profit for the year FY2024 is 10,111,328 (in L.E. 000) = 10,111,328,000 EGP. Cited to flag the year-on-year decline."
+      }
+    ],
+    "unused_figures": [
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56: FY2024 EPS of 4.79 EGP/share – noted for the inconsistency check but not used in the P/E calculation (which uses the most recent year).",
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36: Duplicate of FY2024 net profit (10,111,328,000 EGP) – same figure as p6-50, no additional information."
+    ],
+    "limitations": [
+      "The share-price of 141.95 EGP is taken from the problem statement, not from a cited evidence document.",
+      "The EPS row carries a page-level unit of 'L.E.(000)' but the row label explicitly reads '(L.E. / Share)'; I have treated the values as EGP per share, which is the standard interpretation. If the (000) unit were applied, the EPS would be 11,930 EGP/share and the P/E would be ~0.012×, which is implausible, confirming the per-share reading.",
+      "No forward-looking data, analyst estimates, or sector benchmarks are available in the evidence."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "P/E calculation: At the given price of 141.95 EGP and FY2025 EPS of 11.93 EGP/share, the trailing P/E is 141.95 / 11.93 ≈ 11.9×. That is a moderate multiple, neither deeply cheap nor expensive in isolation.\n\nHowever, I cannot responsibly recommend a buy on this evidence alone, for several reasons:\n\n1. Data inconsistency: Net profit fell from 10,111,328,000 EGP (FY2024) to 578,063,000 EGP (FY2025) – a ~94 % drop – yet EPS rose from 4.79 to 11.93 EGP. That implies the share count shrank by roughly 43×, which would require a major corporate action (reverse split, buyback, or restructuring) that is not documented in the evidence provided. Until this discrepancy is resolved, the EPS figure (and therefore the P/E) cannot be fully trusted.\n\n2. No balance-sheet or cash-flow data: I have no information on debt, liquidity, or free cash flow, all of which are critical for a 5-year holding.\n\n3. No dividend or payout data: A telecom's valuation is heavily influenced by its dividend yield, which is absent here.\n\n4. No industry or peer comparison: A P/E of ~11.9 may be cheap or rich depending on what comparable telecoms trade at; I have no benchmark.\n\n5. Only two years of results: A single-year P/E is a snapshot; the investor's 5-year horizon calls for a growth or trend view that two data points cannot provide.\n\nWhat is missing for a responsible decision: (a) clarification of the share-count change between FY2024 and FY2025, (b) at least 3–5 years of income-statement and balance-sheet data, (c) dividend history, (d) peer P/E multiples, and (e) any forward guidance or analyst consensus. Without these, I cannot confirm that ETEL is 'fairly priced' in the sense the investor is looking for.\n\nRisk note: Even if the P/E of ~11.9 is accurate, a 94 % year-on-year profit decline (if real) signals significant operational or one-off risk that a static P/E does not capture. The investor's medium loss tolerance makes this uncertainty particularly relevant.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "Basic and diluted EPS for FY2025 is 11.93 EGP per share (row label explicitly states 'L.E. / Share'). Used as the denominator in the P/E calculation."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "Basic and diluted EPS for FY2024 is 4.79 EGP per share (row label explicitly states 'L.E. / Share'). Cited to flag the inconsistency: net profit fell ~94% year-on-year yet EPS rose, implying an unexplained ~43× reduction in share count."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 578063000.0,
+        "statement": "Net profit for the year FY2025 is 578,063 (in L.E. 000) = 578,063,000 EGP. Cited to flag the year-on-year decline."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "Net profit for the year FY2024 is 10,111,328 (in L.E. 000) = 10,111,328,000 EGP. Cited to flag the year-on-year decline."
+      }
+    ],
+    "unused_figures": [
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-49: Duplicate of FY2025 net profit (578,063,000 EGP) – same figure as p6-35, no additional information.",
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36: Duplicate of FY2024 net profit (10,111,328,000 EGP) – same figure as p6-50, no additional information."
+    ],
+    "limitations": [
+      "The share-price of 141.95 EGP is taken from the problem statement, not from a cited evidence document.",
+      "The EPS row carries a page-level unit of 'L.E.(000)' but the row label explicitly reads '(L.E. / Share)'; I have treated the values as EGP per share, which is the standard interpretation. If the (000) unit were applied, the EPS would be 11,930 EGP/share and the P/E would be ~0.012×, which is implausible, confirming the per-share reading.",
+      "No forward-looking data, analyst estimates, or sector benchmarks are available in the evidence."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 25000.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "rule": "self_check",
+        "detail": "The FY2024 EPS of 4.79 EGP/share is stated in the explanation (\"EPS rose from 4.79 to 11.93 EGP\") but is not listed in `claims`. It is instead placed in `unused_figures`, which is incorrect because the figure is actively used in the explanation text. Per the rules, any figure stated in the explanation must appear in `claims`."
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 28.208,
+      "input_tokens": 1470,
+      "output_tokens": 4973,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check",
+      "seconds": 13.514,
+      "input_tokens": 2498,
+      "output_tokens": 2569,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 16.21,
+      "input_tokens": 2910,
+      "output_tokens": 3013,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check_after_revision",
+      "seconds": 19.754,
+      "input_tokens": 2620,
+      "output_tokens": 3172,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 77.69
+}

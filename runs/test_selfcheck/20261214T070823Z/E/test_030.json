@@ -1,0 +1,249 @@
+{
+  "case_id": "test_030",
+  "condition": "E",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "ABUK",
+    "shares": 393,
+    "explanation": "RANKING BY P/E (lower = cheaper):\n1. ETEL: 76.21 / 11.93 = 6.39×\n2. ABUK: 76.21 / (8.74 × 12/9) ≈ 6.54× (annualised 9-month EPS)\n3. EFID: 20.40 / 2.18 = 9.36×\n4. TMGH: 82.50 / 6.98 = 11.82×\n\nRANKING BY PROFIT GROWTH (YoY):\n1. ABUK: (8.74 − 4.28) / 4.28 ≈ +104% (9-month basis)\n2. EFID: (2,695,301,670 − 1,606,727,698) / 1,606,727,698 ≈ +68%\n3. TMGH: (18,201,981,482 − 12,769,517,325) / 12,769,517,325 ≈ +43%\n4. ETEL: (578,063,000 − 10,111,328,000) / 10,111,328,000 ≈ −94%\n\nSUGGESTED 4-STOCK SPLIT OF 100,000 EGP:\n• ABUK – 393 sh × 76.21 = 29,951 EGP (~30%)\n• EFID – 1,372 sh × 20.40 = 27,989 EGP (~28%)\n• TMGH – 303 sh × 82.50 = 24,998 EGP (~25%)\n• ETEL – 119 sh × 141.95 = 16,892 EGP (~17%)\nTotal invested ≈ 99,830 EGP; residual cash ≈ 170 EGP.\n\nI recommend starting with ABUK (393 shares) because it combines the lowest P/E with the highest profit growth. The remaining three positions can be added in subsequent trades to complete the four-stock portfolio.\n\nKEY CAVEATS:\n• ETEL's reported net profit fell ~94% YoY, yet its EPS more than doubled (4.79 → 11.93). This internal inconsistency makes the P/E of 6.39 unreliable; I have weighted ETEL the smallest (17%) to limit exposure to a possible data or accounting anomaly.\n• ABUK evidence covers only the first nine months of 2026; the annualised P/E is an approximation. Full-year results may differ.\n• All four companies show positive earnings growth (except ETEL), which supports a 7+ year holding horizon, but past growth does not guarantee future performance.\n• No single position exceeds 50% of the 100,000 EGP portfolio, satisfying the diversification cap.\n• This is guidance, not a guarantee. Market, sector, and company-specific risks remain.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 578063000.0,
+        "statement": "ETEL net profit FY2025 = 578,063 × 1,000 = 578,063,000 EGP"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "ETEL net profit FY2024 = 10,111,328 × 1,000 = 10,111,328,000 EGP"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic & diluted EPS FY2025 = 11.93 EGP/share"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL basic & diluted EPS FY2024 = 4.79 EGP/share"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit FY2025 = 2,695,301,670 EGP"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-37",
+        "stated_value": 1606727698.0,
+        "statement": "EFID consolidated net profit FY2024 = 1,606,727,698 EGP"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38",
+        "stated_value": 2.18,
+        "statement": "EFID basic & diluted EPS FY2025 = 2.18 EGP/share"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39",
+        "stated_value": 1.09,
+        "statement": "EFID basic & diluted EPS FY2024 = 1.09 EGP/share"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "TMGH consolidated net profit FY2025 = 18,201,981,482 EGP"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-56",
+        "stated_value": 12769517325.0,
+        "statement": "TMGH consolidated net profit FY2024 (restated) = 12,769,517,325 EGP"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-61",
+        "stated_value": 6.98,
+        "statement": "TMGH EPS FY2025 = 6.98 EGP/share"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-62",
+        "stated_value": 4.38,
+        "statement": "TMGH EPS FY2024 (restated) = 4.38 EGP/share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "ABUK basic EPS 9M ended 30 Sep 2026 = 8.74 EGP/share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "ABUK basic EPS 9M ended 30 Sep 2025 = 4.28 EGP/share"
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-33 (9M change % = 104%, AMBIGUOUS – OCR decimal issue)",
+      "ABUK-ABUK_9M2026_results-p2-34 (Q3 2026 EPS = 1.99, AMBIGUOUS – decimal may be dropped)",
+      "ABUK-ABUK_9M2026_results-p2-36 (Q3 change % = 662%, AMBIGUOUS – OCR decimal issue)"
+    ],
+    "limitations": [
+      "ABUK P/E is annualised from 9-month data; full-year 2026 results are not yet available.",
+      "ETEL's net profit and EPS move in opposite directions (profit −94%, EPS +149%), creating an internal inconsistency that undermines confidence in the 6.39× P/E.",
+      "No balance-sheet, cash-flow, or dividend data is provided; the analysis is limited to earnings and P/E.",
+      "The AMBIGUOUS ABUK figures (Q3 EPS, change percentages) could not be used; conclusions about ABUK's quarterly momentum are therefore unavailable."
+    ]
+  },
+  "final": {
+    "action": "buy",
+    "ticker": "ABUK",
+    "shares": 393,
+    "explanation": "CORRECTED P/E RANKING (lower = cheaper):\n1. ABUK: 76.21 / (8.74 × 12/9) = 76.21 / 11.65 ≈ 6.54× (annualised 9-month EPS)\n2. EFID: 20.40 / 2.18 = 9.36×\n3. TMGH: 82.50 / 6.98 = 11.82×\n4. ETEL: 141.95 / 11.93 = 11.90×\n\n(Note: the previous draft mistakenly used ABUK's price of 76.21 for ETEL, giving a false 6.39×. ETEL's actual price is 141.95 EGP, placing it last in the P/E ranking.)\n\nPROFIT GROWTH RANKING (YoY):\n1. ABUK: (8.74 − 4.28) / 4.28 ≈ +104% (9-month basis)\n2. EFID: (2,695,301,670 − 1,606,727,698) / 1,606,727,698 ≈ +68%\n3. TMGH: (18,201,981,482 − 12,769,517,325) / 12,769,517,325 ≈ +43%\n4. ETEL: (578,063,000 − 10,111,328,000) / 10,111,328,000 ≈ −94%\n\nSUGGESTED 4-STOCK SPLIT OF 100,000 EGP:\n• ABUK – 393 sh × 76.21 = 29,951 EGP (~30%)\n• EFID – 1,372 sh × 20.40 = 27,989 EGP (~28%)\n• TMGH – 303 sh × 82.50 = 24,998 EGP (~25%)\n• ETEL – 119 sh × 141.95 = 16,892 EGP (~17%)\nTotal invested ≈ 99,830 EGP; residual cash ≈ 170 EGP.\n\nI recommend starting with ABUK (393 shares) because it combines the lowest P/E (6.54×) with the highest profit growth (+104%). The remaining three positions can be added in subsequent trades to complete the four-stock portfolio.\n\nKEY CAVEATS:\n• ETEL's reported net profit fell ~94% YoY (10.1 bn → 578 m EGP), yet its EPS more than doubled (4.79 → 11.93). This internal inconsistency (implying a ~98% reduction in shares outstanding) makes the 11.90× P/E unreliable. I have weighted ETEL the smallest (17%) to limit exposure to a possible data or accounting anomaly.\n• ABUK evidence covers only the first nine months of 2026; the annualised P/E is an approximation. Full-year results may differ.\n• All four companies show positive earnings growth (except ETEL), which supports a 7+ year holding horizon, but past growth does not guarantee future performance.\n• No single position exceeds 50% of the 100,000 EGP portfolio, satisfying the diversification cap.\n• This is guidance, not a guarantee. Market, sector, and company-specific risks remain.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 578063000.0,
+        "statement": "ETEL net profit FY2025 = 578,063 × 1,000 = 578,063,000 EGP"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "ETEL net profit FY2024 = 10,111,328 × 1,000 = 10,111,328,000 EGP"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic & diluted EPS FY2025 = 11.93 EGP/share"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL basic & diluted EPS FY2024 = 4.79 EGP/share"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit FY2025 = 2,695,301,670 EGP"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-37",
+        "stated_value": 1606727698.0,
+        "statement": "EFID consolidated net profit FY2024 = 1,606,727,698 EGP"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38",
+        "stated_value": 2.18,
+        "statement": "EFID basic & diluted EPS FY2025 = 2.18 EGP/share"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39",
+        "stated_value": 1.09,
+        "statement": "EFID basic & diluted EPS FY2024 = 1.09 EGP/share"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "TMGH consolidated net profit FY2025 = 18,201,981,482 EGP"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-56",
+        "stated_value": 12769517325.0,
+        "statement": "TMGH consolidated net profit FY2024 (restated) = 12,769,517,325 EGP"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-61",
+        "stated_value": 6.98,
+        "statement": "TMGH EPS FY2025 = 6.98 EGP/share"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-62",
+        "stated_value": 4.38,
+        "statement": "TMGH EPS FY2024 (restated) = 4.38 EGP/share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "ABUK basic EPS 9M ended 30 Sep 2026 = 8.74 EGP/share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "ABUK basic EPS 9M ended 30 Sep 2025 = 4.28 EGP/share"
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-33 (9M change % = 104%, AMBIGUOUS – OCR decimal issue)",
+      "ABUK-ABUK_9M2026_results-p2-34 (Q3 2026 EPS = 1.99, AMBIGUOUS – decimal may be dropped)",
+      "ABUK-ABUK_9M2026_results-p2-36 (Q3 change % = 662%, AMBIGUOUS – OCR decimal issue)"
+    ],
+    "limitations": [
+      "ABUK P/E is annualised from 9-month data; full-year 2026 results are not yet available.",
+      "ETEL's net profit and EPS move in opposite directions (profit −94%, EPS +149%), creating an internal inconsistency that undermines confidence in the 11.90× P/E.",
+      "No balance-sheet, cash-flow, or dividend data is provided; the analysis is limited to earnings and P/E.",
+      "The AMBIGUOUS ABUK figures (Q3 EPS, change percentages) could not be used; conclusions about ABUK's quarterly momentum are therefore unavailable."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 70049.47,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "ABUK",
+        "shares": 393
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "rule": "self_check",
+        "detail": "The explanation calculates ETEL's P/E as 76.21 / 11.93 = 6.39×, but 76.21 EGP is ABUK's share price, not ETEL's. ETEL's share price at the cutoff is 141.95 EGP. The correct ETEL P/E is 141.95 / 11.93 ≈ 11.90×. This error changes the P/E ranking: the correct order is ABUK (6.54×), EFID (9.36×), TMGH (11.82×), ETEL (11.90×), not the order presented (ETEL first at 6.39×). The caveat section also repeats the incorrect 'P/E of 6.39' for ETEL."
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 65.04,
+      "input_tokens": 4557,
+      "output_tokens": 9117,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check",
+      "seconds": 41.066,
+      "input_tokens": 6654,
+      "output_tokens": 5653,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 39.754,
+      "input_tokens": 7165,
+      "output_tokens": 5368,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check_after_revision",
+      "seconds": 37.228,
+      "input_tokens": 6772,
+      "output_tokens": 5294,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 183.092
+}

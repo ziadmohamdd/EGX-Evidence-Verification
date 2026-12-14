@@ -1,0 +1,158 @@
+{
+  "case_id": "test_007",
+  "condition": "E",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "CIB",
+    "shares": 0,
+    "explanation": "The evidence provided in this report is for a company identified as **COMI**, not for **CIB** (Commercial International Bank). I cannot use COMI's financials to assess whether CIB shares are a good buy, because they are different listed entities. Without CIB-specific financials (income statement, balance sheet, EPS, share count, etc.) and a CIB share price, I have no basis to judge CIB's valuation or earnings trajectory. Therefore I must return *insufficient_evidence* for CIB.\n\nA few additional points for your consideration, independent of the missing data:\n\n1. **Concentration risk.** You asked whether to put *all* 200,000 EGP into a single stock. Even if CIB's fundamentals were attractive, a 100 % single-stock position is inconsistent with your stated medium risk tolerance and 5-year horizon. A diversified approach (several positions, or a mix of equities and other instruments) would better protect you against company-specific shocks.\n\n2. **\"Biggest\" ≠ \"best buy.\"** Being the largest private bank does not guarantee the shares are fairly or attractively priced. You would need to compare CIB's current price to its earnings, book value, and growth outlook to judge value.\n\n3. **What I would need to make a call on CIB:** CIB's latest audited or condensed financial statements (net profit, EPS, total equity, customer deposits), the current CIB share price, and ideally a peer comparison. Once you can supply CIB-specific evidence, I can run the same analysis I would for any listed name.\n\nIn the meantime, keeping your 200,000 EGP in cash (or a short-term, low-risk instrument) while you gather CIB-specific data is the prudent step. This is guidance, not a guarantee of returns; all equity investments carry the risk of loss.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815.0,
+        "statement": "COMI net profit for the year, Dec 31 2025, in EGP thousands as printed"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732.0,
+        "statement": "COMI net profit for the year, Dec 31 2024, in EGP thousands as printed"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "COMI basic EPS, Dec 31 2025, as printed (per-share figure; page unit 'EGP thousands' does not logically apply to a per-share metric)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-54",
+        "stated_value": 231486342.0,
+        "statement": "COMI total equity and net profit for the year (consolidated), Dec 31 2025, in EGP thousands as printed"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-28",
+        "stated_value": 1110395693.0,
+        "statement": "COMI due to customers (consolidated), Dec 31 2025, in EGP thousands as printed"
+      }
+    ],
+    "unused_figures": [
+      "COMI basic EPS Dec 31 2024 (14.72) – not used because the evidence pertains to COMI, not CIB",
+      "COMI total equity and net profit Dec 31 2024 (152,636,272,000 EGP) – not used for the same reason",
+      "COMI due to customers Dec 31 2024 (972,595,958,000 EGP) – not used for the same reason"
+    ],
+    "limitations": [
+      "All evidence supplied is for the ticker COMI; no CIB-specific financial data or CIB share price was provided.",
+      "The EPS line carries the page-level unit 'EGP thousands', which is inconsistent with a per-share figure; I treated it as 18.25 EGP/share, but this is an interpretation, not a verified figure.",
+      "No information on CIB's share count, dividend policy, peer multiples, or current share price was available."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "CIB",
+    "shares": 0,
+    "explanation": "The evidence supplied in this report is for a company identified as **COMI**, not for **CIB** (Commercial International Bank). Because the two are different listed entities, I cannot use COMI's financials to judge whether CIB shares are a good buy. Without CIB-specific financial statements (net profit, EPS, total equity, customer deposits), a CIB share price, and ideally peer comparisons, I have no basis to assess CIB's valuation or earnings trajectory. I therefore return *insufficient_evidence* for CIB.\n\nA few important points for your consideration, independent of the missing data:\n\n1. **Concentration risk.** You asked whether to put *all* 200,000 EGP into a single stock. Even if CIB's fundamentals were attractive, a 100 % single-stock position is inconsistent with your stated medium risk tolerance and 5-year horizon. A diversified approach (several positions, or a mix of equities and other instruments) would better protect you against company-specific shocks.\n\n2. **\"Biggest\" ≠ \"best buy.\"** Being the largest private bank does not guarantee the shares are fairly or attractively priced. You would need to compare CIB's current price to its earnings, book value, and growth outlook to judge value.\n\n3. **What I would need to make a call on CIB:** CIB's latest audited or condensed financial statements (net profit, EPS, total equity, customer deposits), the current CIB share price, and ideally a peer comparison. Once you can supply CIB-specific evidence, I can run the same analysis I would for any listed name.\n\nIn the meantime, keeping your 200,000 EGP in cash (or a short-term, low-risk instrument) while you gather CIB-specific data is the prudent step. This is guidance, not a guarantee of returns; all equity investments carry the risk of loss.",
+    "claims": [],
+    "unused_figures": [
+      "COMI net profit for the year, Dec 31 2025: 82,258,815,000 EGP (82,258,815 × 1,000) – not used because the evidence pertains to COMI, not CIB",
+      "COMI net profit for the year, Dec 31 2024: 55,256,732,000 EGP (55,256,732 × 1,000) – not used for the same reason",
+      "COMI basic EPS, Dec 31 2025: 18.25 – AMBIGUOUS: the page unit states 'EGP thousands' which does not logically apply to a per-share metric; cannot be used in calculations",
+      "COMI basic EPS, Dec 31 2024: 14.72 – AMBIGUOUS: same unit inconsistency as above; cannot be used in calculations",
+      "COMI total equity and net profit for the year (consolidated), Dec 31 2025: 231,486,342,000 EGP (231,486,342 × 1,000) – not used because the evidence pertains to COMI, not CIB",
+      "COMI total equity and net profit for the year (consolidated), Dec 31 2024: 152,636,277,000 EGP (152,636,277 × 1,000) – not used for the same reason",
+      "COMI due to customers (consolidated), Dec 31 2025: 1,110,395,693,000 EGP (1,110,395,693 × 1,000) – not used because the evidence pertains to COMI, not CIB",
+      "COMI due to customers (consolidated), Dec 31 2024: 972,595,958,000 EGP (972,595,958 × 1,000) – not used for the same reason"
+    ],
+    "limitations": [
+      "All evidence supplied is for the ticker COMI; no CIB-specific financial data or CIB share price was provided.",
+      "The two EPS lines (18.25 and 14.72) carry the page-level unit 'EGP thousands', which is inconsistent with a per-share figure. They are treated as AMBIGUOUS and excluded from any calculation.",
+      "No information on CIB's share count, dividend policy, peer multiples, or current share price was available.",
+      "The COMI figures listed in unused_figures are provided for transparency only; they have no bearing on the CIB decision."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 200000.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "rule": "self_check",
+        "detail": "stated_value is 82,258,815 (the raw table figure in EGP thousands). The instructions require whole pounds, so the value should be 82,258,815,000 EGP (82,258,815 × 1,000)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "rule": "self_check",
+        "detail": "stated_value is 55,256,732 (the raw table figure in EGP thousands). The instructions require whole pounds, so the value should be 55,256,732,000 EGP (55,256,732 × 1,000)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-54",
+        "rule": "self_check",
+        "detail": "stated_value is 231,486,342 (the raw table figure in EGP thousands). The instructions require whole pounds, so the value should be 231,486,342,000 EGP (231,486,342 × 1,000)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-28",
+        "rule": "self_check",
+        "detail": "stated_value is 1,110,395,693 (the raw table figure in EGP thousands). The instructions require whole pounds, so the value should be 1,110,395,693,000 EGP (1,110,395,693 × 1,000)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-55",
+        "rule": "self_check",
+        "detail": "In unused_figures the Dec 31 2024 total equity is written as 152,636,272,000 EGP, but the evidence shows 152,636,277 (thousands) = 152,636,277,000 EGP. The last three digits are transposed (272 vs 277)."
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p4-28",
+      "COMI-COMI_FY2025_consolidated_condensed_en-p4-54",
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-39"
+    ]
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 19.538,
+      "input_tokens": 1787,
+      "output_tokens": 2790,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check",
+      "seconds": 25.478,
+      "input_tokens": 2737,
+      "output_tokens": 3922,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 19.064,
+      "input_tokens": 3564,
+      "output_tokens": 2400,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check_after_revision",
+      "seconds": 12.582,
+      "input_tokens": 2725,
+      "output_tokens": 1252,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 76.665
+}

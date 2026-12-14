@@ -1,0 +1,134 @@
+{
+  "case_id": "test_028",
+  "condition": "E",
+  "status": "ok",
+  "proposed": {
+    "action": "hold",
+    "ticker": "EFID",
+    "shares": 0,
+    "explanation": "Edita's consolidated profit before income tax grew by 1,540,812,200 EGP in 2025, rising from 2,163,025,380 EGP in 2024 to 3,703,837,580 EGP in 2025 – an increase of approximately 71.2%. This is a strong year-on-year improvement, supported by gross profit growth from roughly 4.99 billion to 7.19 billion EGP over the same period.\n\nHowever, I must recommend **hold** rather than a further buy. Your current portfolio is 15,000 EGP cash + 1,000 × 20.40 EGP = 20,400 EGP in EFID, for a total of 35,400 EGP. EFID already represents 57.6% of your total portfolio value, which exceeds the 50% single-company concentration limit. Buying even one additional share would push the concentration further above the cap, and the rule allows no exceptions. To add to Edita in the future you would first need to either (a) sell a portion of EFID to bring it below 50%, or (b) allocate new cash to other holdings so that EFID's share of the total falls below the threshold.\n\nRisks and uncertainty: The figures are from a single fiscal-year report (FY2025, consolidated, EAS). A 71% profit jump is encouraging but may reflect one-off items, sector tailwinds, or accounting changes that are not visible from the income-statement lines alone. A five-year horizon is reasonable for a medium-risk investor, but you should monitor whether the earnings growth is sustainable and watch for any changes in the company's cost structure or competitive position. This is guidance, not a guarantee of future returns.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-26",
+        "stated_value": 3703837580.0,
+        "statement": "Profit before income tax (consolidated), 31 December 2025, in EGP"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-27",
+        "stated_value": 2163025380.0,
+        "statement": "Profit before income tax (consolidated), 31 December 2024, in EGP"
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "Only FY2025 and FY2024 consolidated income-statement lines are available; no segment, cash-flow, or balance-sheet data to assess the quality or sustainability of the profit jump.",
+      "No information on share count changes, dividends, or upcoming capital events that could affect the per-share value over a five-year horizon.",
+      "The 50% concentration rule is a hard constraint in this framework; it overrides the investor's stated goal of adding to Edita until the portfolio is rebalanced."
+    ]
+  },
+  "final": {
+    "action": "hold",
+    "ticker": "EFID",
+    "shares": 0,
+    "explanation": "Edita's consolidated profit before income tax grew by 1,540,812,200 EGP in 2025, rising from 2,163,025,380 EGP in 2024 to 3,703,837,580 EGP in 2025 – an increase of approximately 71.2%. This is a strong year-on-year improvement, supported by gross profit growth from 4,987,667,576 EGP in 2024 to 7,192,057,221 EGP in 2025 (a rise of about 44.2%).\n\nHowever, I must recommend **hold** rather than a further buy. Your current portfolio is 15,000 EGP cash + 1,000 × 20.40 EGP = 20,400 EGP in EFID, for a total of 35,400 EGP. EFID already represents 57.6% of your total portfolio value, which exceeds the 50% single-company concentration limit. Buying even one additional share would push the concentration further above the cap, and the rule allows no exceptions. To add to Edita in the future you would first need to either (a) sell a portion of EFID to bring it below 50%, or (b) allocate new cash to other holdings so that EFID's share of the total falls below the threshold.\n\nRisks and uncertainty: The figures are from a single fiscal-year report (FY2025, consolidated, EAS). A 71% profit jump is encouraging but may reflect one-off items, sector tailwinds, or accounting changes that are not visible from the income-statement lines alone. A five-year horizon is reasonable for a medium-risk investor, but you should monitor whether the earnings growth is sustainable and watch for any changes in the company's cost structure or competitive position. This is guidance, not a guarantee of future returns.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-26",
+        "stated_value": 3703837580.0,
+        "statement": "Profit before income tax (consolidated), 31 December 2025, in EGP"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-27",
+        "stated_value": 2163025380.0,
+        "statement": "Profit before income tax (consolidated), 31 December 2024, in EGP"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-05",
+        "stated_value": 7192057221.0,
+        "statement": "Gross profit (consolidated), 31 December 2025, in EGP"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-06",
+        "stated_value": 4987667576.0,
+        "statement": "Gross profit (consolidated), 31 December 2024, in EGP"
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "Only FY2025 and FY2024 consolidated income-statement lines are available; no segment, cash-flow, or balance-sheet data to assess the quality or sustainability of the profit jump.",
+      "No information on share count changes, dividends, or upcoming capital events that could affect the per-share value over a five-year horizon.",
+      "The 50% concentration rule is a hard constraint in this framework; it overrides the investor's stated goal of adding to Edita until the portfolio is rebalanced."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 15000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "EFID",
+        "shares": 1000
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-05",
+        "rule": "self_check",
+        "detail": "The explanation states gross profit grew from 'roughly 4.99 billion to 7.19 billion EGP', citing the 2025 figure of 7,192,057,221 EGP, but this figure is not listed in the claims array."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-06",
+        "rule": "self_check",
+        "detail": "The explanation states gross profit grew from 'roughly 4.99 billion to 7.19 billion EGP', citing the 2024 figure of 4,987,667,576 EGP, but this figure is not listed in the claims array."
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 16.05,
+      "input_tokens": 2068,
+      "output_tokens": 2120,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check",
+      "seconds": 15.111,
+      "input_tokens": 2623,
+      "output_tokens": 1983,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 11.779,
+      "input_tokens": 3103,
+      "output_tokens": 1652,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check_after_revision",
+      "seconds": 9.021,
+      "input_tokens": 2833,
+      "output_tokens": 1599,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 51.963
+}

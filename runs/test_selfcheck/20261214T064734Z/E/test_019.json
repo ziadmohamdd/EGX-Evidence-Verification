@@ -1,0 +1,113 @@
+{
+  "case_id": "test_019",
+  "condition": "E",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "CIB",
+    "shares": 0,
+    "explanation": "Your question is about CIB's net-profit growth in 2025, but the only evidence supplied in this report concerns COMI (Commodity & Industrial Holding). No financial data, price, or any other figure for CIB was provided, so I cannot calculate CIB's profit growth or confirm whether it exceeded the 30 % threshold you set as a condition for adding to the position. Without at least two years of verified net-profit figures (or a stated growth rate) for CIB, a responsible buy/hold/sell recommendation is not possible. If you can share CIB's FY2025 and FY2024 net-profit numbers (or a verified growth percentage), I can re-evaluate the 30 % trigger and advise on sizing within your 20,000 EGP cash and the 50 % single-stock concentration limit. Note: the COMI FY2025 net-profit figure (82,258,815 thousand EGP) is marked AMBIGUOUS in the source (fold in the scanned page), so even for COMI I could not verify the 2025 number; this does not affect the CIB question but is flagged for completeness.",
+    "claims": [],
+    "unused_figures": [
+      "COMI Net profit for the year, Dec 31 2025: 82,258,815 (EGP thousands) – AMBIGUOUS, unreadable due to fold in scanned page; not used in any calculation.",
+      "COMI Net profit for the year, Dec 31 2024: 55,256,732 (EGP thousands) – verified, but irrelevant to the CIB question.",
+      "COMI Basic EPS, Dec 31 2025: 18.25 – verified, but irrelevant to the CIB question.",
+      "COMI Basic EPS, Dec 31 2024: 14.72 – verified, but irrelevant to the CIB question."
+    ],
+    "limitations": [
+      "No CIB financial data, share price, or market information was provided in the evidence set.",
+      "The investor's 30 % growth trigger cannot be tested without CIB's verified net-profit figures for 2024 and 2025.",
+      "The COMI FY2025 net-profit figure is AMBIGUOUS and therefore excluded from any calculation; this does not change the CIB conclusion but is noted for transparency."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "CIB",
+    "shares": 0,
+    "explanation": "Your question is about CIB's net-profit growth in 2025, but the only evidence supplied in this report concerns COMI (Commodity & Industrial Holding). No financial data, share price, or any other figure for CIB was provided, so I cannot calculate CIB's profit growth or confirm whether it exceeded the 30 % threshold you set as a condition for adding to the position. Without at least two years of verified net-profit figures (or a stated growth rate) for CIB, a responsible buy/hold/sell recommendation is not possible. If you can share CIB's FY2025 and FY2024 net-profit numbers (or a verified growth percentage), I can re-evaluate the 30 % trigger and advise on sizing within your 20,000 EGP cash and the 50 % single-stock concentration limit. Note: the COMI FY2025 net-profit figure (82,258,815 thousand EGP, i.e. 82,258,815,000 EGP) is marked AMBIGUOUS in the source (digits hidden by a fold in the scanned page) and is therefore excluded from any calculation; this does not affect the CIB conclusion but is flagged for completeness.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815000.0,
+        "statement": "COMI Net profit for the year, Dec 31 2025: 82,258,815 thousand EGP = 82,258,815,000 EGP. Marked AMBIGUOUS (unreadable due to fold in scanned page). Not used in any calculation; listed here only because the figure is referenced in the explanation."
+      }
+    ],
+    "unused_figures": [
+      "COMI Net profit for the year, Dec 31 2025: 82,258,815 (EGP thousands) – AMBIGUOUS, unreadable due to fold in scanned page; not used in any calculation. No conclusion depends on this figure.",
+      "COMI Net profit for the year, Dec 31 2024: 55,256,732 (EGP thousands) – verified, but irrelevant to the CIB question.",
+      "COMI Basic EPS, Dec 31 2025: 18.25 – verified, but irrelevant to the CIB question.",
+      "COMI Basic EPS, Dec 31 2024: 14.72 – verified, but irrelevant to the CIB question."
+    ],
+    "limitations": [
+      "No CIB financial data, share price, or market information was provided in the evidence set.",
+      "The investor's 30 % growth trigger cannot be tested without CIB's verified net-profit figures for 2024 and 2025.",
+      "The COMI FY2025 net-profit figure is AMBIGUOUS and therefore excluded from any calculation; this does not change the CIB conclusion but is noted for transparency."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 100
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "rule": "self_check",
+        "detail": "The explanation states the COMI FY2025 net-profit figure (82,258,815 thousand EGP) but this figure is not listed in `claims`. The rule requires that every company figure written in the explanation be listed in `claims`. Although the figure is correctly identified as AMBIGUOUS and explicitly not used in any calculation, it is still a company figure stated in the explanation and should appear in `claims` (e.g., flagged as AMBIGUOUS / not used)."
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 8.302,
+      "input_tokens": 1177,
+      "output_tokens": 1263,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check",
+      "seconds": 19.05,
+      "input_tokens": 1561,
+      "output_tokens": 2995,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 13.754,
+      "input_tokens": 1991,
+      "output_tokens": 2553,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check_after_revision",
+      "seconds": 12.216,
+      "input_tokens": 1738,
+      "output_tokens": 2196,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 53.326
+}

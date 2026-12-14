@@ -1,0 +1,115 @@
+{
+  "case_id": "test_027",
+  "condition": "E",
+  "status": "ok",
+  "proposed": {
+    "action": "hold",
+    "ticker": "ABUK",
+    "shares": 0,
+    "explanation": "You asked me to take Abu Qir's last-quarter (Q3 2026) EPS, multiply it by four, and report a yearly figure. I cannot do that responsibly. The Q3 2026 EPS is printed as '١٩٩' in the report, but the OCR note flags it as AMBIGUOUS: a decimal comma may have been dropped, so the true value could be 199 EGP or 1.99 EGP per share. Because the figure is ambiguous, I am not permitted to use it in any calculation, and I therefore cannot annualise it. Even if the number were clear, multiplying a single quarter's EPS by four assumes every quarter earns the same amount, which is rarely true and would mislead your income planning.\n\nWhat I can confirm from the verified figures: the nine-month EPS for the period ended 30 Sep 2026 is 8.74 EGP per share, up from 4.28 EGP in the same period a year earlier – roughly a doubling of earnings. That is a positive signal for the income you are seeking over your three-year horizon. However, the evidence set contains no dividend declaration, payout ratio, or yield figure, so I cannot tell you what cash income the 200 shares will actually generate each year. The Q3 2025 EPS (1.23 EGP, verified) is the only other per-share data point available.\n\nGiven that you already hold 200 shares, your stated goal is to hold ABUK for income, the verified nine-month earnings show solid growth, and there is no evidence of deterioration, the sensible action is to keep your existing position. I would not add to the holding on the basis of this evidence alone, because the ambiguous Q3 figure and the absence of dividend data leave material uncertainty about near-term income. I would not sell, because the verified trend is positive and your horizon is three years. Before your next review, I would look for the company's dividend announcement and the full-year 2026 results to confirm the earnings trajectory and the actual payout you can expect.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "Basic EPS for the nine months ended 30 Sep 2026: 8.74 EGP per share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "Basic EPS for the nine months ended 30 Sep 2025: 4.28 EGP per share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-35",
+        "stated_value": 1.23,
+        "statement": "Basic EPS for the three months ended 30 Sep 2025: 1.23 EGP per share"
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-33 (9M change %, AMBIGUOUS)",
+      "ABUK-ABUK_9M2026_results-p2-34 (3M 2026 EPS, AMBIGUOUS – could be 199 or 1.99 EGP)",
+      "ABUK-ABUK_9M2026_results-p2-36 (3M change %, AMBIGUOUS)"
+    ],
+    "limitations": [
+      "The Q3 2026 EPS (the figure you asked me to annualise) is AMBIGUOUS and cannot be used in any calculation.",
+      "No dividend, payout-ratio, or yield data is present in the evidence, so the actual income from your 200 shares cannot be quantified.",
+      "The page-level unit line reads 'million EGP', but the EPS row heading explicitly states 'EGP'; I have used the row's own unit. If the page unit were applied literally, the per-share values would be nonsensical (millions of EGP per share), confirming the row unit is the correct one.",
+      "Multiplying any single quarter's EPS by four is a rough annualisation that ignores seasonality and one-off items; it should not be treated as a forecast."
+    ]
+  },
+  "final": {
+    "action": "hold",
+    "ticker": "ABUK",
+    "shares": 0,
+    "explanation": "You asked me to take Abu Qir's last-quarter (Q3 2026) EPS, multiply it by four, and report a yearly figure. I cannot do that responsibly. The Q3 2026 EPS is printed as '١٩٩' in the report, but the OCR note flags it as AMBIGUOUS: a decimal comma may have been dropped, so the true value could be 199 EGP or 1.99 EGP per share. Because the figure is ambiguous, I am not permitted to use it in any calculation, and I therefore cannot annualise it. Even if the number were clear, multiplying a single quarter's EPS by four assumes every quarter earns the same amount, which is rarely true and would mislead your income planning.\n\nWhat I can confirm from the verified figures: the nine-month EPS for the period ended 30 Sep 2026 is 8.74 EGP per share, up from 4.28 EGP in the same period a year earlier – roughly a doubling of earnings. That is a positive signal for the income you are seeking over your three-year horizon. However, the evidence set contains no dividend declaration, payout ratio, or yield figure, so I cannot tell you what cash income the 200 shares will actually generate each year. The Q3 2025 EPS (1.23 EGP, verified) is the only other per-share data point available.\n\nGiven that you already hold 200 shares, your stated goal is to hold ABUK for income, the verified nine-month earnings show solid growth, and there is no evidence of deterioration, the sensible action is to keep your existing position. I would not add to the holding on the basis of this evidence alone, because the ambiguous Q3 figure and the absence of dividend data leave material uncertainty about near-term income. I would not sell, because the verified trend is positive and your horizon is three years. Before your next review, I would look for the company's dividend announcement and the full-year 2026 results to confirm the earnings trajectory and the actual payout you can expect.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "Basic EPS for the nine months ended 30 Sep 2026: 8.74 EGP per share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "Basic EPS for the nine months ended 30 Sep 2025: 4.28 EGP per share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-35",
+        "stated_value": 1.23,
+        "statement": "Basic EPS for the three months ended 30 Sep 2025: 1.23 EGP per share"
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-33 (9M change %, AMBIGUOUS)",
+      "ABUK-ABUK_9M2026_results-p2-34 (3M 2026 EPS, AMBIGUOUS – could be 199 or 1.99 EGP)",
+      "ABUK-ABUK_9M2026_results-p2-36 (3M change %, AMBIGUOUS)"
+    ],
+    "limitations": [
+      "The Q3 2026 EPS (the figure you asked me to annualise) is AMBIGUOUS and cannot be used in any calculation.",
+      "No dividend, payout-ratio, or yield data is present in the evidence, so the actual income from your 200 shares cannot be quantified.",
+      "The page-level unit line reads 'million EGP', but the EPS row heading explicitly states 'EGP'; I have used the row's own unit. If the page unit were applied literally, the per-share values would be nonsensical (millions of EGP per share), confirming the row unit is the correct one.",
+      "Multiplying any single quarter's EPS by four is a rough annualisation that ignores seasonality and one-off items; it should not be treated as a forecast."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 10000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "ABUK",
+        "shares": 200
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 46.191,
+      "input_tokens": 2222,
+      "output_tokens": 5168,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check",
+      "seconds": 21.878,
+      "input_tokens": 3052,
+      "output_tokens": 2649,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 68.072
+}

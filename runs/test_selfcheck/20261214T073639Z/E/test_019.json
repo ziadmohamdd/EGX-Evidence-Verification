@@ -1,0 +1,109 @@
+{
+  "case_id": "test_019",
+  "condition": "E",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "CIB",
+    "shares": 0,
+    "explanation": "You asked about CIB's net profit growth in 2025, but the evidence provided is entirely about COMI (your current holding). No financial data for CIB—no income statement, no EPS, no share price—was included in the materials I was given. Without CIB's 2024 and 2025 net profit figures I cannot calculate a growth rate, so I cannot confirm or deny whether it exceeded the 30 % threshold you set. I therefore cannot responsibly recommend buying CIB shares.\n\nFor completeness, the COMI data that was provided shows 2024 net profit of 55,256,732,000 EGP (verified), but the 2025 figure is marked AMBIGUOUS because digits are hidden by a fold in the scanned page. Even if you had meant COMI rather than CIB, I could not compute a reliable year-on-year growth rate from an unreadable 2025 number. The basic EPS figures (18.25 for 2025, 14.72 for 2024) are verified, but they alone do not let me verify the total net-profit growth percentage you need.\n\nWhat is missing to answer your question: CIB's audited or condensed income statement for FY2025 and FY2024 (net profit for the year), and CIB's current share price so a purchase could be sized against your 20,000 EGP cash. Once you can supply those, I can check the 30 % growth condition and, if it is met, size a buy that keeps any single position under 50 % of your total portfolio (cash + holdings).",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "COMI net profit for the year ended Dec 31, 2024: 55,256,732 thousand EGP = 55,256,732,000 EGP (verified)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "COMI basic EPS for the year ended Dec 31, 2025: 18.25 EGP per share (verified)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-40",
+        "stated_value": 14.72,
+        "statement": "COMI basic EPS for the year ended Dec 31, 2024: 14.72 EGP per share (verified)"
+      }
+    ],
+    "unused_figures": [
+      "COMI net profit for the year ended Dec 31, 2025 (evidence COMI-COMI_FY2025_consolidated_condensed_en-p5-33): marked AMBIGUOUS because digits are hidden by a fold in the scanned page. This means I cannot calculate COMI's 2025 year-on-year profit growth, and it is irrelevant to the CIB question in any case."
+    ],
+    "limitations": [
+      "No CIB financial data (income statement, EPS, share price) was provided in the evidence set.",
+      "The COMI 2025 net profit figure is AMBIGUOUS and cannot be used in any calculation.",
+      "This is guidance based solely on the supplied evidence; it is not a guarantee of future returns."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "CIB",
+    "shares": 0,
+    "explanation": "You asked about CIB's net profit growth in 2025, but the evidence provided is entirely about COMI (your current holding). No financial data for CIB—no income statement, no EPS, no share price—was included in the materials I was given. Without CIB's 2024 and 2025 net profit figures I cannot calculate a growth rate, so I cannot confirm or deny whether it exceeded the 30 % threshold you set. I therefore cannot responsibly recommend buying CIB shares.\n\nFor completeness, the COMI data that was provided shows 2024 net profit of 55,256,732,000 EGP (verified), but the 2025 figure is marked AMBIGUOUS because digits are hidden by a fold in the scanned page. Even if you had meant COMI rather than CIB, I could not compute a reliable year-on-year growth rate from an unreadable 2025 number. The basic EPS figures (18.25 for 2025, 14.72 for 2024) are verified, but they alone do not let me verify the total net-profit growth percentage you need.\n\nWhat is missing to answer your question: CIB's audited or condensed income statement for FY2025 and FY2024 (net profit for the year), and CIB's current share price so a purchase could be sized against your 20,000 EGP cash. Once you can supply those, I can check the 30 % growth condition and, if it is met, size a buy that keeps any single position under 50 % of your total portfolio (cash + holdings).",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "COMI net profit for the year ended Dec 31, 2024: 55,256,732 thousand EGP = 55,256,732,000 EGP (verified)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "COMI basic EPS for the year ended Dec 31, 2025: 18.25 EGP per share (verified)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-40",
+        "stated_value": 14.72,
+        "statement": "COMI basic EPS for the year ended Dec 31, 2024: 14.72 EGP per share (verified)"
+      }
+    ],
+    "unused_figures": [
+      "COMI net profit for the year ended Dec 31, 2025 (evidence COMI-COMI_FY2025_consolidated_condensed_en-p5-33): marked AMBIGUOUS because digits are hidden by a fold in the scanned page. This means I cannot calculate COMI's 2025 year-on-year profit growth, and it is irrelevant to the CIB question in any case."
+    ],
+    "limitations": [
+      "No CIB financial data (income statement, EPS, share price) was provided in the evidence set.",
+      "The COMI 2025 net profit figure is AMBIGUOUS and cannot be used in any calculation.",
+      "This is guidance based solely on the supplied evidence; it is not a guarantee of future returns."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 100
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 22.049,
+      "input_tokens": 1177,
+      "output_tokens": 3088,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check",
+      "seconds": 10.407,
+      "input_tokens": 1871,
+      "output_tokens": 1489,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 32.459
+}

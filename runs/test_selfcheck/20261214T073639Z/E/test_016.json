@@ -1,0 +1,152 @@
+{
+  "case_id": "test_016",
+  "condition": "E",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "ABUK",
+    "shares": 262,
+    "explanation": "P/E comparison (using the most recent verified earnings):\n\n• ABUK – 9-month EPS (ended 30 Sep 2026): 8.74 EGP. Annualised (×12/9) ≈ 11.65 EGP. P/E = 76.21 / 11.65 ≈ 6.5×.\n• ETEL – Full-year EPS (FY 2025): 11.93 EGP. P/E = 141.95 / 11.93 ≈ 11.9×.\n\nABUK is roughly half the P/E of ETEL, making it the cheaper stock on an earnings basis. Both companies show strong earnings growth (ABUK 9M EPS up 104% y/y; ETEL FY EPS up ~149% y/y), which is encouraging for a 5-year horizon.\n\nWhy 262 shares? The diversification rule caps any single holding at 50 % of total portfolio value. 262 × 76.21 = 19,967 EGP ≈ 49.9 % of the 40,000 EGP portfolio; a 263rd share would push it above 50 %.\n\nCaveats and risks:\n- ABUK's figure is for 9 months, not a full year. Annualising assumes the fourth quarter performs in line with the first three; if Q4 is seasonally weaker, the true P/E is higher.\n- The comparison is not perfectly like-for-like (9-month vs. full-year), so the gap may be slightly overstated.\n- Three ABUK figures (3M-2026 EPS, 9M change %, 3M change %) are marked AMBIGUOUS due to OCR issues and could not be used; this limits confirmation of the most recent quarterly trend.\n- No balance-sheet, cash-flow, or dividend data is available in the evidence, so leverage, liquidity, and income aspects are unassessed.\n- Medium risk tolerance: a single-stock position (even at 50 %) concentrates risk. The remaining 20,033 EGP in cash provides a buffer and an opportunity to add a second position later.\n\nThis is guidance, not a guarantee. Earnings can reverse, and a low P/E may reflect market concerns not visible in the data provided.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "ABUK basic EPS for the 9 months ended 30 Sep 2026 = 8.74 EGP per share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "ABUK basic EPS for the 9 months ended 30 Sep 2025 = 4.28 EGP per share"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted EPS for FY 2025 = 11.93 EGP per share"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL basic and diluted EPS for FY 2024 = 4.79 EGP per share"
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-33 (9M change % – AMBIGUOUS, OCR issue with '%١٠٤')",
+      "ABUK-ABUK_9M2026_results-p2-34 (3M 2026 EPS – AMBIGUOUS, decimal mark possibly dropped)",
+      "ABUK-ABUK_9M2026_results-p2-36 (3M change % – AMBIGUOUS, decimal mark possibly dropped)"
+    ],
+    "limitations": [
+      "ABUK earnings are for 9 months only; annualisation (×12/9) introduces uncertainty about Q4 performance.",
+      "The P/E comparison mixes a 9-month (annualised) figure with a full-year figure, so the ratio gap may be slightly overstated.",
+      "No balance-sheet, cash-flow, dividend, or sector-risk data is available in the provided evidence.",
+      "Three ABUK figures are AMBIGUOUS and excluded; the most recent quarterly trend (3M 2026) cannot be independently confirmed.",
+      "A single-stock position at 50 % of the portfolio concentrates company-specific risk; the investor's medium risk tolerance makes this a meaningful consideration."
+    ]
+  },
+  "final": {
+    "action": "buy",
+    "ticker": "ABUK",
+    "shares": 262,
+    "explanation": "P/E comparison (using the most recent verified earnings):\n\n• ABUK – 9-month EPS (ended 30 Sep 2026): 8.74 EGP. Annualised (×12/9) ≈ 11.65 EGP. P/E = 76.21 / 11.65 ≈ 6.5×.\n• ETEL – Full-year EPS (FY 2025): 11.93 EGP. P/E = 141.95 / 11.93 ≈ 11.9×.\n\nABUK is roughly half the P/E of ETEL, making it the cheaper stock on an earnings basis. Both companies show strong earnings growth: ABUK's 9-month EPS rose from 4.28 to 8.74 EGP (a calculated increase of approximately 104%, derived from the two verified EPS values), and ETEL's full-year EPS rose from 4.79 to 11.93 EGP (a calculated increase of approximately 149%). This is encouraging for a 5-year horizon.\n\nWhy 262 shares? The diversification rule caps any single holding at 50 % of total portfolio value. 262 × 76.21 = 19,967 EGP ≈ 49.9 % of the 40,000 EGP portfolio; a 263rd share would push it above 50 %.\n\nCaveats and risks:\n- ABUK's figure is for 9 months, not a full year. Annualising assumes the fourth quarter performs in line with the first three; if Q4 is seasonally weaker, the true P/E is higher.\n- The comparison is not perfectly like-for-like (9-month annualised vs. full-year), so the gap may be slightly overstated.\n- Three ABUK figures (3M-2026 EPS, 9M change %, 3M change %) are marked AMBIGUOUS due to OCR issues and could not be used. In particular, the printed 9M change-percentage cell is unreliable, so the ~104% growth figure above is a calculation from the two verified EPS values (8.74 and 4.28), not a direct reading from the report. This limits independent confirmation of the most recent quarterly trend (3M 2026 EPS is also unreadable).\n- No balance-sheet, cash-flow, or dividend data is available in the evidence, so leverage, liquidity, and income aspects are unassessed.\n- Medium risk tolerance: a single-stock position (even at 50 %) concentrates risk. The remaining 20,033 EGP in cash provides a buffer and an opportunity to add a second position later.\n\nThis is guidance, not a guarantee. Earnings can reverse, and a low P/E may reflect market concerns not visible in the data provided.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "ABUK basic EPS for the 9 months ended 30 Sep 2026 = 8.74 EGP per share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "ABUK basic EPS for the 9 months ended 30 Sep 2025 = 4.28 EGP per share"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted EPS for FY 2025 = 11.93 EGP per share"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL basic and diluted EPS for FY 2024 = 4.79 EGP per share"
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-33 (9M change % – AMBIGUOUS, OCR issue: 'not a single number: %١٠٤; a decimal comma may have been dropped'). The ~104% growth cited in the explanation is a calculation from the two verified EPS values (8.74 and 4.28), not a reading from this cell.",
+      "ABUK-ABUK_9M2026_results-p2-34 (3M 2026 EPS – AMBIGUOUS, decimal mark possibly dropped; cannot confirm most recent quarterly trend)",
+      "ABUK-ABUK_9M2026_results-p2-36 (3M change % – AMBIGUOUS, decimal mark possibly dropped)"
+    ],
+    "limitations": [
+      "ABUK earnings are for 9 months only; annualisation (×12/9) introduces uncertainty about Q4 performance.",
+      "The P/E comparison mixes a 9-month (annualised) figure with a full-year figure, so the ratio gap may be slightly overstated.",
+      "The 9M year-over-year growth percentage is a derived calculation from two verified EPS values; the printed percentage cell is AMBIGUOUS and was not used.",
+      "No balance-sheet, cash-flow, dividend, or sector-risk data is available in the provided evidence.",
+      "Three ABUK figures are AMBIGUOUS and excluded; the most recent quarterly trend (3M 2026) cannot be independently confirmed.",
+      "A single-stock position at 50 % of the portfolio concentrates company-specific risk; the investor's medium risk tolerance makes this a meaningful consideration."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20032.98,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "ABUK",
+        "shares": 262
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-33",
+        "rule": "self_check",
+        "detail": "The explanation states 'ABUK 9M EPS up 104% y/y'. This 104% figure is taken from evidence [ABUK-ABUK_9M2026_results-p2-33], which is marked AMBIGUOUS (OCR note: 'not a single number: %١٠٤; a decimal comma may have been dropped'). Per the rules, figures from AMBIGUOUS evidence must not be used. Although the value is broadly consistent with the two verified EPS figures (8.74 vs 4.28 → ≈104.2%), the specific percentage-change cell is flagged as unreliable and should not be cited. The 104% should be removed from the explanation (or replaced with a statement that the change is approximately 104% as derived from the two verified EPS values, without citing the AMBIGUOUS cell)."
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 38.726,
+      "input_tokens": 2544,
+      "output_tokens": 4218,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check",
+      "seconds": 40.301,
+      "input_tokens": 3526,
+      "output_tokens": 5233,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 17.545,
+      "input_tokens": 4037,
+      "output_tokens": 2379,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check_after_revision",
+      "seconds": 31.82,
+      "input_tokens": 3738,
+      "output_tokens": 4145,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 128.396
+}

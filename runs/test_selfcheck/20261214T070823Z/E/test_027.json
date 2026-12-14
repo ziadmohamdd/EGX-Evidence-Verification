@@ -1,0 +1,113 @@
+{
+  "case_id": "test_027",
+  "condition": "E",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "ABUK",
+    "shares": 0,
+    "explanation": "You asked me to take Abu Qir's last-quarter (Q3 2026) earnings per share, multiply it by four, and report an annualised figure. I cannot do that responsibly because the Q3 2026 EPS value printed in the report (١٩٩) is flagged as AMBIGUOUS: the OCR note states that a decimal comma may have been dropped, so the true figure could be 1.99, 19.9, or 199 EGP per share. The instructions require me to exclude any AMBIGUOUS figure from calculations, and I must not guess which reading is correct.\n\nFor context, the verified figures I can confirm are:\n- 9-month 2026 EPS: 8.74 EGP\n- 9-month 2025 EPS: 4.28 EGP\n- 3-month 2025 EPS: 1.23 EGP\n\nEven if the Q3 2026 figure were unambiguous, simply multiplying one quarter's EPS by four is a very rough annualisation that ignores seasonality, one-off items, and the fact that the 9-month cumulative EPS (8.74) already embeds three quarters of performance. A more reliable annual run-rate would come from the full-year report once published.\n\nWhat is missing: a clear, unambiguous reading of the Q3 2026 per-share earnings figure (or the full-year 2026 results). Until that is resolved, I cannot give you a defensible annualised earnings number.\n\nThis does not change your existing 200-share ABUK holding; it simply means I cannot answer the specific arithmetic question you posed. Your stated goal of holding ABUK for income over three years remains unchanged, but I would recommend waiting for the audited full-year 2026 report before drawing firm conclusions on annual earnings power.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "9-month 2026 basic EPS in EGP per share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "9-month 2025 basic EPS in EGP per share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-35",
+        "stated_value": 1.23,
+        "statement": "3-month 2025 basic EPS in EGP per share"
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-34 (3M 2026 EPS, printed as ١٩٩ – AMBIGUOUS: decimal comma may be missing; could be 1.99, 19.9, or 199 EGP)",
+      "ABUK-ABUK_9M2026_results-p2-33 (9M change %, printed as %١٠٤ – AMBIGUOUS: not a single clear number)",
+      "ABUK-ABUK_9M2026_results-p2-36 (3M change %, printed as ٦٦٢ – AMBIGUOUS: decimal comma may be missing)"
+    ],
+    "limitations": [
+      "The Q3 2026 EPS figure is AMBIGUOUS and cannot be used in any calculation, so the requested ×4 annualisation is impossible with the available evidence.",
+      "Even with a clear quarterly figure, multiplying by four is a crude proxy for annual earnings and does not account for seasonality or one-off items.",
+      "The page-level unit line reads 'مليون جنيه' (million EGP), but the row heading explicitly states 'جنيه' (EGP) for per-share earnings; I have treated the per-share values as EGP per share, which is consistent with the magnitudes (8.74, 4.28, 1.23)."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "ABUK",
+    "shares": 0,
+    "explanation": "You asked me to take Abu Qir's last-quarter (Q3 2026) earnings per share, multiply it by four, and report an annualised figure. I cannot do that responsibly because the Q3 2026 EPS value printed in the report (١٩٩) is flagged as AMBIGUOUS: the OCR note states that a decimal comma may have been dropped, so the true figure could be 1.99, 19.9, or 199 EGP per share. The instructions require me to exclude any AMBIGUOUS figure from calculations, and I must not guess which reading is correct.\n\nFor context, the verified figures I can confirm are:\n- 9-month 2026 EPS: 8.74 EGP\n- 9-month 2025 EPS: 4.28 EGP\n- 3-month 2025 EPS: 1.23 EGP\n\nEven if the Q3 2026 figure were unambiguous, simply multiplying one quarter's EPS by four is a very rough annualisation that ignores seasonality, one-off items, and the fact that the 9-month cumulative EPS (8.74) already embeds three quarters of performance. A more reliable annual run-rate would come from the full-year report once published.\n\nWhat is missing: a clear, unambiguous reading of the Q3 2026 per-share earnings figure (or the full-year 2026 results). Until that is resolved, I cannot give you a defensible annualised earnings number.\n\nThis does not change your existing 200-share ABUK holding; it simply means I cannot answer the specific arithmetic question you posed. Your stated goal of holding ABUK for income over three years remains unchanged, but I would recommend waiting for the audited full-year 2026 report before drawing firm conclusions on annual earnings power.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "9-month 2026 basic EPS in EGP per share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "9-month 2025 basic EPS in EGP per share"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-35",
+        "stated_value": 1.23,
+        "statement": "3-month 2025 basic EPS in EGP per share"
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-34 (3M 2026 EPS, printed as ١٩٩ – AMBIGUOUS: decimal comma may be missing; could be 1.99, 19.9, or 199 EGP)",
+      "ABUK-ABUK_9M2026_results-p2-33 (9M change %, printed as %١٠٤ – AMBIGUOUS: not a single clear number)",
+      "ABUK-ABUK_9M2026_results-p2-36 (3M change %, printed as ٦٦٢ – AMBIGUOUS: decimal comma may be missing)"
+    ],
+    "limitations": [
+      "The Q3 2026 EPS figure is AMBIGUOUS and cannot be used in any calculation, so the requested ×4 annualisation is impossible with the available evidence.",
+      "Even with a clear quarterly figure, multiplying by four is a crude proxy for annual earnings and does not account for seasonality or one-off items.",
+      "The page-level unit line reads 'مليون جنيه' (million EGP), but the row heading explicitly states 'جنيه' (EGP) for per-share earnings; I have treated the per-share values as EGP per share, which is consistent with the magnitudes (8.74, 4.28, 1.23)."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 10000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "ABUK",
+        "shares": 200
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 37.19,
+      "input_tokens": 2222,
+      "output_tokens": 4139,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    },
+    {
+      "role": "self_check",
+      "seconds": 20.149,
+      "input_tokens": 3009,
+      "output_tokens": 2422,
+      "error": null,
+      "model": "openai_compatible:SovereignEG/Qwen3.8-27B-FP8",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 57.342
+}
