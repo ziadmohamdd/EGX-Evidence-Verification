@@ -25,7 +25,7 @@
 \maketitle
 
 \begin{abstract}
-Investment advice that a language model writes from company reports rests on a few figures, and an investor has no easy way to notice a wrong one. We test whether a rule-based evidence verifier reduces wrong figures in recommendations made by a single agent and by a team of three agents. The verifier compares every number a recommendation cites or states with the evidence it was given, sends a failing draft back once, and removes what still fails. Cases come from six official disclosures of five companies listed on the Egyptian Exchange, in English and Arabic, two of them scanned. Thirty test cases, half of them containing a known difficulty, were answered under four conditions, three times each, by one free model, with code, prompts, cases and reference figures fixed before the runs. Without the verifier, 22.2\% of single-agent and 13.3\% of team recommendations showed at least one wrong figure; with it, none of 180 did (Holm-corrected $p = 0.014$ and $0.039$). Coverage of the case's figures rose, the choice of action did not change, and the verifier added a third of a model call per run. With a verifier the team was no more accurate than the single agent. A blind rating of 88 explanations found fewer contradicted statements with the verifier (9 against 29), though some remained, because the rating also covers statements the verifier does not check.
+Investment advice that a language model writes from company reports rests on a few figures, and an investor has no easy way to notice a wrong one. We test a rule-based verifier that compares every number in a recommendation with the evidence the model was given, sends a failing draft back once, and removes what still fails. Thirty test cases built from six English and Arabic disclosures of five companies on the Egyptian Exchange were answered by a single agent and by a team of three agents, with and without the verifier, three times each, with everything fixed before the runs. With one free model, 22.2\% of single-agent and 13.3\% of team recommendations showed a wrong figure without the verifier and none of 180 did with it (Holm-corrected $p = 0.014$ and $0.039$); with a second free model the shares fell from 40.0\% and 25.6\% to none. Coverage did not fall and the choice of action did not change. A self-check by the model itself removed few errors, and with the verifier the team was no more accurate than the single agent.
 \end{abstract}
 
 \section{Introduction}
@@ -45,11 +45,11 @@ Multi-agent systems are one proposed answer. Frameworks such as TradingAgents \c
 
 We ask whether an evidence verifier reduces wrong financial figures in investment recommendations, for a single agent and for a team of three agents, without making the advice less useful. The test material is six official disclosures from five companies listed on the Egyptian Exchange (EGX), two of them scanned Arabic documents. Thirty test cases each give an investor, a portfolio, a question and the evidence read from the reports; half contain a known difficulty, such as a page in thousands next to one in whole pounds. Four conditions (single agent or team, with or without the verifier) answer every case three times with the same free model. Code, prompts, cases and reference figures were fixed in a git tag before the test runs, and the reference figures were read from the reports independently of the system.
 
-Without the verifier, 22\% of single-agent and 13\% of team recommendations showed the investor at least one wrong figure; with it, none of 180 did. Coverage of the case's figures went up, the share of acceptable actions did not change, and the verifier added a third of a model call per run. Without a verifier the team made fewer errors than the single agent; with one, the two were equally accurate and the single agent used about 40\% of the model calls.
+Without the verifier, 22\% of single-agent and 13\% of team recommendations showed the investor at least one wrong figure; with it, none of 180 did. Coverage of the case's figures went up, the share of acceptable actions did not change, and the verifier added a third of a model call per run. Without a verifier the team made fewer errors than the single agent; with one, the two were equally accurate and the single agent used about 40\% of the model calls. The result held on a second free model, added after the main runs, where the verifier took the share from 40\% and 26\% to zero. When the model was asked to check its own figures instead, it found fewer than half of its errors.
 
 The paper makes three contributions:
 \begin{enumerate}
-\item a rule-based evidence verifier for LLM investment recommendations, and a controlled $2 \times 2$ evaluation of it in single-agent and multi-agent systems;
+\item a rule-based evidence verifier for LLM investment recommendations, a controlled $2 \times 2$ evaluation of it in single-agent and multi-agent systems, a replication with a second model, and a comparison with an LLM self-check;
 \item an evaluation set built from Arabic and English Egyptian disclosures, with reference figures checked against the reports and 15 trap cases taken from difficulties found in real filings;
 \item an analysis of the errors that remain, including the accuracy of the report reader the verifier depends on.
 \end{enumerate}
@@ -148,6 +148,8 @@ Each wrong figure is classified as a copied reader error (the agent repeated the
 
 All runs use Qwen3.8-27B (FP8) through a free API plan, at temperature 0 with JSON-schema output, one model and no fallback. The model was chosen on the development cases for valid structured output, decision quality and a free allowance large enough for the full set. Each test case runs under all four conditions three times (360 runs). Before the test runs, the code, prompts, verifier rules, cases, reference figures, evaluation plan and model ID were fixed in a git tag, and the runs used only that tag. Deviations from the plan made before the freeze are listed in the plan's log, and nothing that affects a run or its score changed after it. The runs took place on 28 and 29 November 2026, one request at a time (Appendix~\ref{app:sensitivity}).
 
+Two additions came after the main runs, each set out in an addendum to the plan written before its own runs, and both are exploratory. Condition E is a single agent with an LLM self-check. It follows B's procedure, with one revision using the same feedback wording and removal of what is still flagged, but the model checks its draft against the evidence instead of the code. E used the same model and ran three times on the test cases on 14 December 2026. The second addition repeats A to D three times with MiniMax M3.1 Flash, a free model on NVIDIA's API, with the same settings, on 14 and 15 December.
+
 The three repeats of each case are averaged, and comparisons are paired by case. The primary hypothesis H1 is tested as B against A and D against C, with Holm correction \citep{holm1979}. Team against single agent (H2) and the interaction $(B - A) - (D - C)$ (H3) are exploratory. Each comparison reports the mean difference, a 95\% bootstrap confidence interval \citep{efron1979} over 10,000 resamples of cases, and a two-sided Wilcoxon signed-rank test \citep{wilcoxon1945}. Planned sensitivity analyses count failed runs as wrong and use an exact McNemar test \citep{mcnemar1947} on each case's majority outcome, tolerances of 0.05\% and 2\%, and a logistic GEE model \citep{liang1986gee}. For each document, the reader's output is also compared with the reference sheet, counting figures read correctly, wrong but marked verified, flagged as ambiguous, or missed. The second category is the reader's most dangerous failure, because the verifier cannot catch it.
 
 \subsection{Human rating}
@@ -202,14 +204,7 @@ None of the 180 runs with a verifier showed the investor a wrong figure, against
 
 The result holds in the sensitivity analyses (Appendix~\ref{app:sensitivity}).
 
-\begin{figure}[t]
-\centering
-\includegraphics[width=\columnwidth]{figure_outcomes.png}
-\caption{All 360 test runs by condition and kind of case. A run is wrong in the draft if any cited figure was wrong; in ``removed'' runs the verifier deleted at least one figure after the revision. The unlabelled segment is one run.}
-\label{fig:outcomes}
-\end{figure}
-
-The traps roughly tripled the share of runs with a wrong figure in both conditions without a verifier (Figure~\ref{fig:outcomes}). The share of acceptable actions was similar on both kinds of case (natural: A 84\%, B 87\%, C 73\%, D 76\%; traps: A 84\%, B 87\%, C 84\%, D 82\%).
+The traps roughly tripled the share of runs with a wrong figure in both conditions without a verifier (Figure~\ref{fig:outcomes}, Appendix~\ref{app:sensitivity}). The share of acceptable actions was similar on both kinds of case (natural: A 84\%, B 87\%, C 73\%, D 76\%; traps: A 84\%, B 87\%, C 84\%, D 82\%).
 
 \subsection{Coverage and decisions}
 
@@ -222,60 +217,48 @@ Without a verifier the team made fewer errors than the single agent (13.3\% agai
 
 The team also cost more. Per run, conditions A to D used 1.00, 1.33, 3.00 and 3.30 model calls, 3,884, 5,223, 8,733 and 10,101 output tokens, and 37, 51, 71 and 99 seconds. The verifier makes no model call of its own; its cost is the extra draft when it sends an answer back, which added a third of a call per run to both systems.
 
+\subsection{Self-check and a second model}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figure_models.png}
+\caption{Share of recommendations with a wrong figure (mean over 30 cases) in the first draft and in the answer shown to the investor. In E the model checks its own draft. Seven MiniMax runs in D failed and are missing.}
+\label{fig:models}
+\end{figure}
+
+The self-check did little (Figure~\ref{fig:models}). Of the 21 E drafts with a wrong figure, the model flagged 8; 12 drafts were revised and no claim was removed. A wrong figure reached the investor in 20.0\% of E recommendations, against 22.2\% in A ($-2.2$ points, 95\% CI $-8.9$ to $+4.4$, $p = 0.577$) and none in B ($+20.0$ points, CI $+7.8$ to $+34.4$, $p = 0.015$). E used 2.27 model calls per run, B 1.33.
+
+MiniMax made more errors than Qwen. Without the verifier, 40.0\% of its single-agent and 25.6\% of its team recommendations showed a wrong figure; in the single agent, 145 of the 158 wrong claims were at the wrong scale. With the verifier none did, in 90 B runs and 83 D runs ($-40.0$ points, 95\% CI $-56.7$ to $-24.4$; $-25.6$ points, CI $-36.7$ to $-15.6$; $p_{\text{Holm}} = 0.001$ for both). The verifier sent back 45 of 90 B drafts and 27 of 83 D drafts and removed 21 and 28 claims. Coverage rose by 19.1 points in B ($p_{\text{Holm}} = 0.005$) and did not change significantly in D, and the share of acceptable actions did not change in either comparison. Without a verifier the team was again more accurate than the single agent, though not significantly ($-14.4$ points, $p = 0.073$).
+
 \subsection{Kinds of error}
 
 In first drafts the single agent made two kinds of error. It cited 27 figures in A and 29 in B at the wrong scale, on the two scale traps, the per-share trap and the case with many figures, and 14 values in each condition that did not match the evidence they cited. The team made no scale errors; its 15 (C) and 18 (D) errors were values that did not match the cited evidence, and they came from six cases. Three claims in B and D cited an ID that did not exist.
-
-Figures can also reach the investor in the text of the explanation without a citation. Without a verifier this happened 12 times in A and 28 times in C over the three repeats; with a verifier it did not happen. Numbers in the text at the wrong scale were rarer: 7 in A, 4 in C, none in D, and 1 in B, which the verifier could not see because it was not cited.
-
-\subsection{The report reader}
-
-Of the 128 reference figures, the reader read 80 correctly (63\%), marked 34 as ambiguous (27\%) and missed 12 (9\%). Two were wrong but marked verified: for one company's total equity in 2025 and 2024 the reader extracted two values each, one correct and one from a different line. All 46 ambiguous or missed figures came from the two Arabic documents, 33 of the 36 Abu Qir figures and 13 of the 18 in the Talaat Moustafa summary. On the four English statements the reader got 72 of 74 figures right.
-
 \subsection{Human rating}
 
-\begin{table}[t]
-\centering
-\small
-\begin{tabular}{@{}lrrrr@{}}
-\toprule
- & A & B & C & D \\
-\midrule
-Supported claims, mean & 8.18 & 6.73 & 6.64 & 7.50 \\
-Unsupported claims, mean & 0.36 & 0.27 & 0.41 & 0.32 \\
-Contradicted claims, total & 11 & 6 & 18 & 3 \\
-Any unsupp.\ or contrad. & 10 & 8 & 11 & 9 \\
-Unclear figures disclosed & 21 & 21 & 21 & 20 \\
-Portfolio effect correct & 20 & 20 & 20 & 22 \\
-Fits investor's profile & 18 & 22 & 18 & 22 \\
-\bottomrule
-\end{tabular}
-\caption{Blind human rating, 22 explanations per condition. Rows 4 to 7 count explanations.}
-\label{tab:rating}
-\end{table}
+All 88 sampled explanations were rated, and the results were unblinded only after the rating was finished (Table~\ref{tab:rating} in Appendix~\ref{app:rating}). Contradicted claims were fewer with the verifier, for the single agent (6 against 11) and for the team (3 against 18), but they did not fall to zero as wrong cited figures did. Unsupported claims were rare in every condition, at 6 to 9 per 22 explanations, and in each condition between a third and a half of the explanations had at least one unsupported or contradicted claim. Disclosure of unclear figures and the portfolio effect were rated correct in at least 91\% of explanations everywhere. All 44 explanations from the verifier conditions were rated as fitting the investor, against 18 of 22 in each condition without one. The plan set no test for the rating, and with 22 explanations per condition these differences are descriptive.
 
-All 88 sampled explanations were rated, and the results were unblinded only after the rating was finished (Table~\ref{tab:rating}). Contradicted claims were fewer with the verifier, for the single agent (6 against 11) and for the team (3 against 18), but they did not fall to zero as wrong cited figures did. Unsupported claims were rare in every condition, at 6 to 9 per 22 explanations, and in each condition between a third and a half of the explanations had at least one unsupported or contradicted claim. Disclosure of unclear figures and the portfolio effect were rated correct in at least 91\% of explanations everywhere. All 44 explanations from the verifier conditions were rated as fitting the investor, against 18 of 22 in each condition without one. The plan set no test for the rating, and with 22 explanations per condition these differences are descriptive.
-
-The rater left notes on 10 explanations. Where a note explains a contradicted claim in a verifier condition, it concerns a statement the verifier does not check: net interest income described as a margin, and a projection of the portfolio after a hypothetical purchase. On the 18 re-rated explanations, the rater's second round and the other author's ratings were each compared with the first round. Kappa for disclosure was 0.82 and 0.61 (17 and 16 of 18 answers the same), for any unsupported or contradicted claim 0.57 and 0.46 (14 and 13 of 18), and for fit to profile 0.44 and 0.31 (16 and 15 of 18); with few ``no'' answers, kappa stays low even at this agreement. Every portfolio answer was ``yes'', so kappa is not defined for that item. Unsupported counts were within one in all 36 comparisons and contradicted counts in 35. The second round and the second rater each found a problem in four explanations the first round had counted as clean, and the second rater found problems in 11 explanations against the first rater's 8, so the first round was not unusually strict. We treat the fit-to-profile ratings as indicative only.
+The rater left notes on 10 explanations. Where a note explains a contradicted claim in a verifier condition, it concerns a statement the verifier does not check: net interest income described as a margin, and a projection of the portfolio after a hypothetical purchase. Agreement on the 18 re-rated explanations was moderate and lowest for fit to profile (Appendix~\ref{app:rating}), so we treat those ratings as indicative only.
 
 \section{Discussion}
 
 H1 is supported for both systems. The verifier is under 300 lines of plain code, needs no extra model, and added a third of a model call per run. Most of its effect came from the revision step: 57 drafts in B and D were sent back, and only 21 claims had to be removed afterwards. Coverage went up, likely because the revision request names each failing evidence ID with the problem and asks the model to correct the figure from the evidence first, so the model tends to cite the right number and keep the point.
 
-Without a verifier the team was more accurate than the single agent and made no scale errors at all. The test does not show why. One possibility is that the team reads the figures in a separate step before the decision is written, so unit conversions are done once by a role whose only job is the figures. Once a verifier is added the team gives no measurable gain in accuracy, and the single agent with a verifier needs about 40\% of the team's calls (1.33 against 3.30 per run). This is an exploratory result from 30 cases and one model.
+Without a verifier the team was more accurate than the single agent and made no scale errors at all. The test does not show why. One possibility is that the team reads the figures in a separate step before the decision is written, so unit conversions are done once by a role whose only job is the figures. Once a verifier is added the team gives no measurable gain in accuracy, and the single agent with a verifier needs about 40\% of the team's calls (1.33 against 3.30 per run). This is an exploratory result from 30 cases; with the second model the team's advantage without a verifier was smaller and not significant.
 
-The verifier compares figures with the reader's evidence, while the scoring compares them with reference values read independently from the reports. The two coincide only where the reader read the page correctly. In these tests they almost always did: the reader got 72 of 74 English figures right, and no wrong figure in any answer came from a reader mistake. The two figures it got wrong but marked verified would have passed the verifier if an agent had cited them. With a weaker reader the verifier would pass more wrong figures, so the zero in B and D shows only that no figure disagreed with the evidence. The reader was weakest on scanned Arabic tables, where all 46 unclear or missed figures came from. Those figures reach the agents marked as unclear, and the agents are told not to rely on them. That is safe, but it leaves questions about those two documents with less support.
+The self-check shows why the comparison is done in code. Given its own draft and the evidence, the model flagged only 8 of the 21 drafts with a wrong figure, in line with \citet{huang2024selfcorrect}, who found that on reasoning tasks self-correction without external feedback did not help. The second model made almost twice as many errors as the first, and the verifier still kept all of them from the investor, so in these tests its effect did not depend on how often the model erred.
 
-For EGX companies, where some disclosures are scanned and some are in Arabic only, the results suggest a simple rule for systems that build advice on company reports: keep the figures in a store with page references, and do not show any number that cannot be matched to that store. The harder problem is reading the reports correctly into that store.
+The verifier compares figures with the reader's evidence, not with the reports, so it cannot catch a figure the reader misread and an agent copied. Of the 128 reference figures, the reader read 80 correctly, marked 34 as ambiguous and missed 12; two, one company's total equity in two years, were wrong but marked verified and would have passed the verifier if an agent had cited them. No wrong figure in any answer came from a reader mistake, and on the four English statements the reader got 72 of 74 figures right. With a weaker reader the zero in B and D would mean less. All 46 ambiguous or missed figures came from the two Arabic documents, 33 of the 36 Abu Qir figures and 13 of the 18 in the Talaat Moustafa summary; they reach the agents marked as unclear, which is safe but leaves questions about those two documents with less support.
+
+For systems that build advice on EGX reports, the results suggest keeping the figures in a store with page references and showing no number that cannot be matched to it; reading scanned Arabic reports into that store correctly is the harder problem.
 
 \section{Conclusion}
 
-We compared two ways of keeping wrong figures out of investment recommendations built from Egyptian company disclosures: a team of agents, and a rule-based verifier that checks every figure against the evidence. On 30 test cases, the verifier removed every wrong cited figure for both systems without lowering coverage or changing the choice of action, and with it the single agent was as accurate as the team at about 40\% of the calls. Contradicted statements became rarer but did not disappear, because the verifier checks only numbers. The verifier is only as accurate as the evidence it checks against, and reading scanned Arabic statements is the weakest part of the pipeline. Other models, more companies and more raters would show how far these results carry.
+We compared two ways of keeping wrong figures out of investment recommendations built from Egyptian company disclosures: a team of agents, and a rule-based verifier that checks every figure against the evidence. On 30 test cases and two free models, the verifier removed every wrong cited figure for both systems without lowering coverage or changing the choice of action, and with it the single agent was as accurate as the team at about 40\% of the calls. A self-check by the model itself caught fewer than half of the errors. Contradicted statements became rarer but did not disappear, because the verifier checks only numbers. The verifier is only as accurate as the evidence it checks against, and reading scanned Arabic statements is the weakest part of the pipeline.
 
 \section*{Limitations}
 \label{sec:limitations}
 
-All test runs used one free model, Qwen3.8-27B. Larger or paid models may make fewer or different errors, which would change the verifier's effect. A second model was planned as an exploratory comparison but was not run on the test set.
+The main runs used one free model, Qwen3.8-27B, and the replication a second, MiniMax M3.1 Flash, both of moderate size. Larger or paid models may make fewer or different errors, which would change the verifier's effect. The self-check condition and the second model were added after the main runs, with plan addenda written before their runs, and are exploratory; seven of the second model's 360 runs failed and are missing from its analysis.
 
 The cases come from six reports of five companies, and development and test cases share those reports, with different investors, questions and figures. Half the test cases are traps, so error rates without a verifier are higher than they would be on ordinary questions; on natural cases alone they were 11\% (A) and 7\% (C). Even at temperature 0 the repeats of a case disagreed in 5 of 30 cases in A and 2 in C; three repeats average this out but do not remove it.
 
@@ -303,13 +286,44 @@ Scanned figures were confirmed against the statements' own arithmetic wherever t
 \section{Runs and sensitivity analyses}
 \label{app:sensitivity}
 
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figure_outcomes.png}
+\caption{All 360 test runs by condition and kind of case. A run is wrong in the draft if any cited figure was wrong; in ``removed'' runs the verifier deleted at least one figure after the revision. The unlabelled segment is one run.}
+\label{fig:outcomes}
+\end{figure}
+
 The first two repeats finished on 28 November. The third stopped after 8 runs that day because the free daily allowance ran out; paying beyond the allowance was switched off, so the service refused the remaining calls and nothing was charged. Those runs resumed after the allowance reset and finished early on 29 November. A run that failed was run again in the same folder, keeping the runs that had already succeeded, and each retry is recorded. The logistic model is fitted over all runs with runs of the same case correlated (GEE, exchangeable correlation, robust errors) and is reported as not estimable when a condition has no wrong figures.
 
 On each case's majority outcome, an exact McNemar test gives $p = 0.016$ for B against A (7 cases where only A was wrong, none the other way) and $p = 0.125$ for D against C (4 cases, none the other way); with so few discordant cases the second test cannot reach significance. At a 0.05\% tolerance the differences are $-23.3$ points ($p = 0.005$) and $-12.2$ points ($p = 0.056$); at 2\% they equal the main result. The logistic model cannot be estimated because B and D have no wrong figures at all. Measured per cited figure, 8.4\% were wrong in A, 3.0\% in C and none in B or D ($p_{\text{Holm}} = 0.015$ and $0.043$).
 
+On NVIDIA's free service, 42 of the 360 MiniMax runs failed the first time, mostly with connection errors or timeouts, and were run again in the same folder; seven D runs in the second repeat failed on all three retries, and counting them as wrong still gives $-17.8$ points for D against C ($p = 0.015$). Team runs took about 390 seconds, against 37 in A, mostly waiting for the service. The McNemar test gives $p = 0.001$ for B against A (11 cases where only A was wrong) and $p = 0.031$ for D against C (6 cases). In the main runs, figures also reached the investor in the text of the explanation without a citation. Without a verifier this happened 12 times in A and 28 times in C over the three repeats; with a verifier it did not happen. Numbers in the text at the wrong scale were rarer: 7 in A, 4 in C, none in D, and 1 in B, which the verifier could not see because it was not cited. The portfolio checks blocked 3 MiniMax recommendations in A and 2 in B. The repeats of a case disagreed on a wrong figure in 5 of 30 cases in A and 13 in C, and never in B or D.
+
 \section{Human rating procedure}
 \label{app:rating}
 
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & A & B & C & D \\
+\midrule
+Supported claims, mean & 8.18 & 6.73 & 6.64 & 7.50 \\
+Unsupported claims, mean & 0.36 & 0.27 & 0.41 & 0.32 \\
+Contradicted claims, total & 11 & 6 & 18 & 3 \\
+Any unsupp.\ or contrad. & 10 & 8 & 11 & 9 \\
+Unclear figures disclosed & 21 & 21 & 21 & 20 \\
+Portfolio effect correct & 20 & 20 & 20 & 22 \\
+Fits investor's profile & 18 & 22 & 18 & 22 \\
+\bottomrule
+\end{tabular}
+\caption{Blind human rating, 22 explanations per condition. Rows 4 to 7 count explanations.}
+\label{tab:rating}
+\end{table}
+
 The sample is a quarter of each condition's 90 runs, rounded down, drawn at random. Before the sheet was shown to the rater, three team explanations still said ``both analysts'', so the hiding rule was extended to that phrase and the same sample was drawn again. The rater received the rating guide, the practice sheet with the other author's answers, and a short guide with two worked examples from development runs. Five entries with typing slips (missing initials, two values typed into one cell, values shifted by one column) were sent back to the rater, who corrected them; nobody else changed a rating.
+
+On the 18 re-rated explanations, the rater's second round and the other author's ratings were each compared with the first round. Kappa for disclosure was 0.82 and 0.61 (17 and 16 of 18 answers the same), for any unsupported or contradicted claim 0.57 and 0.46 (14 and 13 of 18), and for fit to profile 0.44 and 0.31 (16 and 15 of 18); with few ``no'' answers, kappa stays low even at this agreement. Every portfolio answer was ``yes'', so kappa is not defined for that item. Unsupported counts were within one in all 36 comparisons and contradicted counts in 35. The second round and the second rater each found a problem in four explanations the first round had counted as clean, and the second rater found problems in 11 explanations against the first rater's 8, so the first round was not unusually strict.
 
 \end{document}
