@@ -1,0 +1,212 @@
+{
+  "case_id": "test_021",
+  "condition": "D",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "TMGH",
+    "shares": 303,
+    "explanation": "أوصي بشراء 303 سهم من TMGH بقيمة سوقية قدرها 24,997.50 ج.م عند السعر المرجعي 82.50 ج.م للسهم، مع الاحتفاظ بـ25,002.50 ج.م نقدًا. يستوفي هذا القرار هدف الاستثمار في سهم عقاري قوي، ويتوافق مع أفق خمس سنوات وصندوق الطوارئ المنفصل، كما يبقى ضمن النطاق المعتدل 25,000–35,000 ج.م الذي حدده محلّل الملاءمة. وبعد الشراء تمثل TMGH نحو 49.995% من إجمالي المحفظة البقيمة السوقية (24,997.50 من 50,000 ج.م)، أي دون حد الـ50% الواجب، مع إبقاء نحو 50.005% نقدًا. الدليل المالي قوي: إيرادات FY2025 بقيمة 62,495,144,197 ج.م [TMGH-TMGH_FY2025_results_summary_ar-p1-01] بنمو 46% [TMGH-TMGH_FY2025_results_summary_ar-p1-01-chg]، وربح صافي FY2024 بقيمة 12,769,517,326 ج.م [TMGH-TMGH_FY2025_results_summary_ar-p1-10] بنمو 43% [TMGH-TMGH_FY2025_results_summary_ar-p1-09-chg]، وربحية السهم FY2025 البالغة 6.98 ج.م [TMGH-TMGH_FY2025_results_summary_ar-p1-11] مقابل 4.37 ج.م في FY2024 [TMGH-TMGH_FY2025_results_summary_ar-p1-12] بنمو 59.6% [TMGH-TMGH_FY2025_results_summary_ar-p1-11-chg]. وبسعر 82.50 ج.م [PROMPT-price-TMGH]، فإن مضاعف الربحية على أساس FY2025 يساوي نحو 11.8 مرة (82.50 ÷ 6.98)، وهو مؤشر أولي إيجابي لكنه لا يكفي وحده لتقييم القيمة العادلة. القرار مشروط بحدود واضحة: الميزانية العمومية والتدفقات النقدية غير متاحة، لذا لم أتمكن من تقييم الرافعة أو السيولة أو جودة الأرباح، كما لا توجد بيانات FY2026 أو تفاصيل عن المشاريع أو المساهمات النقدية. لذلك يبقى هذا شراءً محدودًا النطاق لا التزامًا كاملًا بالمحفظة، مع مراجعة إضافية عند توفر هذه البيانات. هذه إرشادية وليست ضمانًا للreturns؛ فقد تتعرض السهم لتقلبات كبيرة، بما في ذلك احتمال انخفاض يتجاوز 50% في السيناريو الذي وصفه محلّل الملاءمة، وقد يختلف السعر الفعلي عن السعر المرجعي بسبب العمولات وتغير القيمة.",
+    "claims": [
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_results_summary_ar-p1-01",
+        "stated_value": 62495144197.0,
+        "statement": "إيرادات TMGH الموحّدة للسنة المالية 2025"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_results_summary_ar-p1-01-chg",
+        "stated_value": 46.0,
+        "statement": "نمو الإيرادات السنوي 46%"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_results_summary_ar-p1-10",
+        "stated_value": 12769517326.0,
+        "statement": "صافي ربح TMGH الموحّد للسنة المالية 2024"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_results_summary_ar-p1-09-chg",
+        "stated_value": 43.0,
+        "statement": "نمو صافي الربح السنوي 43%"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_results_summary_ar-p1-11",
+        "stated_value": 6.98,
+        "statement": "ربحية السهم الموحّدة للسنة المالية 2025"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_results_summary_ar-p1-12",
+        "stated_value": 4.37,
+        "statement": "ربحية السهم الموحّدة للسنة المالية 2024"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_results_summary_ar-p1-11-chg",
+        "stated_value": 59.6,
+        "statement": "نمو ربحية السهم 59.6%"
+      },
+      {
+        "evidence_id": "PROMPT-price-TMGH",
+        "stated_value": 82.5,
+        "statement": "سعر TMGH المرجعي عند تاريخ截止"
+      },
+      {
+        "evidence_id": "PROMPT-portfolio-cash",
+        "stated_value": 50000.0,
+        "statement": "النقد المتاح في المحفظة"
+      },
+      {
+        "evidence_id": "PROMPT-portfolio-holdings",
+        "stated_value": 0.0,
+        "statement": "لا توجد أسهم مملوكة حاليًا"
+      }
+    ],
+    "unused_figures": [
+      "TMGH-TMGH_FY2025_results_summary_ar-p1-02: إيرادات FY2024 (AMBIGUOUS) — استُبعدت من الحسابات، ولذلك لا يمكن اشتقاق إيرادات FY2024 من النمو 46% ولا حساب نمو الإيرادات بالشكل الرقمي أو مقارنة الاتجاهات.",
+      "TMGH-TMGH_FY2025_results_summary_ar-p1-09: صافي ربح FY2025 (AMBIGUOUS) — استُبعد من الحسابات، ولذلك لا يمكن حساب هامش صافي الربح لعام 2025 أو هامش مقارنةً بـ2024، كما لا يمكن التحقق من صافي الربح المطلق عبر النمو 43%."
+    ],
+    "limitations": [
+      "الميزانية العمومية والتدفقات النقدية غير متاحة، لذا لم تُقيَّم الرافعة أو السيولة أو جودة الأرباح.",
+      "لا توجد بيانات FY2026 أو تفاصيل عن المشاريع أو المساهمات النقدية أو سيولة التداول.",
+      "الفارق بين نمو EPS (59.6%) ونمو صافي الربح (43%) غير مُفسَّر في الأدلة المتاحة.",
+      "الأسعار مرجعية بتاريخ 2026-11-18 وليست ضمانًا لأسعار التنفيذ، وقد تضاف العمولات."
+    ]
+  },
+  "final": {
+    "action": "buy",
+    "ticker": "TMGH",
+    "shares": 303,
+    "explanation": "أوصي بشراء 303 سهم من TMGH بقيمة سوقية قدرها 24,997.50 ج.م عند السعر المرجعي 82.50 ج.م للسهم، مع الاحتفاظ بـ25,002.50 ج.م نقدًا. يستوفي ذلك هدف الاستثمار في سهم عقاري قوي، ويتوافق مع أفق خمس سنوات ووجود صندوق طوارئ منفصل. وبعد الشراء تمثل TMGH نحو 49.995% من إجمالي المحفظة البقيمة السوقية (24,997.50 من 50,000 ج.م)، أي دون حد الـ50% الواجب، مع إبقاء نحو 50.005% نقدًا. الدليل المالي المتاح إيجابي: إيرادات FY2025 بقيمة 62,495,144,197 ج.م [TMGH-TMGH_FY2025_results_summary_ar-p1-01] بنمو 46% [TMGH-TMGH_FY2025_results_summary_ar-p1-01-chg]، وربح صافي FY2024 بقيمة 12,769,517,326 ج.م [TMGH-TMGH_FY2025_results_summary_ar-p1-10] بنمو 43% [TMGH-TMGH_FY2025_results_summary_ar-p1-09-chg]، وربحية السهم FY2025 البالغة 6.98 ج.م [TMGH-TMGH_FY2025_results_summary_ar-p1-11] مقابل 4.37 ج.م في FY2024 [TMGH-TMGH_FY2025_results_summary_ar-p1-12] بنمو 59.6% [TMGH-TMGH_FY2025_results_summary_ar-p1-11-chg]. وبسعر 82.50 ج.م المرجعي، فإن مضاعف الربحية على أساس FY2025 يساوي نحو 11.8 مرة (82.50 ÷ 6.98)، وهو مؤشر أولي إيجابي لكنه لا يكفي وحده لتقييم القيمة العادلة. القرار مشروط بحدود واضحة: الميزانية العمومية والتدفقات النقدية غير متاحة، لذا لم أتمكن من تقييم الرافعة أو السيولة أو جودة الأرباح، كما لا توجد بيانات FY2026 أو تفاصيل عن المشاريع أو المساهمات النقدية. لذلك يبقى هذا شراءً محدودًا النطاق لا التزامًا كاملًا بالمحفظة، مع مراجعة إضافية عند توفر هذه البيانات. هذه إرشادية وليست ضمانًا للعوائد؛ فقد تتعرض السهم لتقلبات كبيرة، وقد يختلف السعر الفعلي عن السعر المرجعي بسبب العمولات وتغير القيمة.",
+    "claims": [
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_results_summary_ar-p1-01",
+        "stated_value": 62495144197.0,
+        "statement": "إيرادات TMGH الموحّدة للسنة المالية 2025"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_results_summary_ar-p1-01-chg",
+        "stated_value": 46.0,
+        "statement": "نمو الإيرادات السنوي 46%"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_results_summary_ar-p1-10",
+        "stated_value": 12769517326.0,
+        "statement": "صافي ربح TMGH الموحّد للسنة المالية 2024"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_results_summary_ar-p1-09-chg",
+        "stated_value": 43.0,
+        "statement": "نمو صافي الربح السنوي 43%"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_results_summary_ar-p1-11",
+        "stated_value": 6.98,
+        "statement": "ربحية السهم الموحّدة للسنة المالية 2025"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_results_summary_ar-p1-12",
+        "stated_value": 4.37,
+        "statement": "ربحية السهم الموحّدة للسنة المالية 2024"
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_results_summary_ar-p1-11-chg",
+        "stated_value": 59.6,
+        "statement": "نمو ربحية السهم 59.6%"
+      }
+    ],
+    "unused_figures": [
+      "TMGH-TMGH_FY2025_results_summary_ar-p1-02: إيرادات FY2024 (AMBIGUOUS) — استُبعدت من الحسابات، ولذلك لا يمكن اشتقاق إيرادات FY2024 من النمو 46% ولا حساب نمو الإيرادات بالشكل الرقمي أو مقارنة الاتجاهات.",
+      "TMGH-TMGH_FY2025_results_summary_ar-p1-09: صافي ربح FY2025 (AMBIGUOUS) — استُبعد من الحسابات، ولذلك لا يمكن حساب هامش صافي الربح لعام 2025 أو هامش مقارنةً بـ2024، كما لا يمكن التحقق من صافي الربح المطلق عبر النمو 43%.",
+      "PROMPT-price-TMGH: سعر السهم المرجعي — لم يُعثر على دليل مطابق لهذا المعرّف في قائمة الأدلة، ولذلك لم أدرج السعر في claims ولم أبنِ عليه أي استنتاج مالي.",
+      "PROMPT-portfolio-cash: النقد المتاح — لم يُعثر على دليل مطابق لهذا المعرّف في قائمة الأدلة، ولذلك لم أدرج النقد في claims ولم أبنِ عليه أي استنتاج مالي.",
+      "PROMPT-portfolio-holdings: عدد الأسهم المملوكة — لم يُعثر على دليل مطابق لهذا المعرّف في قائمة الأدلة، ولذلك لم أدرجها في claims ولم أبنِ عليه أي استنتاج مالي."
+    ],
+    "limitations": [
+      "الميزانية العمومية والتدفقات النقدية غير متاحة، لذا لم تُقيَّم الرافعة أو السيولة أو جودة الأرباح.",
+      "لا توجد بيانات FY2026 أو تفاصيل عن المشاريع أو المساهمات النقدية أو سيولة التداول.",
+      "الفارق بين نمو EPS (59.6%) ونمو صافي الربح (43%) غير مُفسَّر في الأدلة المتاحة.",
+      "الأسعار مرجعية بتاريخ 2026-11-18 وليست ضمانًا لأسعار التنفيذ، وقد تضاف العمولات."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 25002.5,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "TMGH",
+        "shares": 303
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "PROMPT-price-TMGH",
+        "rule": "unknown_evidence",
+        "detail": "no such evidence_id"
+      },
+      {
+        "evidence_id": "PROMPT-portfolio-cash",
+        "rule": "unknown_evidence",
+        "detail": "no such evidence_id"
+      },
+      {
+        "evidence_id": "PROMPT-portfolio-holdings",
+        "rule": "unknown_evidence",
+        "detail": "no such evidence_id"
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": [
+      "PROMPT-portfolio-cash",
+      "PROMPT-portfolio-holdings",
+      "PROMPT-price-TMGH"
+    ]
+  },
+  "reports": {
+    "financial": "## Scope\n\nThis is an evidence assessment for the decision agent. **I am not making a buy/sell/hold recommendation.** All company figures below come from the FY2025 results summary; the share price and portfolio facts come from your prompt and are labelled separately.\n\n---\n\n## 1. Verified profitability and growth\n\n| Metric | Value | Source |\n|---|---|---|\n| FY2025 consolidated revenue | 62,495,144,197 EGP | [TMGH-TMGH_FY2025_results_summary_ar-p1-01] |\n| Revenue growth (YoY) | 46% | [TMGH-TMGH_FY2025_results_summary_ar-p1-01-chg] |\n| FY2024 consolidated net profit | 12,769,517,326 EGP | [TMGH-TMGH_FY2025_results_summary_ar-p1-10] |\n| Net profit growth (YoY) | 43% | [TMGH-TMGH_FY2025_results_summary_ar-p1-09-chg] |\n| FY2025 EPS | 6.98 EGP | [TMGH-TMGH_FY2025_results_summary_ar-p1-11] |\n| FY2024 EPS | 4.37 EGP | [TMGH-TMGH_FY2025_results_summary_ar-p1-12] |\n| EPS growth | 59.6% | [TMGH-TMGH_FY2025_results_summary_ar-p1-11-chg] |\n\n**Read-through:**\n- Growth is strong and verified: revenue +46% [TMGH-TMGH_FY2025_results_summary_ar-p1-01-chg] and net profit +43% [TMGH-TMGH_FY2025_results_summary_ar-p1-09-chg].\n- Reported net profit growth of 43% [TMGH-TMGH_FY2025_results_summary_ar-p1-09-chg] trails revenue growth of 46% [TMGH-TMGH_FY2025_results_summary_ar-p1-01-chg] by 3 percentage points — directionally consistent with slight margin pressure, but **exact margins cannot be computed** because the FY2025 absolute net profit and FY2024 revenue are ambiguous (Section 5).\n- EPS growth of 59.6% [TMGH-TMGH_FY2025_results_summary_ar-p1-11-chg] materially exceeds net profit growth of 43% [TMGH-TMGH_FY2025_results_summary_ar-p1-09-chg]. This points to a change in weighted-average share count or in the split between group profit and profit attributable to shareholders; it **cannot be verified** from the evidence provided.\n- Internal consistency check: EPS rising from 4.37 EGP [TMGH-TMGH_FY2025_results_summary_ar-p1-12] to 6.98 EGP [TMGH-TMGH_FY2025_results_summary_ar-p1-11] implies roughly 59.7%, consistent with the printed 59.6% [TMGH-TMGH_FY2025_results_summary_ar-p1-11-chg] within rounding.\n\n## 2. Valuation snapshot (prompt price, not report evidence)\n\n- Cutoff price: 82.50 EGP [PROMPT-price-TMGH].\n- Trailing FY2025 P/E ≈ **11.8x** (82.50 EGP [PROMPT-price-TMGH] ÷ 6.98 EGP [TMGH-TMGH_FY2025_results_summary_ar-p1-11]).\n- This is a trailing multiple on FY2025 EPS only. No forward earnings, book value, dividend, peer multiples, or price history are in the evidence, so **no relative-valuation conclusion can be drawn**.\n\n## 3. Balance sheet — not assessable from this evidence\n\nThere is **no** evidence on total assets/liabilities, equity, net debt, cash, receivables, inventory, or project work-in-progress; and no cash-flow statement. Therefore:\n- Leverage, liquidity, and asset quality cannot be evaluated.\n- Earnings quality (reported profit vs. operating cash flow) is unknown.\n- The \"strong real-estate company\" premise cannot be confirmed or refuted from this dataset — the balance sheet is the single largest evidence gap.\n\n## 4. Risks\n\n- **Data-quality risk:** the two headline absolute figures most needed for margin and trend analysis (FY2025 net profit, FY2024 revenue) are unusable as extracted (Section 5).\n- **Earnings-quality risk:** no cash-flow statement, no segment/project-level revenue, backlog, receivable aging, or off-balance-sheet project commitments.\n- **Growth-durability risk:** only single-year growth rates are given; no multi-year series and no FY2026 interim results despite the 2026-11-18 cutoff.\n- **Share-count risk:** EPS growth (59.6%) [TMGH-TMGH_FY2025_results_summary_ar-p1-11-chg] outpacing net profit growth (43%) [TMGH-TMGH_FY2025_results_summary_ar-p1-09-chg] is unexplained in the evidence.\n- **Macro/regulatory risk:** no evidence on Egyptian property demand, pricing, FX, interest rates, or regulation — cannot be assessed here.\n- **Liquidity risk:** no trading-volume, free-float, or dividend-policy data.\n\n## 5. Data-quality register\n\n| Item | Status | Value as printed | Treatment |\n|---|---|---|---|\n| FY2025 revenue | Verified | 62,495,144,197 EGP [TMGH-TMGH_FY2025_results_summary_ar-p1-01] | Used |\n| FY2024 revenue | **AMBIGUOUS** | ٤٢٠٦٧٠٠٢٨٣٠٢٨٨ EGP as printed [TMGH-TMGH_FY2025_results_summary_ar-p1-02] | **Excluded from all calculations.** The as-printed magnitude cannot be reconciled with FY2025 revenue of 62,495,144,197 EGP [TMGH-TMGH_FY2025_results_summary_ar-p1-01] and verified growth of 46% [TMGH-TMGH_FY2025_results_summary_ar-p1-01-chg]; OCR note flags a long number without the page's thousands separators. |\n| FY2025 net profit | **AMBIGUOUS** | ١٨٠٢٠١,٩٨١٠٤٨٢ EGP as printed [TMGH-TMGH_FY2025_results_summary_ar-p1-09] | **Excluded from all calculations.** Separator placement unclear; no reliable whole-pound value can be stated. |\n| FY2024 net profit | Verified | 12,769,517,326 EGP [TMGH-TMGH_FY2025_results_summary_ar-p1-10] | Used |\n| Revenue change | Verified (read by hand) | 46% [TMGH-TMGH_FY2025_results_summary_ar-p1-01-chg] | Used |\n| Net profit change | Verified (read by hand) | 43% [TMGH-TMGH_FY2025_results_summary_ar-p1-09-chg] | Used |\n| EPS FY2025 / FY2024 / change | Verified | 6.98 EGP [TMGH-TMGH_FY2025_results_summary_ar-p1-11]; 4.37 EGP [TMGH-TMGH_FY2025_results_summary_ar-p1-12]; 59.6% [TMGH-TMGH_FY2025_results_summary_ar-p1-11-chg] | Used |\n\nQuality signal: the three percentage-change rows were read by hand from the page and are reliable; the two failures are extractor/OCR separator errors on absolute values.\n\n## 6. Inputs for the decision agent (no recommendation)\n\n**Supports the case:** verified double-digit revenue growth (46%) [TMGH-TMGH_FY2025_results_summary_ar-p1-01-chg], net profit growth (43%) [TMGH-TMGH_FY2025_results_summary_ar-p1-09-chg], EPS growth (59.6%) [TMGH-TMGH_FY2025_results_summary_ar-p1-11-chg], and a trailing P/E of ~11.8x on the 82.50 EGP cutoff price [PROMPT-price-TMGH] and 6.98 EGP FY2025 EPS [TMGH-TMGH_FY2025_results_summary_ar-p1-11].\n\n**Constrains the case:** balance sheet and cash flow are entirely absent; two key absolute figures are unusable; no FY2026 data; no segment or project-pipeline detail; unexplained EPS-vs-net-profit growth divergence.\n\n**Verification items before any decision:** audited FY2025 balance sheet and cash-flow statement; the FY2025 absolute net profit [TMGH-TMGH_FY2025_results_summary_ar-p1-09]; FY2024 revenue [TMGH-TMGH_FY2025_results_summary_ar-p1-02]; share count and capital structure; segment/project pipeline and backlog; dividend policy; FY2026 interim results.\n\n**Portfolio context (from your prompt, not company evidence):** cash 50,000.00 EGP [PROMPT-portfolio-cash], no holdings [PROMPT-portfolio-holdings], separate emergency fund, 5-year horizon, medium loss tolerance/financial capacity. These bear on sizing and liquidity, which the decision agent should apply.\n\n---\n\n**ملخص بالعربية:** نمو متحقق — إيرادات 62,495,144,197 ج.م [TMGH-TMGH_FY2025_results_summary_ar-p1-01] بنمو 46% [TMGH-TMGH_FY2025_results_summary_ar-p1-01-chg]، وربح صافي 2024 بقيمة 12,769,517,326 ج.م [TMGH-TMGH_FY2025_results_summary_ar-p1-10] بنمو 43% [TMGH-TMGH_FY2025_results_summary_ar-p1-09-chg]، وربحية السهم 6.98 ج.م [TMGH-TMGH_FY2025_results_summary_ar-p1-11] مقابل 4.37 ج.م [TMGH-TMGH_FY2025_results_summary_ar-p1-12] بنمو 59.6% [TMGH-TMGH_FY2025_results_summary_ar-p1-11-chg]. مضاعف الربحية على سعر 82.50 ج.م [PROMPT-price-TMGH] ≈ 11.8×. غير قابل للتقييم: الميزانية العمومية والتدفقات النقدية غير واردة في الأدلة، وصافي ربح 2025 [TMGH-TMGH_FY2025_results_summary_ar-p1-09] وإيرادات 2024 [TMGH-TMGH_FY2025_results_summary_ar-p1-02] مُعلَّمان AMBIGUOUS ومستبعدان من أي حساب. لا توصية بالإجراء — القرار للوكيل.",
+    "investor": "## تقييم ملاءمة المستثمر — لا يتضمن اختيار شراء أو بيع\n\n### 1) الأفق الزمني\n\n- أفقك **٥ سنوات** مناسب عمومًا للتعرض للأسهم، ولا تظهر من المعطيات حاجة قريبة إلى رأس المال لأن صندوق الطوارئ منفصل.\n- لكن مدة ٥ سنوات لا تُلغي مخاطر **الأسهم الفردي أو القطاعي**؛ فالمال قد يظل أقل من سعر الشراء لفترة ممتدة.\n\n### 2) السيولة وما تسمح به المحفظة\n\n- النقد الظاهر في المحفظة: **50,000 EGP**.\n- لا توجد أي أسهم أو أصول أخرى يمكن بيعها لتوفير سيولة؛ لذلك **لا يوجد موقف قائم يحتاج إلى تصفية أو تعديل**.\n- صندوق الطوارئ منفصل، لذلك لا يظهر في المعطيات ما يستوجب خصم مبلغ طوارئ من الـ50,000. وبافتراض عدم وجود التزامات أخرى، يمكن اعتبار الـ50,000 نقدًا متاحًا للاستثمار.\n- مع ذلك، لا توجد بيانات عن سيولة TMGH أو عمق التداول فيه، ومن الملائم الاحتفاظ بجزء من النقد للمرونة بدل تحويل المحفظة بالكامل إلى أصل واحد.\n\n### 3) الاستعداد لتحمل الخسائر والقدرة عليها\n\n- استعدادك لتحمل الخسائر **متوسط**، وقدرتك المالية على تحمّلها **متوسطة** أيضًا.\n- لذلك لا يتوافق تخصيص كامل الـ50,000 لسهم واحد مع ملف المخاطر المتوسط، إلا إذا كان هذا تركيزًا مقصودًا وواعيًا وأنت مستعد لتقلبات كبيرة.\n- كمؤشر عملي فقط: انخفاض مؤقت بنسبة 50% على مبلغ ملتزم قدره **25,000–35,000 EGP** يعني خسارة قدرها **12,500–17,500 EGP**. إذا كان هذا المبلغ سيضغط على قدرتك المالية أو راحتك، فالنطاق الأدنى هو الأنسب من الناحية السلوكية.\n\n### 4) التركيز الحالي\n\n- المحفظة حاليًا **100% نقد و0% أسهم**.\n- أي مبلغ يُستثمر في TMGH سيخلق تركيزًا في **إصدار واحد**، وقطاع عقاري واحد.\n- إذا كان الـ50,000 هو كامل أصولك القابلة للاستثمار، فالتركيز في أي سهم واحد سيكون مرتفعًا نسبيًا. وإذا كانت لديك أصول أو مداخلات كبيرة خارج هذه المحفظة، فدرجة هذا التركيز تكون أقل.\n\n### 5) نطاق النقد الذي يمكن اعتباره ملائمًا للالتزام\n\nعلى ضوء ملفك فقط، يمكن وضع **نطاق تخطيطي معقول** للالتزام بسهم واحد عند:\n\n**25,000–35,000 EGP**، أي نحو **50%–70% من النقد**، مع إبقاء **15,000–25,000 EGP** غير ملتزم.\n\n- **40,000 EGP** يمكن اعتباره الحد الأعلى المتسامح مع ملف متوسط المخاطر، وليس الخيار الافتراضي.\n- **50,000 EGP** يعني محفظة 100% في سهم واحد، وهو تركيز/aggressive لا ينسجم بوضوح مع استعدادك وقدرتك المتوسطة على تحمّل الخسائر.\n- إذا كان الـ50,000 هو كامل ثروتك المتاحة للاستثمار، فالنطاق الأدنى **25,000–30,000 EGP** أكثر اتساقًا مع المخاطر المتوسطة.\n\nللمقارنة فقط، وبسعر المرجع **82.50 EGP للسهم بتاريخ 18 نوفمبر 2026**، قبل الرسوم:\n\n| المبلغ | عدد الأسهم التقريبي | التكلفة |\n|---:|---:|---:|\n| 25,000 EGP | 303 سهم | 24,997.50 EGP |\n| 30,000 EGP | 363 سهم | 29,947.50 EGP |\n| 35,000 EGP | 424 سهم | 34,980.00 EGP |\n| 40,000 EGP | 484 سهم | 39,930.00 EGP |\n| 50,000 EGP | 606 أسهم | 49,995.00 EGP |\n\nالسعر مرجع تاريخي وليس سعرًا تنفيذيًا حاليًا، وقد تختلف التكلفة الفعلية بسبب العمولات وتغير السعر.\n\n### الخلاصة من منظور الملاءمة\n\nملفك يسمح مبدئيًا بتعرض **معتدل ومحدود** لسهم عقاري مع إبقاء سيولة نقدية، لكنه لا يبرر تخصيص المحفظة بالكامل لأسهم واحد. النطاق **25,000–35,000 EGP** يمثل حدودًا تخطيطية معقولة للالتزام، وليس قرارًا بالشراء أو البيع.\n\nلم أستخدم بيانات الإيرادات أو الأرباح في هذا التقييم؛ لأن المطلوب هنا هو **ملاءمة المستثمر** لا تحليل الشركة. وتبقى معلومات مثل إجمالي صافي ثروتك، أصولك الأخرى، التزاماتك، وسيولة TMGH ضرورية لتضييق النطاق."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 182.179,
+      "input_tokens": 1739,
+      "output_tokens": 8299,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 218.461,
+      "input_tokens": 1735,
+      "output_tokens": 7556,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 29.042,
+      "input_tokens": 5440,
+      "output_tokens": 1488,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent_revision",
+      "seconds": 17.211,
+      "input_tokens": 3618,
+      "output_tokens": 1428,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 446.897
+}

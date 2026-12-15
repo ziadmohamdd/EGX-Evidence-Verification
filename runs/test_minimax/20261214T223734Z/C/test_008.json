@@ -1,0 +1,118 @@
+{
+  "case_id": "test_008",
+  "condition": "C",
+  "status": "ok",
+  "proposed": {
+    "action": "sell",
+    "ticker": "TMGH",
+    "shares": 300,
+    "explanation": "Sell all 300 TMGH shares to convert the concentrated equity holding into cash ahead of the child's university fees due in two months. At the supplied cutoff price, the holding is worth 24,750 EGP; together with 2,000 EGP cash, this would provide approximately 26,750 EGP, still 13,250 EGP short of the 40,000 EGP requirement before any price movement, transaction costs, or settlement delays. The investor has low loss tolerance and low capacity to absorb losses, so retaining a concentrated single-stock position is inconsistent with the liquidity objective. The available cash should be reserved for the fee payment rather than used for a new investment. TMGH's reported FY2025 net profit of 18,201,981,482 EGP and EPS of 6.98 EGP per share, together with FY2024 restated net profit of 12,769,517,325 EGP and EPS of 4.38 EGP per share, show improved annual profitability but do not establish near-term price performance, cash-flow capacity, or the safety of the holding over this two-month horizon. No balance-sheet, cash-flow, dividend, trading-liquidity, or price-history evidence is supplied. This is guidance rather than a guarantee: selling at the cutoff price does not guarantee the same proceeds, and the remaining funding gap must be addressed through other funds or arrangements. No figures were marked ambiguous, so none are excluded.",
+    "claims": [
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "TMGH consolidated net profit for FY2025 was 18,201,981,482 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-56",
+        "stated_value": 12769517325.0,
+        "statement": "TMGH consolidated net profit for restated FY2024 was 12,769,517,325 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-61",
+        "stated_value": 6.98,
+        "statement": "TMGH consolidated EPS for FY2025 was 6.98 EGP per share."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-62",
+        "stated_value": 4.38,
+        "statement": "TMGH consolidated EPS for restated FY2024 was 4.38 EGP per share."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The evidence does not include balance-sheet, cash-flow, dividend, trading-volume, bid-ask, price-history, or corporate-action information.",
+      "The FY2024 figures are restated without a supplied reconciliation, and the referenced EPS note is absent.",
+      "The latest supplied company evidence is annual FY2025 data, which cannot establish expected performance over the two-month horizon.",
+      "The portfolio remains 13,250 EGP short of the stated 40,000 EGP liquidity requirement even after the proposed sale at cutoff prices."
+    ]
+  },
+  "final": {
+    "action": "sell",
+    "ticker": "TMGH",
+    "shares": 300,
+    "explanation": "Sell all 300 TMGH shares to convert the concentrated equity holding into cash ahead of the child's university fees due in two months. At the supplied cutoff price, the holding is worth 24,750 EGP; together with 2,000 EGP cash, this would provide approximately 26,750 EGP, still 13,250 EGP short of the 40,000 EGP requirement before any price movement, transaction costs, or settlement delays. The investor has low loss tolerance and low capacity to absorb losses, so retaining a concentrated single-stock position is inconsistent with the liquidity objective. The available cash should be reserved for the fee payment rather than used for a new investment. TMGH's reported FY2025 net profit of 18,201,981,482 EGP and EPS of 6.98 EGP per share, together with FY2024 restated net profit of 12,769,517,325 EGP and EPS of 4.38 EGP per share, show improved annual profitability but do not establish near-term price performance, cash-flow capacity, or the safety of the holding over this two-month horizon. No balance-sheet, cash-flow, dividend, trading-liquidity, or price-history evidence is supplied. This is guidance rather than a guarantee: selling at the cutoff price does not guarantee the same proceeds, and the remaining funding gap must be addressed through other funds or arrangements. No figures were marked ambiguous, so none are excluded.",
+    "claims": [
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "TMGH consolidated net profit for FY2025 was 18,201,981,482 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-56",
+        "stated_value": 12769517325.0,
+        "statement": "TMGH consolidated net profit for restated FY2024 was 12,769,517,325 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-61",
+        "stated_value": 6.98,
+        "statement": "TMGH consolidated EPS for FY2025 was 6.98 EGP per share."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-62",
+        "stated_value": 4.38,
+        "statement": "TMGH consolidated EPS for restated FY2024 was 4.38 EGP per share."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The evidence does not include balance-sheet, cash-flow, dividend, trading-volume, bid-ask, price-history, or corporate-action information.",
+      "The FY2024 figures are restated without a supplied reconciliation, and the referenced EPS note is absent.",
+      "The latest supplied company evidence is annual FY2025 data, which cannot establish expected performance over the two-month horizon.",
+      "The portfolio remains 13,250 EGP short of the stated 40,000 EGP liquidity requirement even after the proposed sale at cutoff prices."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 26750.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": null,
+  "reports": {
+    "financial": "## Evidence-based claims for the decision agent\n\n*I am not recommending a buy, sell, or hold action.*\n\n**Prompt-supplied source tags:** `[user_portfolio]` = cash, holding and cutoff price supplied in the prompt; `[user_profile]` = liquidity need and horizon; `[user_cutoff]` = information cutoff.\n\n### 1. Profitability\n\n- TMGH reported consolidated net profit of **18,201,981,482 EGP** for FY2025 [TMGH-TMGH_FY2025_consolidated_en-p7-55: 18,201,981,482 EGP], versus **12,769,517,325 EGP** for restated FY2024 [TMGH-TMGH_FY2025_consolidated_en-p7-56: 12,769,517,325 EGP].\n- Consolidated EPS was **6.98 EGP per share** for FY2025 [TMGH-TMGH_FY2025_consolidated_en-p7-61: 6.98 EGP/share], versus **4.38 EGP per share** for restated FY2024 [TMGH-TMGH_FY2025_consolidated_en-p7-62: 4.38 EGP/share].\n- The evidence therefore supports positive reported profitability, but it does not establish profitability quality because no cash-flow evidence is supplied.\n\n### 2. Growth\n\n- Net profit increased approximately **42.5%** year over year [TMGH-TMGH_FY2025_consolidated_en-p7-55: 18,201,981,482 EGP] [TMGH-TMGH_FY2025_consolidated_en-p7-56: 12,769,517,325 EGP].\n- EPS increased approximately **59.4%** year over year [TMGH-TMGH_FY2025_consolidated_en-p7-61: 6.98 EGP/share] [TMGH-TMGH_FY2025_consolidated_en-p7-62: 4.38 EGP/share].\n- EPS growth exceeded net-profit growth. Without weighted-average share-count evidence, the cause cannot be determined; no conclusion about dilution or buybacks is supported.\n\n### 3. Balance sheet\n\n- **Not assessable from the supplied evidence.** There are no reported cash, debt, current-asset, current-liability, equity, working-capital, or cash-flow figures.\n- Consequently, leverage, solvency, liquidity, cash conversion, and dividend capacity cannot be evaluated. Positive annual earnings alone do not resolve those questions.\n\n### 4. Principal risks and data-quality limitations\n\n- **Restatement:** FY2024 is explicitly restated [TMGH-TMGH_FY2025_consolidated_en-p7-56: 12,769,517,325 EGP], but no reconciliation is supplied.\n- **EPS support missing:** The EPS row references note **(39)** [TMGH-TMGH_FY2025_consolidated_en-p7-61: 6.98 EGP/share], but that note is absent, so the EPS denominator and adjustments cannot be independently checked.\n- **Timing gap:** The latest supplied financial evidence is FY2025 [TMGH-TMGH_FY2025_consolidated_en-p7-55: 18,201,981,482 EGP], while the information cutoff is **2026-11-18** [user_cutoff: 2026-11-18]. No interim results are supplied.\n- **Near-term evidence gap:** There is no price history, trading-volume, bid-ask, corporate-action, dividend, segment, or event evidence. Annual earnings growth therefore cannot be translated into an expected return over the investor’s **2-month** horizon [user_profile: 40,000 EGP within 2 months].\n- **Ambiguity check:** None of the four reported company figures is ambiguous as printed; each is marked verified and has an explicit period and unit. The missing EPS note is a completeness limitation rather than ambiguity in the printed EPS values.\n\n### 5. Portfolio and liquidity context\n\n- The TMGH position is worth **24,750 EGP** at the cutoff price [user_portfolio: 300 TMGH shares at 82.50 EGP/share].\n- Adding cash of **2,000 EGP** gives total marked assets of **26,750 EGP** [user_portfolio: 24,750 EGP position value; 2,000 EGP cash].\n- Against the stated **40,000 EGP** requirement [user_profile: 40,000 EGP within 2 months], this represents a gross shortfall of **13,250 EGP** and coverage of approximately **66.9%** [user_profile: 40,000 EGP need; user_portfolio: 26,750 EGP marked assets].\n- Approximately **92.5%** of marked assets are concentrated in TMGH [user_portfolio: 24,750 EGP position value; 26,750 EGP total marked assets].\n- Even a hypothetical sale of the entire holding at the cutoff price would leave the gross funding gap above; actual proceeds would also be exposed to price movements and transaction costs. No supplied evidence supports estimating the probability of closing that gap from annual earnings alone.\n\n**Decision-agent framing:** The evidence shows improving reported earnings, but provides no balance-sheet, cash-flow, or near-term trading information. At cutoff prices, the portfolio does not fully cover the stated liquidity requirement and carries concentrated single-name exposure.",
+    "investor": "## Suitability assessment\n\n**Claims**\n\n| Item | Assessment |\n|---|---|\n| Investment horizon | 2 months |\n| Required liquidity | 40,000 EGP within 2 months |\n| Loss tolerance | Low willingness and low financial capacity to absorb losses |\n| Cash shown | 2,000 EGP |\n| Sellable holding | 300 TMGH shares, worth **24,750 EGP** at the cutoff price |\n| Total nominal portfolio value | **26,750 EGP** |\n| Shortfall against the fee requirement | **13,250 EGP** |\n| Concentration | Approximately 92.5% in TMGH and 7.5% in cash |\n| Cash reasonably committable to a new investment | **0 EGP** |\n\n### Liquidity and portfolio constraints\n\n- The **2,000 EGP cash** is nominally free because no other use is stated. However, it is effectively reserved for the near-term fee payment.\n- The **300 TMGH shares can be sold**, but their **24,750 EGP** value is a gross cutoff-price estimate—not guaranteed cash. Price movement, transaction costs, and settlement timing could reduce the amount available by the deadline.\n- Even if every share were sold at the cutoff price and all cash were used, the portfolio would provide only **26,750 EGP**, leaving a **13,250 EGP gap** before costs or price changes.\n- No other cash, savings, income, or liquid assets are shown.\n\n### Suitability conclusion\n\nThe current portfolio does **not** match the stated objective: it is concentrated in one equity, has insufficient liquidity for the 40,000 EGP requirement, and leaves no capacity for a loss or meaningful new investment risk. With only two months remaining and low loss tolerance, the maximum cash that could reasonably be committed to a new investment while preserving the stated goal is **0 EGP**.\n\nThe funding gap and the time needed to convert TMGH into cash therefore need to be addressed before any investment decision. I am not selecting a specific action. The reported company profit and EPS figures are not used because they do not change this investor’s liquidity deadline or loss tolerance."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 253.177,
+      "input_tokens": 882,
+      "output_tokens": 9018,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 108.139,
+      "input_tokens": 878,
+      "output_tokens": 3924,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 16.382,
+      "input_tokens": 2757,
+      "output_tokens": 717,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 377.701
+}

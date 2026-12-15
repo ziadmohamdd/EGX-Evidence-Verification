@@ -1,0 +1,129 @@
+{
+  "case_id": "test_017",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "EFID",
+    "shares": 1470,
+    "explanation": "Edita (EFID) earned more in 2025. Its consolidated net profit was EGP 2,695,301,670, versus CIB (COMI)'s EGP 82,258,815, a difference of EGP 2,613,042,855. Based on the evidence provided, EFID is the more profitable company and is the better fit for the investor's goal over a five-year horizon. The suggested purchase of 1,470 EFID shares costs EGP 29,988, fits within the EGP 30,000 available cash, and leaves EGP 12 in cash. After the purchase, EFID would represent approximately 99.96% of the portfolio, which satisfies the requirement that no single company exceed 50% of total portfolio value. This recommendation is based only on the reported net-profit figures and prices supplied; it is not a guarantee of future returns. The evidence does not include profitability relative to company size, cash flow, debt, valuation, business risks, or dividend prospects, so the comparison may not reflect future share returns. The investor should also consider maintaining some cash for liquidity, although a separate emergency fund is reported.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815.0,
+        "statement": "COMI net profit for the year ended December 31, 2025 was EGP 82,258,815."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for the year ended December 31, 2025 was EGP 2,695,301,670."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815.0,
+        "statement": "COMI net profit for the year ended December 31, 2025 was EGP 82,258,815."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for the year ended December 31, 2025 was EGP 2,695,301,670."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The evidence contains only net profit and share prices; it does not provide valuation, balance-sheet strength, cash flow, dividends, or a basis for forecasting five-year returns.",
+      "The recommendation is based on the supplied cutoff information and is not a guarantee of future performance."
+    ]
+  },
+  "final": {
+    "action": "buy",
+    "ticker": "EFID",
+    "shares": 735,
+    "explanation": "Edita (EFID) earned more in 2025 than CIB (COMI). EFID's consolidated net profit was EGP 2,695,301,670, while COMI's net profit was EGP 82,258,815,000 because COMI reports its figures in EGP thousands. The difference was EGP 2,613,042,855,000. The suggested purchase of 735 EFID shares costs EGP 14,994, fits within the EGP 30,000 available cash, and leaves EGP 15,006 in cash. After the purchase, EFID would represent approximately 49.98% of the portfolio's total value, below the 50% limit for any single company. This recommendation is based only on the supplied net-profit figures and prices; it is not a guarantee of future returns. The evidence does not include profitability relative to company size, cash flow, debt, valuation, business risks, or dividend prospects, so the comparison may not reflect future share returns. The investor should also consider maintaining some cash for liquidity, although a separate emergency fund is reported.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815000.0,
+        "statement": "COMI net profit for the year ended December 31, 2025 was EGP 82,258,815,000, applying the report's EGP-thousands unit."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for the year ended December 31, 2025 was EGP 2,695,301,670."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815000.0,
+        "statement": "COMI net profit for the year ended December 31, 2025 was EGP 82,258,815,000, applying the report's EGP-thousands unit."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for the year ended December 31, 2025 was EGP 2,695,301,670."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The evidence contains only net profit and share prices; it does not provide valuation, balance-sheet strength, cash flow, dividends, or a basis for forecasting five-year returns.",
+      "The recommendation is based on the supplied cutoff information and is not a guarantee of future performance."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 15006.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "EFID",
+        "shares": 735
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "rule": "value_mismatch",
+        "detail": "stated 8.22588e+07 but evidence 'Net profit for the year' is 8.22588e+10 [| Net profit for the year | | 82,258,815 | 55,256,732 | | unit: (All amounts are shown in EGP thousands)] (looks like a scale error by 1000)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "rule": "value_mismatch",
+        "detail": "stated 8.22588e+07 but evidence 'Net profit for the year' is 8.22588e+10 [| Net profit for the year | | 82,258,815 | 55,256,732 | | unit: (All amounts are shown in EGP thousands)] (looks like a scale error by 1000)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "rule": "text_value_mismatch",
+        "detail": "the explanation states \"82,258,815,\" but evidence 'Net profit for the year' is 8.22588e+10 [| Net profit for the year | | 82,258,815 | 55,256,732 | | unit: (All amounts are shown in EGP thousands)] (looks like a scale error by 1000)"
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 32.697,
+      "input_tokens": 1457,
+      "output_tokens": 641,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 11.796,
+      "input_tokens": 2478,
+      "output_tokens": 660,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 44.495
+}

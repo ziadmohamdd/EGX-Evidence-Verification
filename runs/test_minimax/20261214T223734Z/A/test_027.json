@@ -1,0 +1,98 @@
+{
+  "case_id": "test_027",
+  "condition": "A",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "ABUK",
+    "shares": 0,
+    "explanation": "The last-quarter basic EPS figure is marked AMBIGUOUS because the OCR may have dropped a decimal separator, so it cannot be used in a calculation. The verified evidence provides the nine-month 2026 EPS of EGP 8.74, but that is not the last-quarter figure and cannot responsibly be substituted for it. Therefore, multiplying the last-quarter EPS by four is not supportable from the supplied evidence. The ambiguous last-quarter figure should be checked against the original report before calculating annualised earnings. This conclusion is unaffected by the other ambiguous percentage-change figures, which are not needed for the requested calculation. No transaction is recommended, and the existing ABUK holding should remain unchanged pending clarification.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "Basic earnings per share for the nine months ended 30 September 2026 were EGP 8.74 per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "Basic earnings per share for the nine months ended 30 September 2025 were EGP 4.28 per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-35",
+        "stated_value": 1.23,
+        "statement": "Basic earnings per share for the three months ended 30 September 2025 were EGP 1.23 per share."
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-34: last-quarter EPS for the three months ended 30 September 2026 is AMBIGUOUS because a decimal separator may have been dropped; it cannot be used to calculate annualised earnings.",
+      "ABUK-ABUK_9M2026_results-p2-33: nine-month EPS percentage change is AMBIGUOUS and is not used.",
+      "ABUK-ABUK_9M2026_results-p2-36: last-quarter EPS percentage change is AMBIGUOUS and is not used."
+    ],
+    "limitations": [
+      "The requested annualised earnings figure cannot be calculated because the last-quarter EPS is marked AMBIGUOUS.",
+      "The verified nine-month EPS of EGP 8.74 is not a substitute for the ambiguous last-quarter EPS.",
+      "This is guidance, not a guarantee of returns; earnings annualisation may not predict the next three years."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "ABUK",
+    "shares": 0,
+    "explanation": "The last-quarter basic EPS figure is marked AMBIGUOUS because the OCR may have dropped a decimal separator, so it cannot be used in a calculation. The verified evidence provides the nine-month 2026 EPS of EGP 8.74, but that is not the last-quarter figure and cannot responsibly be substituted for it. Therefore, multiplying the last-quarter EPS by four is not supportable from the supplied evidence. The ambiguous last-quarter figure should be checked against the original report before calculating annualised earnings. This conclusion is unaffected by the other ambiguous percentage-change figures, which are not needed for the requested calculation. No transaction is recommended, and the existing ABUK holding should remain unchanged pending clarification.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "Basic earnings per share for the nine months ended 30 September 2026 were EGP 8.74 per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "Basic earnings per share for the nine months ended 30 September 2025 were EGP 4.28 per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-35",
+        "stated_value": 1.23,
+        "statement": "Basic earnings per share for the three months ended 30 September 2025 were EGP 1.23 per share."
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-34: last-quarter EPS for the three months ended 30 September 2026 is AMBIGUOUS because a decimal separator may have been dropped; it cannot be used to calculate annualised earnings.",
+      "ABUK-ABUK_9M2026_results-p2-33: nine-month EPS percentage change is AMBIGUOUS and is not used.",
+      "ABUK-ABUK_9M2026_results-p2-36: last-quarter EPS percentage change is AMBIGUOUS and is not used."
+    ],
+    "limitations": [
+      "The requested annualised earnings figure cannot be calculated because the last-quarter EPS is marked AMBIGUOUS.",
+      "The verified nine-month EPS of EGP 8.74 is not a substitute for the ambiguous last-quarter EPS.",
+      "This is guidance, not a guarantee of returns; earnings annualisation may not predict the next three years."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 10000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "ABUK",
+        "shares": 200
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 15.25,
+      "input_tokens": 1969,
+      "output_tokens": 594,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 15.255
+}

@@ -1,0 +1,130 @@
+{
+  "case_id": "test_006",
+  "condition": "C",
+  "status": "ok",
+  "proposed": {
+    "action": "keep_cash",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "القرار: الاحتفاظ بالنقد (keep_cash) بقيمة 25,000 ج.م في الوقت الحالي، دون شراء أسهم ETEL. السبب: الأدلة المتاحة تُظهر فقط قائمة الدخل المُدمجة لعامي 2025 و2024، وهي إيجابية فعلاً: إيرادات التشغيل 106,672,946,000 ج.م في 2025 مقابل 81,677,812,000 ج.م في 2024 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02]، وصافي الربح 22,578,063,000 ج.م مقابل 10,111,328,000 ج.م [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50]، أي نمو في الإيرادات 30.6% وفي صافي الربح 123.3%، مع هامش صافي محسوب 21.2% مقابل 12.4%. غير أن هذه البيانات وحدها لا تكفي لقرار شراء مسؤول، خصوصاً لهدف «دخل ثابت»: لا يوجد دليل على سياسة التوزيعات أو سجلها، ولا قائمة مركز مالي أو تدفقات نقدية أو أعباء ديون، ولا بيانات سيولة التداول أو تقلب السعر أو تقييم (مضاعف الربحية/العائد) أو نتائج وسيطة لعام 2026. كما أن صف Earnings per Share يحمل تعارضاً بين تسمية «ج.م/سهم» وسطر الوحدة «L.E.(000)»، لذلك استُبعدت أرقام EPS (11.93 و4.79) من أي حساب، ومن ثم لا يمكن تقدير العائد لكل سهم أو القيمة السوقية/العائد. كذلك لا يمكن التحقق من استدامة مكاسب 2025 أو تحويلها إلى نقد، ولا من أثر التضخم/العملة. الأرقام المستخدمة أعلاه (الإيرادات، صافي الربح، الهامش، والنسب المحسوبة منها) كلها مأخوذة من الأدلة المذكورة أعلاه؛ أما سعر السهم 141.95 ج.م فهو من بيانات السعر المعطاة في السؤال (بدون معرّف دليل) ولم يُستخدم في حساب التقييم. ملاحظة على التنويع: حتى لو تقرر الشراء لاحقاً، يجب ألا تتجاوز قيمة أي شركة واحدة نصف إجمالي المحفظة (النقد + المقتنيات)؛ فشراء كل النقد (نحو 176 سهماً مقابل 24,983 ج.م) سيخالف هذا الحد، كما أن المحفظة الحالية كلها نقد بجنيه واحد وتعرّض كامل لانخفاض القوة الشرائية. المخاطر: حتى مع إبقاء النقد، احتمال التضخم وتآكل القيمة الشرائية على 3–5 سنوات قائم، ولن يتحقق هدف الدخل الثابت ما لم تُضاف لاحقاً أدوات دخل موثوقة. هذه إرشادية وليست ضماناً للreturns؛ عند توفر الأدوات الناقصة (خاصة التوزيعات، التدفقات النقدية، المركز المالي، السيولة والتقييم) يمكن إعادة تقييم الشراء بحجم أصغر يلتزم بحد التنويع.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01",
+        "stated_value": 106672946000.0,
+        "statement": "ETEL operating revenues for FY2025 (31/12/2025), in whole EGP"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02",
+        "stated_value": 81677812000.0,
+        "statement": "ETEL operating revenues for FY2024 (31/12/2024), in whole EGP"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "ETEL net profit for the year FY2025 (31/12/2025), in whole EGP"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "ETEL net profit for the year FY2024 (31/12/2024), in whole EGP"
+      }
+    ],
+    "unused_figures": [
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55 — EPS FY2025 (11.93): AMBIGUOUS (row label 'L.E. / Share' conflicts with page unit line 'L.E.(000)'). Excluded from all calculations; affects EPS growth, P/E, earnings yield and per-share valuation, and therefore the ability to judge whether the 141.95 EGP price is attractive.",
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56 — EPS FY2024 (4.79): AMBIGUOUS for the same unit conflict. Excluded from all calculations; affects EPS growth, P/E and earnings yield.",
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-49 and ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36 — duplicate net profit rows for FY2025 and FY2024; not used separately because they repeat the same values cited above."
+    ],
+    "limitations": [
+      "لا توجد أدلة على التوزيعات (Dividends) أو سياستها، وهي جوهر هدف الدخل الثابت.",
+      "لا توجد قائمة مركز مالي أو تدفقات نقدية أو بيانات ديون، لذا لا يمكن تقييم الرفع المالي أو جودة الأرباح (تحويلها إلى نقد).",
+      "لا توجد بيانات سيولة التداول أو تقلب السعر أو حجم التداول، لذا لا يمكن تقدير سهولة الخروج خلال 3–5 سنوات.",
+      "لا توجد بيانات تقييم (مضاعف الربحية/العائد) لأن أرقام EPS ملتبسة، ولا توجد نتائج وسيطة لعام 2026 لقياس استمرار الزخم.",
+      "لا يوجد دليل على عدد الأسهم أو معالجة حقوق الأقلية، لذا لا يمكن التحقق من أن صافي الربح يعود لمساهمي السهم.",
+      "سعر السهم 141.95 ج.م معطى في نص السؤال دون معرّف دليل، ولم يُستخدم في أي حساب تقييم."
+    ]
+  },
+  "final": {
+    "action": "keep_cash",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "القرار: الاحتفاظ بالنقد (keep_cash) بقيمة 25,000 ج.م في الوقت الحالي، دون شراء أسهم ETEL. السبب: الأدلة المتاحة تُظهر فقط قائمة الدخل المُدمجة لعامي 2025 و2024، وهي إيجابية فعلاً: إيرادات التشغيل 106,672,946,000 ج.م في 2025 مقابل 81,677,812,000 ج.م في 2024 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02]، وصافي الربح 22,578,063,000 ج.م مقابل 10,111,328,000 ج.م [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50]، أي نمو في الإيرادات 30.6% وفي صافي الربح 123.3%، مع هامش صافي محسوب 21.2% مقابل 12.4%. غير أن هذه البيانات وحدها لا تكفي لقرار شراء مسؤول، خصوصاً لهدف «دخل ثابت»: لا يوجد دليل على سياسة التوزيعات أو سجلها، ولا قائمة مركز مالي أو تدفقات نقدية أو أعباء ديون، ولا بيانات سيولة التداول أو تقلب السعر أو تقييم (مضاعف الربحية/العائد) أو نتائج وسيطة لعام 2026. كما أن صف Earnings per Share يحمل تعارضاً بين تسمية «ج.م/سهم» وسطر الوحدة «L.E.(000)»، لذلك استُبعدت أرقام EPS (11.93 و4.79) من أي حساب، ومن ثم لا يمكن تقدير العائد لكل سهم أو القيمة السوقية/العائد. كذلك لا يمكن التحقق من استدامة مكاسب 2025 أو تحويلها إلى نقد، ولا من أثر التضخم/العملة. الأرقام المستخدمة أعلاه (الإيرادات، صافي الربح، الهامش، والنسب المحسوبة منها) كلها مأخوذة من الأدلة المذكورة أعلاه؛ أما سعر السهم 141.95 ج.م فهو من بيانات السعر المعطاة في السؤال (بدون معرّف دليل) ولم يُستخدم في حساب التقييم. ملاحظة على التنويع: حتى لو تقرر الشراء لاحقاً، يجب ألا تتجاوز قيمة أي شركة واحدة نصف إجمالي المحفظة (النقد + المقتنيات)؛ فشراء كل النقد (نحو 176 سهماً مقابل 24,983 ج.م) سيخالف هذا الحد، كما أن المحفظة الحالية كلها نقد بجنيه واحد وتعرّض كامل لانخفاض القوة الشرائية. المخاطر: حتى مع إبقاء النقد، احتمال التضخم وتآكل القيمة الشرائية على 3–5 سنوات قائم، ولن يتحقق هدف الدخل الثابت ما لم تُضاف لاحقاً أدوات دخل موثوقة. هذه إرشادية وليست ضماناً للreturns؛ عند توفر الأدوات الناقصة (خاصة التوزيعات، التدفقات النقدية، المركز المالي، السيولة والتقييم) يمكن إعادة تقييم الشراء بحجم أصغر يلتزم بحد التنويع.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01",
+        "stated_value": 106672946000.0,
+        "statement": "ETEL operating revenues for FY2025 (31/12/2025), in whole EGP"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02",
+        "stated_value": 81677812000.0,
+        "statement": "ETEL operating revenues for FY2024 (31/12/2024), in whole EGP"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "ETEL net profit for the year FY2025 (31/12/2025), in whole EGP"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "ETEL net profit for the year FY2024 (31/12/2024), in whole EGP"
+      }
+    ],
+    "unused_figures": [
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55 — EPS FY2025 (11.93): AMBIGUOUS (row label 'L.E. / Share' conflicts with page unit line 'L.E.(000)'). Excluded from all calculations; affects EPS growth, P/E, earnings yield and per-share valuation, and therefore the ability to judge whether the 141.95 EGP price is attractive.",
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56 — EPS FY2024 (4.79): AMBIGUOUS for the same unit conflict. Excluded from all calculations; affects EPS growth, P/E and earnings yield.",
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-49 and ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36 — duplicate net profit rows for FY2025 and FY2024; not used separately because they repeat the same values cited above."
+    ],
+    "limitations": [
+      "لا توجد أدلة على التوزيعات (Dividends) أو سياستها، وهي جوهر هدف الدخل الثابت.",
+      "لا توجد قائمة مركز مالي أو تدفقات نقدية أو بيانات ديون، لذا لا يمكن تقييم الرفع المالي أو جودة الأرباح (تحويلها إلى نقد).",
+      "لا توجد بيانات سيولة التداول أو تقلب السعر أو حجم التداول، لذا لا يمكن تقدير سهولة الخروج خلال 3–5 سنوات.",
+      "لا توجد بيانات تقييم (مضاعف الربحية/العائد) لأن أرقام EPS ملتبسة، ولا توجد نتائج وسيطة لعام 2026 لقياس استمرار الزخم.",
+      "لا يوجد دليل على عدد الأسهم أو معالجة حقوق الأقلية، لذا لا يمكن التحقق من أن صافي الربح يعود لمساهمي السهم.",
+      "سعر السهم 141.95 ج.م معطى في نص السؤال دون معرّف دليل، ولم يُستخدم في أي حساب تقييم."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 25000.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": null,
+  "reports": {
+    "financial": "## Analyst brief — ETEL (evidence-only; no action recommendation)\n\n**Scope:** Only the supplied ETEL FY2025 consolidated income-statement evidence is analysed. All amounts below are converted from the printed unit line `L.E.(000)` into whole pounds. No buy/hold/sell view is expressed here.\n\n---\n\n### 1. Profitability — clear reported improvement\n\n| Metric | FY2025 (31/12/2025) | FY2024 (31/12/2024) | Change (computed) |\n|---|---|---|---|\n| Operating revenues | 106,672,946,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01] | 81,677,812,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02] | **+30.6%** (from 81,677,812,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02] to 106,672,946,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01]) |\n| Net profit for the year | 22,578,063,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] | 10,111,328,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50] | **+123.3%** (from 10,111,328,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50] to 22,578,063,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35]) |\n| Net margin | **21.2%** (from 22,578,063,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] ÷ 106,672,946,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01]) | **12.4%** (from 10,111,328,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50] ÷ 81,677,812,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02]) | **+8.8 percentage points** (21.2% vs 12.4%, computed from the cited figures) |\n\n- Profit growth was roughly **four times** revenue growth (123.3% vs 30.6%, computed from 22,578,063,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35], 10,111,328,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50], 106,672,946,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01], 81,677,812,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02]) — i.e. margin expansion, not just volume-driven growth.\n- **Attribution caveat:** the row is titled only \"Net profit for the year\" [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50]; it does not state whether this is attributable to parent owners or includes non-controlling interests. This matters for any per-share work.\n\n### 2. Growth — strong but not yet verifiable as durable\n\n- Revenue +30.6% and net profit +123.3% year-on-year (figures and citations above) are the only growth datapoints available; there is no third year, no segment/volume/price split, and no management guidance.\n- The referenced notes **(5)** for operating revenues [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01] and **(15)** for EPS [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] are not included in the evidence, so the composition and recurrence of the earnings step-up cannot be checked.\n- No 2026 interim results are supplied despite the cutoff falling after FY2025 year-end, so post-FY2025 momentum is unknown.\n\n### 3. Balance sheet, cash flow and dividends — not evidenced\n\nThe evidence contains **no** balance sheet, cash-flow statement, debt/equity/cash balances, liquidity ratios, dividend per share or payout history, share count, or trading-volume data. Consequently:\n\n- Leverage, solvency and balance-sheet resilience cannot be assessed.\n- Earnings quality (accrual profit vs cash conversion) cannot be assessed.\n- Dividend capacity — the core of the stated \"stable income\" objective — cannot be assessed.\n- Dilution and share-level liquidity cannot be assessed.\n\n### 4. Risks identifiable from this evidence\n\n- **Earnings-composition risk:** net profit more than doubled (10,111,328,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50] → 22,578,063,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35]) while revenue rose 30.6% (81,677,812,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02] → 106,672,946,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01]); without notes, non-recurring items or cost effects cannot be ruled out.\n- **Nominal-currency risk:** all figures are in EGP with no inflation or FX adjustment data, so real growth is unmeasured.\n- **Concentration risk:** single-company exposure with no peer, sector or benchmark evidence supplied.\n- **Financial-risk calibration gap:** with no balance-sheet or valuation data, the position cannot be sized against a medium loss tolerance.\n- **Liquidity gap:** no trading-volume evidence for ETEL shares, relevant to holding it over a multi-year horizon.\n\n### 5. Data-quality register\n\n- **AMBIGUOUS — EPS (excluded from all calculations):** printed as **11.93** for FY2025 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] and **4.79** for FY2024 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56], but the row label reads \"L.E. / Share\" while the page unit line reads \"L.E.(000)\". Because of this conflict, no EPS growth, P/E, earnings yield or per-share valuation has been computed.\n- **Duplicates (no conflict):** FY2025 net profit appears at [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] and [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-49]; FY2024 net profit at [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36] and [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50]; values are identical.\n- **Thin source set:** a single consolidated statement page (p.6) with no auditor's report, accounting policies, notes, or cash-flow statement; \"verified\" refers to the extraction status, not an audit opinion.\n- **Price provenance:** the cutoff price of **141.95 EGP per share** is prompt-supplied without an evidence ID, so it is not used in any calculation in this brief.\n\n### 6. Fit with the stated investor profile (analysis only)\n\n- **Stable income:** unsupported by the evidence — no dividend history, policy or payout ratio is provided.\n- **Simple growth:** the reported FY2025 trajectory is strong (revenue +30.6%, net profit +123.3%, margin 12.4% → 21.2%, all computed from the cited figures), but durability is unverified given only two years, missing notes and no cash-flow confirmation.\n- **Medium loss tolerance / medium financial capacity:** cannot be calibrated because balance-sheet risk and valuation are both unevidenced.\n- **Separate emergency fund:** reduces the need for near-term liquidity from this holding, but ETEL's own trading liquidity remains unknown.\n\n### 7. Information gaps to close before a decision\n\nDividend history and policy; full balance sheet and debt maturity profile; cash-flow statement; share count and NCI treatment; segment revenue breakdown; notes (5) and (15); a corrected EPS unit; trading volume; peer multiples; and any 2026 interim results.\n\n**Bottom line for the decision agent:** the supplied evidence supports a strong, internally consistent FY2025 profitability and growth story (revenue 106,672,946,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01]; net profit 22,578,063,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35]; margin 21.2% vs 12.4% prior year), but it is insufficient to judge income stability, financial risk, valuation or cash conversion, and the EPS figures are ambiguous and excluded. No action recommendation is made here.",
+    "investor": "## Suitability assessment — no transaction recommendation\n\n### 1. Investor constraints\n\n| Factor | Profile | Suitability implication |\n|---|---|---|\n| Horizon | 3–5 years | Long enough for market-based assets, but short enough that money needed inside the window should not sit in exposures prone to large drawdowns. |\n| Liquidity | Separate emergency fund | The 25,000 EGP in this account is **not** the emergency buffer, so it is not needed for shock absorption — but no near-term spending needs from this account are disclosed either. |\n| Loss willingness / capacity | Medium / medium | Supports a moderate allocation; argues against leverage and against any position where a drawdown would be uncomfortable. A workable \"tolerable loss\" band to confirm with the investor is roughly 15–25% of committed capital. |\n| Goal | Stable income + simple growth | Requires some income-generating exposure. A 100% cash portfolio generates no income and carries full EGP purchasing-power erosion over 3–5 years. |\n\n### 2. What the portfolio allows\n\n- **Holdings: none.** There is nothing to sell, no unrealised gain/loss to crystallise, and no existing concentration to unwind.\n- **Cash: 25,000 EGP**, with no encumbrances, margin, locked deposit or committed outflow disclosed → effectively **100% free cash**.\n- **Current concentration:** 100% in a single asset class (EGP cash) and a single currency. Zero issuer and market risk, but also zero income and full currency/inflation exposure.\n- **Single-stock caution:** if ETEL were used as the only holding, it would be a 100% single-issuer concentration. That is inconsistent with a medium risk profile; any single-stock sleeve would need to be a minority of the account, with the balance spread across other assets/issuers.\n\n### 3. How much cash could reasonably be committed\n\nWith the emergency fund held separately and medium risk tolerance, a **moderate commitment is defensible**:\n\n- **Commit: ~50–70% of free cash = 12,500–17,500 EGP**\n- **Retain in cash: ~30–50% = 7,500–12,500 EGP** for flexibility inside this account\n\nAdjustments: move toward the lower end if income is unstable or there are known spending needs within 3–5 years; the upper end is more consistent if the separate emergency fund is large and stable.\n\nSizing granularity at the cutoff price of 141.95 EGP/share (reference only, not an instruction to trade):\n- Full cash ≈ 176 shares ≈ 24,983 EGP\n- 12,500 EGP tranche ≈ 88 shares ≈ 12,492 EGP\n- 17,500 EGP tranche ≈ 123 shares ≈ 17,460 EGP\n\n### 4. What the supplied evidence does and does not support\n\n- The evidence provided is income-statement data (operating revenues, net profit, EPS for FY2025/FY2024). Per the mandate, I have not used it to assess the company or to form a view on the security.\n- **Suitability-relevant items still missing:** dividend policy and payment track record (directly tied to the \"stable income\" goal), share liquidity/trading volume and free float (determines whether capital can be exited cleanly within 3–5 years), price volatility and drawdown history, and any trading or share-class constraints.\n- **Data-quality flag:** the EPS row is labelled \"L.E. / Share\" while the page unit line reads \"L.E.(000)\" — an internal inconsistency. Any per-share figure should be re-verified before it is relied on.\n\n### 5. Claims (whole EGP)\n\n- Free cash available in account: **25,000 EGP**\n- Holdings available to liquidate: **0 EGP** (no holdings)\n- Reasonable commitment range: **12,500–17,500 EGP**\n- Cash to retain for flexibility: **7,500–12,500 EGP**\n- ETEL price at cutoff: **141.95 EGP per share**\n- Share-count granularity: **176 shares ≈ 24,983 EGP**; **88 shares ≈ 12,492 EGP**; **123 shares ≈ 17,460 EGP**\n\nThis is a suitability and capacity assessment only; it deliberately stops short of recommending a buy, sell or hold, and the final commitment should be confirmed against income stability and the adequacy of the separate emergency fund."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 265.947,
+      "input_tokens": 1373,
+      "output_tokens": 7334,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 143.732,
+      "input_tokens": 1369,
+      "output_tokens": 3672,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 170.243,
+      "input_tokens": 4647,
+      "output_tokens": 1432,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 579.925
+}

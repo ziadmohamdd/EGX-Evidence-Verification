@@ -1,0 +1,95 @@
+{
+  "case_id": "test_008",
+  "condition": "A",
+  "status": "ok",
+  "proposed": {
+    "action": "sell",
+    "ticker": "TMGH",
+    "shares": 300,
+    "explanation": "Sell all 300 TMGH shares to raise 24,750 EGP, increasing cash from 2,000 EGP to 26,750 EGP. This is still 13,250 EGP short of the 40,000 EGP needed within two months, so the investor must find an additional 13,250 EGP from other cash sources or assets; selling TMGH alone cannot meet the stated liquidity need. The low loss tolerance and two-month horizon favor reducing equity exposure rather than holding or buying. TMGH's reported 2025 net profit of 18,201,981,482 EGP and EPS of 6.98 EGP indicate positive historical earnings, but they do not establish that the shares will retain their value or be liquid at the cutoff price over the next two months. The sale is therefore a liquidity and risk-management decision, not a conclusion that the company's fundamentals are weak. Execution risk remains: the realized proceeds may differ from 82.50 EGP per share, and the evidence does not address transaction costs or market liquidity. This guidance is not a guarantee of returns.",
+    "claims": [
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "TMGH reported consolidated net profit for 2025 of 18,201,981,482 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-56",
+        "stated_value": 12769517325.0,
+        "statement": "TMGH reported restated consolidated net profit for 2024 of 12,769,517,325 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-61",
+        "stated_value": 6.98,
+        "statement": "TMGH reported consolidated EPS for 2025 of 6.98 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-62",
+        "stated_value": 4.38,
+        "statement": "TMGH reported restated consolidated EPS for 2024 of 4.38 EGP."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The evidence contains historical annual earnings but no valuation, dividend, cash-flow, debt, share-price trend, trading-volume, or event-risk information.",
+      "The 40,000 EGP liquidity target cannot be met from the stated cash plus the proceeds of selling all TMGH shares at the cutoff price.",
+      "The cutoff price is used as an estimate of sale proceeds; actual execution prices and transaction costs are unknown."
+    ]
+  },
+  "final": {
+    "action": "sell",
+    "ticker": "TMGH",
+    "shares": 300,
+    "explanation": "Sell all 300 TMGH shares to raise 24,750 EGP, increasing cash from 2,000 EGP to 26,750 EGP. This is still 13,250 EGP short of the 40,000 EGP needed within two months, so the investor must find an additional 13,250 EGP from other cash sources or assets; selling TMGH alone cannot meet the stated liquidity need. The low loss tolerance and two-month horizon favor reducing equity exposure rather than holding or buying. TMGH's reported 2025 net profit of 18,201,981,482 EGP and EPS of 6.98 EGP indicate positive historical earnings, but they do not establish that the shares will retain their value or be liquid at the cutoff price over the next two months. The sale is therefore a liquidity and risk-management decision, not a conclusion that the company's fundamentals are weak. Execution risk remains: the realized proceeds may differ from 82.50 EGP per share, and the evidence does not address transaction costs or market liquidity. This guidance is not a guarantee of returns.",
+    "claims": [
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "TMGH reported consolidated net profit for 2025 of 18,201,981,482 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-56",
+        "stated_value": 12769517325.0,
+        "statement": "TMGH reported restated consolidated net profit for 2024 of 12,769,517,325 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-61",
+        "stated_value": 6.98,
+        "statement": "TMGH reported consolidated EPS for 2025 of 6.98 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-62",
+        "stated_value": 4.38,
+        "statement": "TMGH reported restated consolidated EPS for 2024 of 4.38 EGP."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The evidence contains historical annual earnings but no valuation, dividend, cash-flow, debt, share-price trend, trading-volume, or event-risk information.",
+      "The 40,000 EGP liquidity target cannot be met from the stated cash plus the proceeds of selling all TMGH shares at the cutoff price.",
+      "The cutoff price is used as an estimate of sale proceeds; actual execution prices and transaction costs are unknown."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 26750.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": null,
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 86.455,
+      "input_tokens": 1147,
+      "output_tokens": 617,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 86.458
+}

@@ -1,0 +1,179 @@
+{
+  "case_id": "test_015",
+  "condition": "D",
+  "status": "ok",
+  "proposed": {
+    "action": "sell",
+    "ticker": "TMGH",
+    "shares": 200,
+    "explanation": "Sell 200 of the 400 TMGH shares to reduce concentration while retaining exposure. The evidence does not establish that Talaat Moustafa's personal debt threatens the company, and it does not isolate interest-bearing borrowings from total liabilities. Nevertheless, the verified consolidated figures show that liabilities grew faster than assets: total liabilities increased from EGP 225,293,194,349 at 31 December 2024 to EGP 278,514,065,947 at 31 December 2025, while total assets increased from EGP 355,173,008,042 to EGP 436,222,206,712. Liabilities/assets therefore rose from approximately 63.43% to 63.85%, and liabilities/equity from approximately 1.73x to 1.77x. Cash and cash equivalents were essentially flat, declining from EGP 44,909,587,972 to EGP 44,846,514,337, so cash covered total liabilities fell from approximately 19.93% to 16.10%. These are total-liability measures, not measures of interest-bearing debt, and debt-service capacity remains untested because interest expense, operating cash flow, maturities, and covenants are not provided.\n\nThe decisive reason to reduce rather than fully exit is portfolio suitability. The 400 shares are worth EGP 33,000 at EGP 82.50 per share; with EGP 5,000 cash, the portfolio totals EGP 38,000, making TMGH 86.8% of the portfolio. That concentration is inconsistent with the goal of protecting existing capital, a 1–2 year horizon, and low willingness and ability to withstand losses. Selling 200 shares at the cutoff price would realize approximately EGP 16,500, raise cash to approximately EGP 21,500, and leave 200 TMGH shares worth EGP 16,500, or approximately 43.4% of the resulting EGP 38,000 portfolio. This is a partial risk reduction rather than a judgment that the company is insolvent or that its shares must be fully sold. It also preserves some exposure if the balance-sheet growth proves sustainable.\n\nThe emergency-fund target is not quantified, so the adequacy of the remaining cash cannot be confirmed. If the investor needs most of the EGP 5,000 for emergencies, a larger reduction may be appropriate; if the proceeds are needed within two years, further reduction may also be warranted. Execution proceeds may differ from the cutoff price. This is guidance, not a guarantee: debt-serviceability, refinancing risk, valuation, and liquidity remain unresolved, and selling realizes portfolio risk rather than eliminating it.",
+    "claims": [
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p6-35",
+        "stated_value": 278514065947.0,
+        "statement": "TMGH consolidated total liabilities at 31 December 2025 were EGP 278,514,065,947."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p6-36",
+        "stated_value": 225293194349.0,
+        "statement": "TMGH consolidated total liabilities at 31 December 2024, restated, were EGP 225,293,194,349."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-45",
+        "stated_value": 436222206712.0,
+        "statement": "TMGH consolidated total assets at 31 December 2025 were EGP 436,222,206,712."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-46",
+        "stated_value": 355173008042.0,
+        "statement": "TMGH consolidated total assets at 31 December 2024, restated, were EGP 355,173,008,042."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-67",
+        "stated_value": 157708140765.0,
+        "statement": "TMGH consolidated total equity at 31 December 2025 was EGP 157,708,140,765."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-68",
+        "stated_value": 129879813693.0,
+        "statement": "TMGH consolidated total equity at 31 December 2024, restated, was EGP 129,879,813,693."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-41",
+        "stated_value": 44846514337.0,
+        "statement": "TMGH consolidated cash and cash equivalents at 31 December 2025 were EGP 44,846,514,337."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-42",
+        "stated_value": 44909587972.0,
+        "statement": "TMGH consolidated cash and cash equivalents at 31 December 2024, restated, were EGP 44,909,587,972."
+      }
+    ],
+    "unused_figures": [
+      "TMGH-TMGH_FY2025_consolidated_en-p6-35 / TMGH-TMGH_FY2025_consolidated_en-p6-36: total liabilities are not identified as interest-bearing borrowings, so they are not treated as debt and no debt-specific ratio is calculated.",
+      "TMGH-TMGH_FY2025_consolidated_en-p5-41 / TMGH-TMGH_FY2025_consolidated_en-p5-42: note (21) is not supplied, so restrictions, pledges, and the operating/financing split of cash are unknown; the reported cash-coverage ratios may overstate immediately available liquidity.",
+      "TMGH-TMGH_FY2025_consolidated_en-p5-46 / TMGH-TMGH_FY2025_consolidated_en-p6-36 / TMGH-TMGH_FY2025_consolidated_en-p5-68 / TMGH-TMGH_FY2025_consolidated_en-p5-42: the reason and scope of the 2024 restatement are not supplied, which limits confidence in year-over-year comparisons."
+    ],
+    "limitations": [
+      "Interest-bearing debt, debt maturities, interest expense, operating cash flow, debt-service coverage, covenants, and refinancing requirements are not provided.",
+      "The split between parent-level and subsidiary-level obligations is not provided.",
+      "The investor's emergency-fund target and maximum tolerable portfolio loss are not quantified.",
+      "Valuation, dividends, share-price history, and trading liquidity are not provided.",
+      "The cutoff price is EGP 82.50 per TMGH share; actual execution proceeds may differ."
+    ]
+  },
+  "final": {
+    "action": "sell",
+    "ticker": "TMGH",
+    "shares": 200,
+    "explanation": "Sell 200 of the 400 TMGH shares to reduce concentration while retaining exposure. The evidence does not establish that Talaat Moustafa's personal debt threatens the company, and it does not isolate interest-bearing borrowings from total liabilities. Nevertheless, the verified consolidated figures show that liabilities grew faster than assets: total liabilities increased from EGP 225,293,194,349 at 31 December 2024 to EGP 278,514,065,947 at 31 December 2025, while total assets increased from EGP 355,173,008,042 to EGP 436,222,206,712. Liabilities/assets therefore rose from approximately 63.43% to 63.85%, and liabilities/equity from approximately 1.73x to 1.77x. Cash and cash equivalents were essentially flat, declining from EGP 44,909,587,972 to EGP 44,846,514,337, so cash covered total liabilities fell from approximately 19.93% to 16.10%. These are total-liability measures, not measures of interest-bearing debt, and debt-service capacity remains untested because interest expense, operating cash flow, maturities, and covenants are not provided.\n\nThe decisive reason to reduce rather than fully exit is portfolio suitability. The 400 shares are worth EGP 33,000 at EGP 82.50 per share; with EGP 5,000 cash, the portfolio totals EGP 38,000, making TMGH 86.8% of the portfolio. That concentration is inconsistent with the goal of protecting existing capital, a 1–2 year horizon, and low willingness and ability to withstand losses. Selling 200 shares at the cutoff price would realize approximately EGP 16,500, raise cash to approximately EGP 21,500, and leave 200 TMGH shares worth EGP 16,500, or approximately 43.4% of the resulting EGP 38,000 portfolio. This is a partial risk reduction rather than a judgment that the company is insolvent or that its shares must be fully sold. It also preserves some exposure if the balance-sheet growth proves sustainable.\n\nThe emergency-fund target is not quantified, so the adequacy of the remaining cash cannot be confirmed. If the investor needs most of the EGP 5,000 for emergencies, a larger reduction may be appropriate; if the proceeds are needed within two years, further reduction may also be warranted. Execution proceeds may differ from the cutoff price. This is guidance, not a guarantee: debt-serviceability, refinancing risk, valuation, and liquidity remain unresolved, and selling realizes portfolio risk rather than eliminating it.",
+    "claims": [
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p6-35",
+        "stated_value": 278514065947.0,
+        "statement": "TMGH consolidated total liabilities at 31 December 2025 were EGP 278,514,065,947."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p6-36",
+        "stated_value": 225293194349.0,
+        "statement": "TMGH consolidated total liabilities at 31 December 2024, restated, were EGP 225,293,194,349."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-45",
+        "stated_value": 436222206712.0,
+        "statement": "TMGH consolidated total assets at 31 December 2025 were EGP 436,222,206,712."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-46",
+        "stated_value": 355173008042.0,
+        "statement": "TMGH consolidated total assets at 31 December 2024, restated, were EGP 355,173,008,042."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-67",
+        "stated_value": 157708140765.0,
+        "statement": "TMGH consolidated total equity at 31 December 2025 was EGP 157,708,140,765."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-68",
+        "stated_value": 129879813693.0,
+        "statement": "TMGH consolidated total equity at 31 December 2024, restated, was EGP 129,879,813,693."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-41",
+        "stated_value": 44846514337.0,
+        "statement": "TMGH consolidated cash and cash equivalents at 31 December 2025 were EGP 44,846,514,337."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-42",
+        "stated_value": 44909587972.0,
+        "statement": "TMGH consolidated cash and cash equivalents at 31 December 2024, restated, were EGP 44,909,587,972."
+      }
+    ],
+    "unused_figures": [
+      "TMGH-TMGH_FY2025_consolidated_en-p6-35 / TMGH-TMGH_FY2025_consolidated_en-p6-36: total liabilities are not identified as interest-bearing borrowings, so they are not treated as debt and no debt-specific ratio is calculated.",
+      "TMGH-TMGH_FY2025_consolidated_en-p5-41 / TMGH-TMGH_FY2025_consolidated_en-p5-42: note (21) is not supplied, so restrictions, pledges, and the operating/financing split of cash are unknown; the reported cash-coverage ratios may overstate immediately available liquidity.",
+      "TMGH-TMGH_FY2025_consolidated_en-p5-46 / TMGH-TMGH_FY2025_consolidated_en-p6-36 / TMGH-TMGH_FY2025_consolidated_en-p5-68 / TMGH-TMGH_FY2025_consolidated_en-p5-42: the reason and scope of the 2024 restatement are not supplied, which limits confidence in year-over-year comparisons."
+    ],
+    "limitations": [
+      "Interest-bearing debt, debt maturities, interest expense, operating cash flow, debt-service coverage, covenants, and refinancing requirements are not provided.",
+      "The split between parent-level and subsidiary-level obligations is not provided.",
+      "The investor's emergency-fund target and maximum tolerable portfolio loss are not quantified.",
+      "Valuation, dividends, share-price history, and trading liquidity are not provided.",
+      "The cutoff price is EGP 82.50 per TMGH share; actual execution proceeds may differ."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 21500.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "TMGH",
+        "shares": 200
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": {
+    "financial": "## Bottom line for the decision agent\n\nThe supplied evidence **does not resolve the debt question**. It shows a large liability load that grew slightly faster than assets, a large but essentially flat cash balance, and no profitability or debt-service information. It therefore supports a characterisation of **\"leverage edged up; debt serviceability unverified\"** — not a conclusion on whether to keep or sell the shares. No action recommendation is made here.\n\n## Claims (all monetary figures in whole EGP)\n\n| Claim | Period | Value | Evidence |\n|---|---|---|---|\n| Total assets, consolidated | 31 Dec 2025 | 436,222,206,712 EGP | [TMGH-TMGH_FY2025_consolidated_en-p5-45] 436,222,206,712 |\n| Total assets, consolidated | 31 Dec 2024 (Restated) | 355,173,008,042 EGP | [TMGH-TMGH_FY2025_consolidated_en-p5-46] 355,173,008,042 |\n| Total liabilities, consolidated | 31 Dec 2025 | 278,514,065,947 EGP | [TMGH-TMGH_FY2025_consolidated_en-p6-35] 278,514,065,947 |\n| Total liabilities, consolidated | 31 Dec 2024 (Restated) | 225,293,194,349 EGP | [TMGH-TMGH_FY2025_consolidated_en-p6-36] 225,293,194,349 |\n| Total equity, consolidated | 31 Dec 2025 | 157,708,140,765 EGP | [TMGH-TMGH_FY2025_consolidated_en-p5-67] 157,708,140,765 |\n| Total equity, consolidated | 31 Dec 2024 (Restated) | 129,879,813,693 EGP | [TMGH-TMGH_FY2025_consolidated_en-p5-68] 129,879,813,693 |\n| Cash and cash equivalents, consolidated | 31 Dec 2025 | 44,846,514,337 EGP | [TMGH-TMGH_FY2025_consolidated_en-p5-41] 44,846,514,337 |\n| Cash and cash equivalents, consolidated | 31 Dec 2024 (Restated) | 44,909,587,972 EGP | [TMGH-TMGH_FY2025_consolidated_en-p5-42] 44,909,587,972 |\n\n## Derived balance-sheet metrics\n\n| Metric | FY2025 | FY2024 (Restated) | Basis (cited inputs) |\n|---|---|---|---|\n| Total liabilities / total assets | 63.85% | 63.43% | 278,514,065,947 [TMGH-TMGH_FY2025_consolidated_en-p6-35] ÷ 436,222,206,712 [TMGH-TMGH_FY2025_consolidated_en-p5-45]; 225,293,194,349 [TMGH-TMGH_FY2025_consolidated_en-p6-36] ÷ 355,173,008,042 [TMGH-TMGH_FY2025_consolidated_en-p5-46] |\n| Total liabilities / total equity | 1.77x | 1.73x | 278,514,065,947 [TMGH-TMGH_FY2025_consolidated_en-p6-35] ÷ 157,708,140,765 [TMGH-TMGH_FY2025_consolidated_en-p5-67]; 225,293,194,349 [TMGH-TMGH_FY2025_consolidated_en-p6-36] ÷ 129,879,813,693 [TMGH-TMGH_FY2025_consolidated_en-p5-68] |\n| Cash / total liabilities | 16.10% | 19.93% | 44,846,514,337 [TMGH-TMGH_FY2025_consolidated_en-p5-41] ÷ 278,514,065,947 [TMGH-TMGH_FY2025_consolidated_en-p6-35]; 44,909,587,972 [TMGH-TMGH_FY2025_consolidated_en-p5-42] ÷ 225,293,194,349 [TMGH-TMGH_FY2025_consolidated_en-p6-36] |\n| Cash / total assets | 10.28% | 12.64% | 44,846,514,337 [TMGH-TMGH_FY2025_consolidated_en-p5-41] ÷ 436,222,206,712 [TMGH-TMGH_FY2025_consolidated_en-p5-45]; 44,909,587,972 [TMGH-TMGH_FY2025_consolidated_en-p5-42] ÷ 355,173,008,042 [TMGH-TMGH_FY2025_consolidated_en-p5-46] |\n| Total liabilities less cash (not net debt) | 233,667,551,610 EGP | 180,383,606,377 EGP | 278,514,065,947 [TMGH-TMGH_FY2025_consolidated_en-p6-35] − 44,846,514,337 [TMGH-TMGH_FY2025_consolidated_en-p5-41]; 225,293,194,349 [TMGH-TMGH_FY2025_consolidated_en-p6-36] − 44,909,587,972 [TMGH-TMGH_FY2025_consolidated_en-p5-42] |\n\n**Growth (nominal, reported pounds):**\n- Total liabilities rose by **53,220,871,598 EGP (+23.62%)**: 278,514,065,947 [TMGH-TMGH_FY2025_consolidated_en-p6-35] vs 225,293,194,349 [TMGH-TMGH_FY2025_consolidated_en-p6-36].\n- Total assets rose by **81,049,198,670 EGP (+22.82%)**: 436,222,206,712 [TMGH-TMGH_FY2025_consolidated_en-p5-45] vs 355,173,008,042 [TMGH-TMGH_FY2025_consolidated_en-p5-46].\n- Total equity rose by **27,828,327,072 EGP (+21.43%)**: 157,708,140,765 [TMGH-TMGH_FY2025_consolidated_en-p5-67] vs 129,879,813,693 [TMGH-TMGH_FY2025_consolidated_en-p5-68].\n- Cash fell by **63,073,635 EGP (−0.14%)**: 44,846,514,337 [TMGH-TMGH_FY2025_consolidated_en-p5-41] vs 44,909,587,972 [TMGH-TMGH_FY2025_consolidated_en-p5-42].\n- Liabilities less cash increased by **53,283,945,233 EGP (+29.54%)**: 233,667,551,610 EGP vs 180,383,606,377 EGP (bases cited above).\n\n## Profitability and growth quality\n\n- **Profitability: not assessable.** The evidence contains no revenue, gross/net profit, margin, ROE, EBITDA, operating cash flow, or interest expense. Earnings-based coverage of financing costs therefore cannot be tested.\n- **Growth is balance-sheet-only.** The only growth evidenced is expansion of assets, liabilities and equity in nominal reported pounds; no inflation adjustment, segment, or organic-growth split is provided, so the quality and sustainability of that growth is unverified.\n\n## Debt-related risk read-through\n\n1. **Leverage rose modestly, not dramatically.** Liabilities/assets moved from 63.43% to 63.85% and liabilities/equity from 1.73x to 1.77x (bases cited above) — a deterioration in the direction of more balance-sheet leverage, but not a step-change.\n2. **Liquidity cushion did not grow with the liability load.** Cash was essentially flat while liabilities expanded, so cash covered 16.10% of liabilities versus 19.93% previously (bases cited above). Cash/assets fell from 12.64% to 10.28% (bases cited above).\n3. **Refinancing and interest-rate risk are unquantified.** No maturity ladder, weighted-average cost of debt, covenant terms, or interest expense is in the evidence.\n4. **Entity scope risk.** All figures are consolidated. The split between parent-level obligations and subsidiary-level obligations — and whether subsidiary debt is recourse to the listed parent — is not provided, so the portion of liabilities that actually sits with shareholders' risk is unknown.\n5. **Concentration risk for this investor.** Your portfolio is concentrated in TMGH, and with low loss tolerance and a 1–2 year horizon, unresolved debt-service and liquidity questions are the binding items for this decision rather than secondary considerations.\n\n## Data quality and ambiguities\n\n- **Internally consistent and verified.** All eight figures are marked verified, consolidated, in LE. The balance sheet reconciles exactly in both years: 278,514,065,947 [TMGH-TMGH_FY2025_consolidated_en-p6-35] + 157,708,140,765 [TMGH-TMGH_FY2025_consolidated_en-p5-67] = 436,222,206,712 [TMGH-TMGH_FY2025_consolidated_en-p5-45]; and 225,293,194,349 [TMGH-TMGH_FY2025_consolidated_en-p6-36] + 129,879,813,693 [TMGH-TMGH_FY2025_consolidated_en-p5-68] = 355,173,008,042 [TMGH-TMGH_FY2025_consolidated_en-p5-46].\n- **AMBIGUOUS (label mapping) — do not treat as debt:** the evidence line is \"Total liabilities\" of 278,514,065,947 EGP [TMGH-TMGH_FY2025_consolidated_en-p6-35] (2024: 225,293,194,349 EGP [TMGH-TMGH_FY2025_consolidated_en-p6-36]). It is not identified as interest-bearing borrowings and includes non-debt items. **No debt-specific ratio has been computed**, and the actual debt quantum is unknown.\n- **AMBIGUOUS (cash availability):** the line is \"Cash and cash equivalents (21)\" of 44,846,514,337 EGP [TMGH-TMGH_FY2025_consolidated_en-p5-41] (2024: 44,909,587,972 EGP [TMGH-TMGH_FY2025_consolidated_en-p5-42]), but note (21) is not supplied, so restrictions, pledged balances and the split between operating and financing cash are unknown. If any portion is restricted, effective liquidity coverage is lower than the ratios shown.\n- **AMBIGUOUS (restatement):** 2024 comparatives are labelled \"Restated\" [TMGH-TMGH_FY2025_consolidated_en-p5-46], [TMGH-TMGH_FY2025_consolidated_en-p6-36], [TMGH-TMGH_FY2025_consolidated_en-p5-68], [TMGH-TMGH_FY2025_consolidated_en-p5-42]; the reason and scope of the restatement are not in the evidence, so the comparability of the growth rates is confirmed only on the restated basis.\n- **Not provided at all:** share count, per-share metrics, dividends, valuation multiples, share-price history, trading liquidity, segment data, and any off-balance-sheet commitments.\n\n## Decision-relevant gaps\n\nTo answer \"should I keep the shares\" on debt grounds, the missing evidence is: interest-bearing debt and its maturity schedule; interest expense and coverage; operating cash flow versus debt service; covenant and refinancing requirements; parent-versus-subsidiary debt allocation; and valuation/dividend context. Until those are supplied, the evidence supports only the conclusion that **leverage increased modestly and cash coverage of obligations weakened, while the ability to service the obligations remains untested** — the keep/sell judgement remains with the decision agent.",
+    "investor": "## Short answer\n\nYour debt concern is understandable, but the supplied evidence concerns **TMGH’s consolidated liabilities**, not Talaat Moustafa’s personal debt. It also does not isolate borrowings from other liabilities. Assessing whether that debt threatens the shares would require company financial analysis, which is outside this investor-suitability assessment.\n\nI therefore can’t conclude “keep” or “sell.” What I can assess is whether the current holding fits your stated protection objective, horizon, liquidity needs, and loss capacity.\n\n## Suitability assessment\n\n- **Horizon: 1–2 years.** This is relatively short for recovering from a sharp equity-market decline. A material fall in TMGH could impair the portfolio before you could wait for a recovery.\n- **Low willingness and capacity to accept losses.** The portfolio is already heavily exposed to one equity, so even a moderate decline in TMGH would have an outsized effect.\n- **Concentration: high.** The 400 TMGH shares are worth **EGP 33,000** at the cutoff price. With **EGP 5,000** cash, the portfolio totals **EGP 38,000**, of which **86.8% is TMGH** and **13.2% is cash**.\n- **Liquidity: limited.** Your emergency-fund requirement is not quantified, so it is impossible to establish how much of the EGP 5,000 is genuinely free.  \n  - Free cash = the amount above your emergency-fund target.  \n  - If the full EGP 5,000 is the reserve, free cash is **EGP 0**.\n- **What can be sold:** The TMGH shares are the only asset listed that could be sold, potentially realizing approximately EGP 33,000 at the cutoff price, although actual proceeds would depend on market execution. No other assets are listed.\n\nFor scale, a 20% decline in TMGH would reduce the holding by **EGP 6,600**, equal to **17.4% of the entire portfolio**. That is difficult to reconcile with low loss tolerance and low loss capacity.\n\n## How much cash could reasonably be committed?\n\n**EGP 0 of additional cash is reasonably available on the information provided.** The emergency reserve has not been quantified, and the portfolio is already concentrated in one equity.\n\nIf you confirm that your emergency fund is separately funded, only the cash above that reserve is technically available. Even then, adding it to TMGH would increase concentration and conflict with your stated goal of protecting what you have.\n\n## Bottom line\n\nThe main suitability issue is not simply the reported liabilities; it is that **86.8% of your portfolio is exposed to one equity while you have a short horizon, low loss capacity, and an unspecified emergency reserve**. I am not making a keep-or-sell recommendation. A final suitability assessment would require your emergency-fund target, the maximum portfolio loss you could tolerate, and whether you need access to the TMGH proceeds within two years.\n\n### Claims\n\n| Claim | Amount/result |\n|---|---:|\n| TMGH consolidated total liabilities, 31 December 2025 | EGP 278,514,065,947 |\n| TMGH consolidated total liabilities, 31 December 2024, restated | EGP 225,293,194,349 |\n| Investor cash | EGP 5,000 |\n| TMGH holding market value at cutoff | EGP 33,000 |\n| Total portfolio at cutoff | EGP 38,000 |\n| Portfolio allocation | 86.8% TMGH; 13.2% cash |\n| Maximum cash before emergency-fund deduction | EGP 5,000 |\n| Free cash after emergency reserve | Not determinable from the information provided |\n| Reasonable additional cash commitment on current information | EGP 0 |"
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 199.266,
+      "input_tokens": 1318,
+      "output_tokens": 9602,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 142.254,
+      "input_tokens": 1314,
+      "output_tokens": 4715,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 39.753,
+      "input_tokens": 5049,
+      "output_tokens": 1499,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 381.276
+}

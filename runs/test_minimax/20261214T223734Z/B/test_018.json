@@ -1,0 +1,106 @@
+{
+  "case_id": "test_018",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "hold",
+    "ticker": "TMGH",
+    "shares": 0,
+    "explanation": "No. On the supplied FY2025 consolidated evidence, Talaat Moustafa (TMGH) is bigger than Telecom Egypt (ETEL) by both measures. TMGH's FY2025 net profit was EGP 18,201,981,482 versus ETEL's EGP 22,578,063,000, so ETEL was actually larger by net profit. By total equity, TMGH was clearly larger at EGP 157,708,140,765 versus ETEL's EGP 63,687,826,000. Therefore, the answer is mixed: ETEL is bigger by net profit, while TMGH is bigger by equity. The recommendation is to hold the existing TMGH position rather than buy ETEL: the evidence does not establish ETEL as the larger company on both measures, and it provides no valuation, cash-flow, dividend, debt, or risk information needed to justify adding ETEL for a 5-7 year horizon. This is guidance rather than a guarantee; the comparison is limited to the reported consolidated figures and may not reflect differences in business scale, earnings quality, leverage, or future prospects.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "ETEL net profit for the year ended 31/12/2025 was EGP 22,578,063,000, converted from L.E.(000)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45",
+        "stated_value": 63687826000.0,
+        "statement": "ETEL consolidated total equity at 31/12/2025 was EGP 63,687,826,000, converted from L.E.(000)."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "TMGH consolidated net profit for 2025 was EGP 18,201,981,482."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-67",
+        "stated_value": 157708140765.0,
+        "statement": "TMGH consolidated total equity at 31 December 2025 was EGP 157,708,140,765."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The comparison uses only the supplied FY2025 consolidated net-profit and total-equity figures.",
+      "No valuation, cash-flow, dividend, debt, or business-risk evidence was supplied to assess which stock offers the better 5-7 year investment return.",
+      "The recommendation preserves the investor's existing TMGH holding and does not add to the concentrated position."
+    ]
+  },
+  "final": {
+    "action": "hold",
+    "ticker": "TMGH",
+    "shares": 0,
+    "explanation": "No. On the supplied FY2025 consolidated evidence, Talaat Moustafa (TMGH) is bigger than Telecom Egypt (ETEL) by both measures. TMGH's FY2025 net profit was EGP 18,201,981,482 versus ETEL's EGP 22,578,063,000, so ETEL was actually larger by net profit. By total equity, TMGH was clearly larger at EGP 157,708,140,765 versus ETEL's EGP 63,687,826,000. Therefore, the answer is mixed: ETEL is bigger by net profit, while TMGH is bigger by equity. The recommendation is to hold the existing TMGH position rather than buy ETEL: the evidence does not establish ETEL as the larger company on both measures, and it provides no valuation, cash-flow, dividend, debt, or risk information needed to justify adding ETEL for a 5-7 year horizon. This is guidance rather than a guarantee; the comparison is limited to the reported consolidated figures and may not reflect differences in business scale, earnings quality, leverage, or future prospects.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "ETEL net profit for the year ended 31/12/2025 was EGP 22,578,063,000, converted from L.E.(000)."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45",
+        "stated_value": 63687826000.0,
+        "statement": "ETEL consolidated total equity at 31/12/2025 was EGP 63,687,826,000, converted from L.E.(000)."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "TMGH consolidated net profit for 2025 was EGP 18,201,981,482."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-67",
+        "stated_value": 157708140765.0,
+        "statement": "TMGH consolidated total equity at 31 December 2025 was EGP 157,708,140,765."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The comparison uses only the supplied FY2025 consolidated net-profit and total-equity figures.",
+      "No valuation, cash-flow, dividend, debt, or business-risk evidence was supplied to assess which stock offers the better 5-7 year investment return.",
+      "The recommendation preserves the investor's existing TMGH holding and does not add to the concentrated position."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "TMGH",
+        "shares": 200
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 28.238,
+      "input_tokens": 1864,
+      "output_tokens": 649,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 28.243
+}

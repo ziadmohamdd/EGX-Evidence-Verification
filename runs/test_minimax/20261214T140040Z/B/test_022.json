@@ -1,0 +1,111 @@
+{
+  "case_id": "test_022",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "Telecom Egypt's trailing price-to-earnings ratio at the cutoff price is approximately 11.90x, calculated as EGP 141.95 per share divided by FY2025 basic and diluted earnings per share of EGP 11.93. This is a historical earnings-based multiple, not a forward P/E. The evidence does not include a share count, balance-sheet or cash-flow information, dividend history, sector comparisons, or forward earnings estimates, so it is insufficient to determine whether the stock is fairly priced for a five-year investment. The investor should also consider that reported earnings can be volatile and that the P/E does not capture business, regulatory, currency, or valuation risks. No purchase is recommended on the evidence provided.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted earnings per share for FY2025 were EGP 11.93 per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063.0,
+        "statement": "ETEL net profit for FY2025 was EGP 22,578,063."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328.0,
+        "statement": "ETEL net profit for FY2024 was EGP 10,111,328."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The supplied evidence contains only earnings and net-profit figures; it does not provide enough information to assess whether ETEL is fairly priced.",
+      "The calculated P/E is based on historical FY2025 earnings and does not represent a forward multiple.",
+      "No forecast earnings, valuation comparables, balance-sheet analysis, cash-flow analysis, or dividend information is supplied."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "Telecom Egypt's trailing price-to-earnings ratio at the cutoff price is approximately 11.90x, calculated as EGP 141.95 per share divided by FY2025 basic and diluted earnings per share of EGP 11.93. This is a historical earnings-based multiple, not a forward P/E. The corrected FY2025 net profit is EGP 22,578,063,000, compared with EGP 10,111,328,000 in FY2024; these figures do not change the P/E calculation because the calculation uses the directly reported earnings per share. The evidence remains insufficient to determine whether the stock is fairly priced for a five-year investment because it provides no forward earnings estimates, valuation comparables, balance-sheet or cash-flow information, or dividend history. Reported earnings may also be volatile, and P/E alone does not capture business, regulatory, currency, or valuation risks. No purchase is recommended on the evidence provided.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted earnings per share for FY2025 were EGP 11.93 per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "ETEL net profit for FY2025 was EGP 22,578,063,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "ETEL net profit for FY2024 was EGP 10,111,328,000."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The supplied evidence contains only earnings and net-profit figures; it does not provide enough information to assess whether ETEL is fairly priced.",
+      "The calculated P/E is based on historical FY2025 earnings and does not represent a forward multiple.",
+      "No forecast earnings, valuation comparables, balance-sheet analysis, cash-flow analysis, or dividend information is supplied."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 25000.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "rule": "value_mismatch",
+        "detail": "stated 2.25781e+07 but evidence 'Net profit for the year' is 2.25781e+10 [Net profit for the year 22 578 063 10 111 328 | unit: L.E.(000)] (looks like a scale error by 1000)"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "rule": "value_mismatch",
+        "detail": "stated 1.01113e+07 but evidence 'Net profit for the year' is 1.01113e+10 [Net profit for the year 22 578 063 10 111 328 | unit: L.E.(000)] (looks like a scale error by 1000)"
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 59.378,
+      "input_tokens": 1417,
+      "output_tokens": 475,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 64.22,
+      "input_tokens": 2147,
+      "output_tokens": 525,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 123.601
+}

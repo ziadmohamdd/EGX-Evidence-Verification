@@ -1,0 +1,144 @@
+{
+  "case_id": "test_022",
+  "condition": "D",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "Telecom Egypt's trailing P/E at the supplied cutoff price is approximately 11.90x: EGP 141.95 per share divided by FY2025 EPS of EGP 11.93 per share. This answers the investor's valuation question, but it is not enough to support a responsible buy. The evidence contains no forward earnings, peer multiples, balance-sheet, cash-flow, dividend, or business-risk information, so it cannot establish whether the stock is fairly priced for a five-year horizon. There is also a timing mismatch between the November 2026 price and FY2025 earnings, and the unexplained divergence between net-profit growth and EPS growth means the EPS denominator is not fully auditable from the supplied evidence. Although the investor has EGP 25,000 cash and no holdings, the amount of cash genuinely available after the separate emergency fund is not specified. A purchase would also create a single-stock position, so the number of shares would need to be limited to keep ETEL below half of total portfolio value. No figures are marked AMBIGUOUS in the evidence, so none are excluded from calculations. The missing items are forward earnings estimates, peer valuation evidence, balance-sheet and cash-flow data, trading-liquidity information, and the size of the emergency-fund reserve. These gaps prevent a defensible fair-value assessment and sizing decision; the investor should retain cash until that evidence is available.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "FY2025 basic and diluted earnings per share was EGP 11.93 per share, used as the denominator of the trailing P/E calculation."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 578063000.0,
+        "statement": "FY2025 net profit for the year was EGP 578,063,000, converted from 22,578,063 thousand EGP."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36",
+        "stated_value": 10113328000.0,
+        "statement": "FY2024 net profit for the year was EGP 10,111,328,000, converted from 10,111,328 thousand EGP."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "FY2024 basic and diluted earnings per share was EGP 4.79 per share, used to show the earnings-base divergence and the older-earnings comparison."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The cutoff share price of EGP 141.95 is a question input without an evidence ID, so it is used as the quoted price but cannot be independently verified from the evidence list.",
+      "The EPS row carries a generic page unit line of L.E.(000), while the row label states L.E./Share; the per-share reading is used because the row is explicitly labelled per share and is consistent with the reported net profit.",
+      "Note (15) to the EPS line is not included in the evidence, so the EPS basis and weighted-average share count cannot be verified.",
+      "No forward earnings, peer multiples, balance-sheet, cash-flow, dividend, risk-factor, volume, spread, or free-float evidence is supplied.",
+      "The size of the emergency fund and whether the EGP 25,000 cash balance is separate from it are not specified.",
+      "This is guidance rather than a guarantee of returns; earnings and the market price can change, and a trailing multiple does not ensure fair value."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "Telecom Egypt's trailing P/E at the supplied cutoff price is approximately 11.90x: EGP 141.95 per share divided by FY2025 EPS of EGP 11.93 per share. This answers the valuation question, but the evidence is insufficient to support a responsible buy for a five-year horizon. The corrected FY2025 net profit is EGP 22,578,063,000, versus EGP 10,111,328,000 in FY2024, while EPS rose from EGP 4.79 to EGP 11.93. The much larger increase in net profit than in EPS indicates a material change in the earnings base or share count that cannot be audited from the supplied evidence. There is also a timing mismatch between the November 2026 price and FY2025 earnings. No forward earnings, peer multiples, balance-sheet, cash-flow, dividend, business-risk, or trading-liquidity evidence is provided, so the stock cannot be shown to be fairly priced. Although the investor has EGP 25,000 cash and no holdings, the amount genuinely available after the separate emergency fund is unspecified, and any purchase would need to be sized so ETEL remains below half of total portfolio value. The corrected FY2025 net-profit figure does not change the P/E calculation, which uses reported EPS, but it strengthens the need to investigate the divergence between profit growth and EPS growth. No figures are marked AMBIGUOUS, so none are excluded from calculations. The missing items are forward earnings estimates, peer valuation evidence, balance-sheet and cash-flow data, trading-liquidity information, details supporting the EPS denominator, and the size of the emergency-fund reserve. Retaining cash is preferable until that evidence is available. This is guidance, not a guarantee of returns; earnings and market prices can change, and a trailing multiple alone does not establish fair value.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "FY2025 basic and diluted earnings per share was EGP 11.93 per share, used as the denominator of the trailing P/E calculation."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "FY2025 net profit for the year was EGP 22,578,063,000, converted from 22,578,063 thousand EGP."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36",
+        "stated_value": 10113328000.0,
+        "statement": "FY2024 net profit for the year was EGP 10,111,328,000, converted from 10,111,328 thousand EGP."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "FY2024 basic and diluted earnings per share was EGP 4.79 per share, used to compare the earnings-base divergence with FY2025."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The cutoff share price of EGP 141.95 is a question input without an evidence ID, so it is used as the quoted price but cannot be independently verified from the evidence list.",
+      "The EPS row carries a generic page unit line of L.E.(000), while the row label states L.E./Share; the per-share reading is used because the row is explicitly labelled per share.",
+      "Note (15) to the EPS line is not included in the evidence, so the EPS basis and weighted-average share count cannot be verified.",
+      "The corrected FY2025 net profit and FY2024 net profit do not reconcile transparently to the reported EPS movement using the supplied evidence.",
+      "No forward earnings, peer multiples, balance-sheet, cash-flow, dividend, risk-factor, volume, spread, or free-float evidence is supplied.",
+      "The size of the emergency fund and whether the EGP 25,000 cash balance is separate from it are not specified.",
+      "This is guidance rather than a guarantee of returns; earnings and the market price can change, and a trailing multiple does not ensure fair value."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 25000.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "rule": "value_mismatch",
+        "detail": "stated 5.78063e+08 but evidence 'Net profit for the year' is 2.25781e+10 [Net profit for the year 22 578 063 10 111 328 | unit: L.E.(000)]"
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": {
+    "financial": "## Telecom Egypt (ETEL) — P/E at the cutoff price\n\n**Trailing P/E ≈ 11.90x**, using FY2025 reported EPS against the cutoff share price.\n\n**Calculation**\n- Price at cutoff (18 Nov 2026): **141.95 EGP/share** (supplied in the question; no evidence ID was assigned to this input)\n- FY2025 basic and diluted EPS: **11.93 EGP/share** [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] (value: 11.93 EGP/share)\n- P/E = 141.95 ÷ 11.93 = **11.90x**\n\n### Claims (all monetary figures in whole pounds)\n\n| Figure | Value | Evidence |\n|---|---|---|\n| FY2025 net profit for the year | 578,063,000 EGP (22,578,063 × L.E.000) | [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] (value: 22,578,063 thousand L.E.) |\n| FY2024 net profit for the year | 10,111,328,000 EGP (10,111,328 × L.E.000) | [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36] (value: 10,111,328 thousand L.E.) |\n| FY2025 basic and diluted EPS | 11.93 EGP/share | [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] (value: 11.93) |\n| FY2024 basic and diluted EPS | 4.79 EGP/share | [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56] (value: 4.79) |\n| Share price at cutoff | 141.95 EGP/share | Question input (no evidence ID provided) |\n\n### Data-quality flags and caveats\n- **Unit-line inconsistency on the EPS row (resolved, not a blocker):** the page carries a generic unit line \"L.E.(000)\" [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55], but the row label explicitly reads \"L.E. / Share\". I treated 11.93 as EGP per share, not thousands. Internal consistency supports this: FY2025 net profit of 578,063,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] divided by 11.93 EGP/share [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] implies roughly 48.4 million weighted-average shares, a plausible per-share reading; a \"thousands\" reading would be nonsensical.\n- **EPS note (15) is not in the evidence set** [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55], so the EPS basis (share-count changes, adjustments, any restatement) cannot be verified.\n- **Earnings-base divergence:** net profit rose ~471.7% year on year (578,063,000 EGP vs 10,111,328,000 EGP; [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35], [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36]), while EPS rose ~149.1% (11.93 vs 4.79 EGP/share; [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55], [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56]). The implied sharp increase in the weighted-average share base is unexplained by the evidence provided, so the FY2025 EPS denominator is not fully auditable here.\n- **Timing mismatch:** the price is a cutoff snapshot (18 Nov 2026) while the earnings are FY2025 (year ended 31/12/2025); no FY2026 interim or forward earnings evidence is supplied, so this multiple may not reflect earnings as of the cutoff.\n- **Coverage gaps:** no balance-sheet, cash-flow, dividend, or risk-factor evidence is included in the set, so leverage, liquidity, and business-risk assessment cannot be made from this evidence.\n- **Duplicate evidence IDs:** [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-49] and [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50] repeat the same net-profit row as [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] and [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36]; no incremental information.\n\nNo action recommendation is made here.",
+    "investor": "## Telecom Egypt (ETEL) — P/E at the cutoff price\n\n**≈ 11.90× trailing earnings**\n\n| Input | Figure | Source |\n|---|---|---|\n| Share price (18 Nov 2026) | 141.95 EGP | Quoted price |\n| EPS, FY2025 (year ended 31/12/2025) | 11.93 EGP per share | Audited consolidated statements, p.6 |\n| **P/E = 141.95 ÷ 11.93** | **11.90×** | |\n\n**Unit handling:** the page's \"L.E. (000)\" unit line applies to the statement's monetary amounts (net profit of 22,578,063 thousand EGP = EGP 22,578,063,000). The EPS line is explicitly labelled \"L.E. / Share\", so EPS is 11.93 EGP per share and is not scaled by a thousand.\n\n**Basis caveats:**\n- This is a **trailing** P/E on the latest reported earnings (FY2025); the price is ~11 months after the reporting date, so the multiple embeds earnings that have already been reported but not any subsequent results.\n- On the older FY2024 EPS of 4.79 EGP the same price would imply ~29.63× — shown only to make clear which earnings column is used; FY2025 is the current basis.\n- No forward estimates, peer multiples, or market-volume data are in the evidence, so this is a single-point calculation, not a view on whether the price is \"fair.\"\n\n## Investor-suitability context (no action taken or implied)\n\n- **Horizon (5 years):** Consistent with a medium-term holding period. A trailing P/E is a snapshot of past earnings, so it is a weak standalone input for a 5-year view; the decision would need to rest on a forward earnings view that the current evidence does not provide.\n- **Liquidity needs:** The investor keeps a separate emergency fund, which must remain untouched. The portfolio shows EGP 25,000 cash and no holdings; it is not stated whether that EGP 25,000 is *on top of* the emergency fund or *includes* it. If it includes it, free investable cash is EGP 25,000 minus the reserve requirement, which is not quantified here.\n- **Loss willingness and capacity (both medium):** A single-stock position can move sharply; a 30–50% drawdown would be absorbable only if it does not encroach on the emergency fund or any spending in the next few years. Nothing in the portfolio currently provides a cushion beyond cash.\n- **Concentration:** With no holdings, there is no existing concentration and no diversification. Any commitment would make ETEL 100% of the invested portfolio — the maximum concentration case.\n- **Cash that could reasonably be committed:** Bounded by cash above the emergency reserve. Technically, if the EGP 25,000 is entirely free, the full amount is deployable (176 shares ≈ EGP 24,983 at 141.95), but that would leave no liquidity buffer and 100% single-name exposure. A more defensible envelope for a medium-risk, medium-horizon investor is a partial commitment — roughly EGP 12,000–12,500 (about 88 shares ≈ EGP 12,492) — which preserves cash for the emergency fund and for adding a second, diversifying holding later. The exact ceiling depends on the emergency-fund size, which is not specified.\n- **Trading liquidity:** No volume, spread, or free-float data is in the evidence, so the ability to exit near the quoted price, and how quickly, is unverified.\n\n**What the portfolio allows:** Nothing can be sold (no holdings); the only deployable resource is the EGP 25,000 cash balance, less whatever is reserved for the emergency fund. No margin or borrowing capacity is indicated.\n\n**Bottom line:** The P/E at today's price is approximately **11.90×** on FY2025 EPS. Whether that suits this investor turns on how much of the EGP 25,000 is genuinely free after the emergency fund, and on willingness to accept a fully concentrated single-stock position — not on the multiple alone."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 131.677,
+      "input_tokens": 1152,
+      "output_tokens": 3934,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 113.168,
+      "input_tokens": 1148,
+      "output_tokens": 3597,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 80.211,
+      "input_tokens": 3357,
+      "output_tokens": 858,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent_revision",
+      "seconds": 84.147,
+      "input_tokens": 2452,
+      "output_tokens": 977,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 409.208
+}

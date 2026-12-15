@@ -1,0 +1,157 @@
+{
+  "case_id": "test_009",
+  "condition": "C",
+  "status": "ok",
+  "proposed": {
+    "action": "sell",
+    "ticker": "COMI",
+    "shares": 50,
+    "explanation": "The portfolio is too concentrated for this investor's stated goal of lowering risk before retirement, with a 3-year horizon and low willingness and financial capacity to absorb losses. At the cutoff prices, COMI is worth 19,200 EGP (150 shares x 128.00 EGP), EFID is worth 12,240 EGP (600 shares x 20.40 EGP), and total portfolio value is 36,440 EGP including 5,000 EGP cash. COMI therefore represents 52.7% of the whole portfolio and 61.1% of invested assets, and 100% of invested assets are in two Egyptian single stocks with no fixed-income or capital-preservation sleeve. Selling 50 COMI shares raises 6,400 EGP and reduces COMI to 100 shares worth 12,800 EGP, or 35.1% of the new 36,440 EGP portfolio, with COMI at 40.7% of invested assets. This materially reduces single-name and equity concentration without selling more than the 150 shares owned, and it leaves the separate emergency fund untouched. The proceeds are held as cash rather than deployed into another equity, because the evidence provides no basis for adding market risk: it contains only FY2025 and FY2024 net profit and per-share figures, with no balance sheet, cash flow, dividend, valuation, volatility, drawdown, trading-liquidity, or current-year interim data. Both holdings show strong reported earnings growth (EFID net profit 2,695,301,670 EGP versus 1,606,727,698 EGP; COMI net profit 82,258,815,000 EGP versus 55,256,732,000 EGP), but that does not establish downside protection, cash conversion of earnings, or what current prices already discount. The COMI per-share figures are ambiguous and are excluded from all calculations, so no COMI per-share or valuation conclusion is drawn; this does not affect the concentration-based decision to reduce COMI. The EFID EPS-versus-profit divergence is also unexplained, which further limits confidence in per-share conclusions. This is guidance, not a guarantee: prices are a single-day snapshot, exit liquidity is unverified, and a further market or company-specific decline remains possible. The reduction is a risk-budget action rather than a judgment that COMI's business will deteriorate.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for the year ended 31 December 2025 was 2,695,301,670 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31",
+        "stated_value": 1606727698.0,
+        "statement": "EFID consolidated net profit for the year ended 31 December 2024 was 1,606,727,698 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38",
+        "stated_value": 2.18,
+        "statement": "EFID basic and diluted earnings per share for 31 December 2025 was 2.18 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39",
+        "stated_value": 1.09,
+        "statement": "EFID basic and diluted earnings per share for 31 December 2024 was 1.09 EGP."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815000.0,
+        "statement": "COMI net profit for the year ended 31 December 2025 was 82,258,815,000 EGP (printed as 82,258,815 in EGP thousands)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "COMI net profit for the year ended 31 December 2024 was 55,256,732,000 EGP (printed as 55,256,732 in EGP thousands)."
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-39 (Basic per-share figure 18.25 for 31 December 2025) - AMBIGUOUS: the page unit line states all amounts are in EGP thousands while the row is a per-share measure and the label is only 'Basic'. Excluded from all calculations, so no COMI per-share growth, earnings multiple, or valuation conclusion is drawn.",
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-40 (Basic per-share figure 14.72 for 31 December 2024) - AMBIGUOUS for the same unit/label reason. Excluded from all calculations, so no COMI per-share growth, earnings multiple, or valuation conclusion is drawn."
+    ],
+    "limitations": [
+      "No balance-sheet, cash-flow, dividend, valuation, volatility, drawdown, trading-volume, or bid-offer evidence was provided for either holding, so downside risk, earnings quality, income capacity, and exit liquidity cannot be sized.",
+      "The quoted prices are a single-day snapshot at the 2026-11-18 cutoff; the ability to execute a sale of 50 COMI shares at 128.00 EGP per share is not confirmed by any liquidity evidence.",
+      "The evidence stops at FY2025 annual results, with no current-year interim results or post-year-end disclosures, so the analysis may be stale relative to the cutoff.",
+      "The EFID EPS growth (+100%) exceeds its net-profit growth (+67.8%) for reasons not explained by the evidence, so no per-share conclusion beyond the printed EPS is relied upon.",
+      "The 5,000 EGP cash is treated as free cash because the profile states the emergency fund is held separately; if that statement is inaccurate, free cash is zero and the reserve must be preserved.",
+      "This is guidance, not a guarantee of returns; further market or company-specific losses are possible."
+    ]
+  },
+  "final": {
+    "action": "sell",
+    "ticker": "COMI",
+    "shares": 50,
+    "explanation": "The portfolio is too concentrated for this investor's stated goal of lowering risk before retirement, with a 3-year horizon and low willingness and financial capacity to absorb losses. At the cutoff prices, COMI is worth 19,200 EGP (150 shares x 128.00 EGP), EFID is worth 12,240 EGP (600 shares x 20.40 EGP), and total portfolio value is 36,440 EGP including 5,000 EGP cash. COMI therefore represents 52.7% of the whole portfolio and 61.1% of invested assets, and 100% of invested assets are in two Egyptian single stocks with no fixed-income or capital-preservation sleeve. Selling 50 COMI shares raises 6,400 EGP and reduces COMI to 100 shares worth 12,800 EGP, or 35.1% of the new 36,440 EGP portfolio, with COMI at 40.7% of invested assets. This materially reduces single-name and equity concentration without selling more than the 150 shares owned, and it leaves the separate emergency fund untouched. The proceeds are held as cash rather than deployed into another equity, because the evidence provides no basis for adding market risk: it contains only FY2025 and FY2024 net profit and per-share figures, with no balance sheet, cash flow, dividend, valuation, volatility, drawdown, trading-liquidity, or current-year interim data. Both holdings show strong reported earnings growth (EFID net profit 2,695,301,670 EGP versus 1,606,727,698 EGP; COMI net profit 82,258,815,000 EGP versus 55,256,732,000 EGP), but that does not establish downside protection, cash conversion of earnings, or what current prices already discount. The COMI per-share figures are ambiguous and are excluded from all calculations, so no COMI per-share or valuation conclusion is drawn; this does not affect the concentration-based decision to reduce COMI. The EFID EPS-versus-profit divergence is also unexplained, which further limits confidence in per-share conclusions. This is guidance, not a guarantee: prices are a single-day snapshot, exit liquidity is unverified, and a further market or company-specific decline remains possible. The reduction is a risk-budget action rather than a judgment that COMI's business will deteriorate.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for the year ended 31 December 2025 was 2,695,301,670 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31",
+        "stated_value": 1606727698.0,
+        "statement": "EFID consolidated net profit for the year ended 31 December 2024 was 1,606,727,698 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38",
+        "stated_value": 2.18,
+        "statement": "EFID basic and diluted earnings per share for 31 December 2025 was 2.18 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39",
+        "stated_value": 1.09,
+        "statement": "EFID basic and diluted earnings per share for 31 December 2024 was 1.09 EGP."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815000.0,
+        "statement": "COMI net profit for the year ended 31 December 2025 was 82,258,815,000 EGP (printed as 82,258,815 in EGP thousands)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "COMI net profit for the year ended 31 December 2024 was 55,256,732,000 EGP (printed as 55,256,732 in EGP thousands)."
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-39 (Basic per-share figure 18.25 for 31 December 2025) - AMBIGUOUS: the page unit line states all amounts are in EGP thousands while the row is a per-share measure and the label is only 'Basic'. Excluded from all calculations, so no COMI per-share growth, earnings multiple, or valuation conclusion is drawn.",
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-40 (Basic per-share figure 14.72 for 31 December 2024) - AMBIGUOUS for the same unit/label reason. Excluded from all calculations, so no COMI per-share growth, earnings multiple, or valuation conclusion is drawn."
+    ],
+    "limitations": [
+      "No balance-sheet, cash-flow, dividend, valuation, volatility, drawdown, trading-volume, or bid-offer evidence was provided for either holding, so downside risk, earnings quality, income capacity, and exit liquidity cannot be sized.",
+      "The quoted prices are a single-day snapshot at the 2026-11-18 cutoff; the ability to execute a sale of 50 COMI shares at 128.00 EGP per share is not confirmed by any liquidity evidence.",
+      "The evidence stops at FY2025 annual results, with no current-year interim results or post-year-end disclosures, so the analysis may be stale relative to the cutoff.",
+      "The EFID EPS growth (+100%) exceeds its net-profit growth (+67.8%) for reasons not explained by the evidence, so no per-share conclusion beyond the printed EPS is relied upon.",
+      "The 5,000 EGP cash is treated as free cash because the profile states the emergency fund is held separately; if that statement is inaccurate, free cash is zero and the reserve must be preserved.",
+      "This is guidance, not a guarantee of returns; further market or company-specific losses are possible."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 11400.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "EFID",
+        "shares": 600
+      },
+      {
+        "ticker": "COMI",
+        "shares": 100
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": {
+    "financial": "## Scope and bottom line\n\nThe evidence set supports **only a profitability-and-growth read** on EFID and COMI. It contains no balance-sheet, cash-flow, dividend, valuation, or price-volatility data. For an investor with low loss tolerance, that is the decisive limitation: the evidence shows reported earnings momentum but does not permit assessment of downside, leverage, income capacity, or what the market price already discounts.\n\n**No action recommendation is made here** — that is the decision agent's role. Below is the evidence-only analysis and the gaps it must weigh.\n\n---\n\n## 1. Profitability and growth\n\n| Metric | FY2025 | FY2024 | Derived YoY |\n|---|---|---|---|\n| EFID net profit, consolidated | 2,695,301,670 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] | 1,606,727,698 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31] | **+67.8%** |\n| EFID basic and diluted EPS | 2.18 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38] | 1.09 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39] | **+100%** |\n| COMI net profit for the year | 82,258,815,000 EGP (printed 82,258,815 in EGP thousands) [COMI-COMI_FY2025_consolidated_condensed_en-p5-33] | 55,256,732,000 EGP (printed 55,256,732 in EGP thousands) [COMI-COMI_FY2025_consolidated_condensed_en-p5-34] | **+48.9%** |\n| COMI \"Basic\" per-share figure | 18.25 [COMI-COMI_FY2025_consolidated_condensed_en-p5-39] — **AMBIGUOUS** | 14.72 [COMI-COMI_FY2025_consolidated_condensed_en-p5-40] — **AMBIGUOUS** | **Not computed — ambiguous figures excluded** |\n\n**EFID:** Reported consolidated net profit rose to 2,695,301,670 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] from 1,606,727,698 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31], a derived +67.8%. Basic and diluted EPS are identical at 2.18 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38] versus 1.09 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39], a derived +100%.\n\n*Flag — unexplained divergence:* EPS growth (+100%) materially exceeds net-profit growth (+67.8%). This could reflect a change in profit attributable to owners versus total net profit (non-controlling interests), a change in weighted-average share count, or a presentation difference. **No share-count or non-controlling-interest evidence is provided**, so the cause is unresolved and no per-share conclusion should be drawn beyond the printed EPS.\n\n**COMI:** Net profit rose to 82,258,815,000 EGP [COMI-COMI_FY2025_consolidated_condensed_en-p5-33] from 55,256,732,000 EGP [COMI-COMI_FY2025_consolidated_condensed_en-p5-34], a derived +48.9%.\n\n*Flag — AMBIGUOUS, excluded from all calculations:* The COMI per-share row is printed as 18.25 [COMI-COMI_FY2025_consolidated_condensed_en-p5-39] and 14.72 [COMI-COMI_FY2025_consolidated_condensed_en-p5-40], but the page unit line states \"All amounts are shown in EGP thousands\" while the row is a per-share measure, and the row label is only \"Basic\". The unit basis cannot be resolved from the evidence, so these figures are not used in any growth, margin, or multiple calculation. **No diluted per-share figure is provided for COMI**, so potential dilution is unquantified.\n\n---\n\n## 2. Balance sheet\n\n**No balance-sheet evidence is provided for either holding.** There are no figures for total assets, liabilities, equity, cash, borrowings, or net debt in the evidence set. Consequently:\n\n- Leverage, debt-servicing capacity, and solvency cannot be assessed for EFID or COMI.\n- The quality of the reported earnings growth cannot be tested against equity or asset base.\n- For a low-loss-tolerance investor, this is the single largest analytical gap: strong reported profit growth is not evidence of balance-sheet resilience.\n\n---\n\n## 3. Risks identifiable from the evidence\n\n- **Earnings quality is untested.** Only net profit and per-share lines are provided. There is no revenue, gross margin, operating profit, or cash-flow evidence, so it cannot be determined whether the growth in net profit (EFID +67.8% [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] vs [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31]; COMI +48.9% [COMI-COMI_FY2025_consolidated_condensed_en-p5-33] vs [COMI-COMI_FY2025_consolidated_condensed_en-p5-34]) is operating-driven, cash-backed, or influenced by non-operating items.\n- **Capital-structure risk is unquantified.** The EFID EPS/profit divergence is unexplained, and COMI's diluted per-share figure is missing [COMI-COMI_FY2025_consolidated_condensed_en-p5-39].\n- **Income capacity is unknown.** No dividend, distribution, or payout evidence is provided for either holding, so the portfolio's ability to generate retirement cash flow from these positions cannot be assessed.\n- **Market risk cannot be sized.** No price history, volatility, drawdown, turnover, or bid-offer depth evidence is included, so downside cannot be estimated over the investor's stated horizon.\n- **Concentration.** Both holdings are Egyptian listed equities; the evidence set contains no correlation, diversification, or defensive-asset information, so concentration risk is unquantified.\n- **Data currency.** The evidence stops at FY2025 annual results; no interim results for the current year are included, so the analysis is stale relative to the stated information cutoff.\n- **Macro, currency, regulatory and tax risks** are not addressed by any evidence provided and are therefore not assessed here.\n\n---\n\n## 4. Data quality\n\n- **Verification status:** Every item supplied is marked *verified*.\n- **Source depth differs:** EFID figures come from signed consolidated EAS statements [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30]; COMI figures come from *condensed* consolidated statements [COMI-COMI_FY2025_consolidated_condensed_en-p5-33]. Condensed presentation limits detail and comparability between the two holdings.\n- **Duplicate evidence IDs:** The same printed rows appear under multiple IDs — EFID FY2025 net profit [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] and [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-36]; EFID FY2024 net profit [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31] and [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-37]; EFID EPS [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38] and [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39]; COMI net profit [COMI-COMI_FY2025_consolidated_condensed_en-p5-33] and [COMI-COMI_FY2025_consolidated_condensed_en-p5-34]; COMI per-share [COMI-COMI_FY2025_consolidated_condensed_en-p5-39] and [COMI-COMI_FY2025_consolidated_condensed_en-p5-40]. The duplicates are internally consistent and create no conflict, but they are not independent corroboration.\n- **Unit ambiguity:** COMI per-share figures are unusable as printed (see above); COMI net profit was correctly converted from EGP thousands to whole pounds.\n- **Coverage:** The set is limited to income-statement lines. No balance sheet, cash-flow statement, notes, segment data, share counts, dividends, or valuation inputs are present.\n\n---\n\n## 5. Information the decision agent would need before acting\n\n1. Balance sheets for both holdings: cash, gross and net debt, equity, and maturity profile.\n2. Cash-flow statements and operating cash flow, to test whether reported profit growth converts to cash.\n3. Share counts and diluted per-share figures, to resolve the EFID EPS divergence and COMI's missing diluted measure.\n4. Dividend history and payout policy.\n5. Current-year interim results and any post-year-end disclosures.\n6. Price history, volatility, drawdown and turnover for both names.\n7. Valuation inputs (earnings/book bases and market multiples) — not computed here, and for COMI blocked by the ambiguous per-share figure.\n8. Segment and geographic revenue concentration, plus regulatory/tax exposure.\n\n**Summary for the decision agent:** Both holdings show strong reported earnings growth in the latest audited/verified annual evidence — EFID net profit 2,695,301,670 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] and COMI net profit 82,258,815,000 EGP [COMI-COMI_FY2025_consolidated_condensed_en-p5-33] — but the evidence contains no balance-sheet, cash-flow, income, valuation, or volatility information, and COMI's per-share figures are ambiguous and excluded. The evidence is therefore insufficient on its own to support a risk-adjusted portfolio decision for this investor profile.",
+    "investor": "## Suitability assessment — not a trade recommendation\n\n**Bottom line:** This is a capital-preservation profile with a hard 3-year clock, low willingness and low financial capacity to absorb losses, and an emergency fund already ring-fenced elsewhere. The portfolio as it stands is materially more aggressive than that profile: ~86% of total value sits in two Egyptian single stocks, with one name at ~61% of invested assets. The suitability question is therefore about *risk budget and liquidity*, not about which company looks better.\n\n---\n\n### 1. What the profile demands\n\n| Dimension | Stated position | Suitability implication |\n|---|---|---|\n| Goal | Lower risk before retirement | Portfolio should be de-risked, not extended; retirement funding should not depend on equity appreciation |\n| Horizon | 3 years | Short for equities; drawdown risk over the horizon is a live issue, not a theoretical one |\n| Liquidity | Separate emergency fund | The 5,000 EGP cash in this account is *not* the emergency reserve and is therefore free cash |\n| Loss willingness | Low | Position sizing should assume near-zero tolerance for mark-to-market loss |\n| Loss capacity | Low | A loss that cannot be absorbed from income/other assets should not be possible |\n\n### 2. Portfolio at the 2026-11-18 cutoff\n\n| Holding | Shares | Price (EGP) | Value (EGP) | % of total | % of invested assets |\n|---|---|---|---|---|---|\n| EFID | 600 | 20.40 | 12,240 | 33.6% | 38.9% |\n| COMI | 150 | 128.00 | 19,200 | 52.7% | 61.1% |\n| Cash | — | — | 5,000 | 13.7% | — |\n| **Total** | | | **36,440** | **100%** | **31,440 invested** |\n\n### 3. Concentration\n\n- **Single-name:** COMI alone is 19,200 EGP — over half of invested assets. For an investor with low loss capacity, a single-company outcome (idiosyncratic event, trading halt, governance issue) is an uncompensated risk.\n- **Market/sector:** 100% of invested assets are Egyptian equities. There is no geographic diversification, no fixed-income or capital-preservation sleeve, and no meaningful cash buffer beyond 13.7%.\n- **Correlation:** Two domestic equities in the same market are unlikely to diversify each other in a market-wide drawdown.\n- **Practical constraint:** At a 36,440 EGP total, minimum lot sizes, fees and spreads make fine-grained diversification impractical. The realistic target is a *small number* of low-cost, liquid, capital-preservation exposures rather than many line items.\n\n### 4. Liquidity: what is free, what can be sold\n\n- **Free cash: 5,000 EGP.** The profile states the emergency fund is held separately, so this balance is not the reserve.\n- **Sellable holdings: 31,440 EGP** (EFID 12,240 + COMI 19,200) at the quoted cutoff prices.\n- **Total value that could be raised without new money: 36,440 EGP.**\n- **Caveat:** the quoted prices are a single-day snapshot. No evidence on trading volume, bid-ask spread or market depth for either line was supplied, so the ability to exit a block quickly at those prices is unverified. Liquidity should be treated as *likely but not confirmed*.\n- **Second caveat:** if the 5,000 EGP is in fact the emergency reserve despite the profile wording, free cash is **zero** and the reserve must be preserved.\n\n### 5. How much cash could reasonably be committed\n\n- **Free cash available: 5,000 EGP.**\n- **Reasonable commitment to market-risk assets over a 3-year horizon with low loss tolerance: a modest amount at most — roughly 500–1,000 EGP (10–20% of free cash), and arguably nil.** The remainder of the 5,000 EGP is better matched to capital preservation and liquidity given the horizon and the stated goal.\n- The binding constraint here is **not** the cash line — it is the existing 31,440 EGP equity sleeve, which already represents ~86% of the portfolio and exceeds what this risk profile supports. New cash is a marginal issue next to that.\n\n### 6. Scale of loss versus stated capacity\n\nIllustrative declines on the 31,440 EGP equity sleeve:\n\n| Equity drawdown | Loss (EGP) | vs. free cash (5,000 EGP) |\n|---|---|---|\n| 10% | 3,144 | 63% of free cash |\n| 20% | 6,288 | 126% of free cash |\n| 30% | 9,432 | 189% of free cash |\n\nA 20% decline in the equity sleeve alone would exceed the entire free cash balance and, on the stated low financial capacity to withstand losses, would be beyond what this investor could absorb without selling into the loss or disrupting retirement funding.\n\n### 7. What the supplied evidence does and does not add\n\nThe evidence provided is **company financial data** (net profit and EPS for EFID and COMI, FY2025/FY2024). It does not bear on suitability, and I have not used it to assess either holding. One unit note for the record: EFID's table is in **EGP**, while COMI's is in **EGP thousands** — a unit trap that would materially distort any figure if these were relied on. For suitability purposes, the relevant inputs are the investor profile, the holdings, the prices, and the liquidity of the lines — and **no volatility, correlation or trading-liquidity data was supplied**, which limits how precisely exit risk can be sized.\n\n### 8. Suitability guardrails to apply\n\nAny option considered should be judged against these, without pre-selecting one:\n\n1. **Capital preservation over the 3-year horizon** should dominate return-seeking; the retirement goal must not depend on equity appreciation inside the horizon.\n2. **Single-name concentration** at ~61% of invested assets is inconsistent with low loss capacity and should be materially reduced in any suitable structure.\n3. **Market diversification** — the portfolio currently has none; a suitable structure would not rely on one domestic market for the whole retirement objective.\n4. **Liquidity** — a meaningful portion of the 36,440 EGP should remain readily accessible, and the separate emergency fund must stay untouched.\n5. **Cash deployment** — of the 5,000 EGP free cash, only a modest fraction (≈500–1,000 EGP at most) is defensible for market-risk exposure under this profile; the balance fits capital-preservation/liquid treatment.\n6. **Cost and minimum-size practicality** at this portfolio scale should be checked before any structure is adopted, since fees and spreads can consume a meaningful share of a 36,440 EGP account.\n\nIf you can supply trading-volume/liquidity data for EFID and COMI and confirm whether the 5,000 EGP is genuinely separate from the emergency fund, the liquidity and cash-commitment sections can be tightened considerably."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 184.521,
+      "input_tokens": 1650,
+      "output_tokens": 7805,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 88.117,
+      "input_tokens": 1646,
+      "output_tokens": 4444,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 16.288,
+      "input_tokens": 5671,
+      "output_tokens": 1403,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 288.928
+}

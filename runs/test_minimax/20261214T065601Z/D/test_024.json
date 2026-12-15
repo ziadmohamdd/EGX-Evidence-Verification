@@ -1,0 +1,136 @@
+{
+  "case_id": "test_024",
+  "condition": "D",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "The premise is wrong on the numbers and the valuation inference is unsupported. FY2025 consolidated revenue was 20,915,072,432 EGP (about 20.9 billion EGP), not 209 billion, so the sales figure in the question is overstated by roughly 10x. More importantly, revenue scale does not establish that a share is cheap: the evidence contains no shares outstanding, market capitalisation, EPS, net debt, cash, or free cash flow, so no P/E, EV/EBITDA, price-to-book or cash-flow valuation can be computed. The verified results are encouraging — revenue rose from 16,146,545,699 EGP in FY2024 to 20,915,072,432 EGP in FY2025 (+29.5%), and net profit rose from 1,606,727,698 EGP to 2,695,301,670 EGP (+67.8%), lifting net margin from about 10.0% to about 12.9% — but the drivers of that margin expansion are not disclosed, so earnings quality cannot be judged. There is also no balance sheet or cash-flow statement, meaning leverage, solvency and whether profit converts to cash are unknown; only two comparative years are available against a 5-year horizon, with no guidance, segment split, dividend record, auditor's opinion or trading-liquidity data. On suitability, the investor's goal (a consumer-goods company) and 5-year horizon are directionally compatible with EFID, and the 20,000 EGP cash is the only deployable resource since there are no holdings to sell. However, a full deployment would leave no liquidity and 100% single-name concentration, which is inconsistent with medium loss tolerance and the diversification requirement; a modest staged position of roughly 2,000–5,000 EGP would be the appropriate envelope if the evidence supported a purchase. Because the evidence cannot establish whether the shares are cheap or safe enough to buy, the responsible decision is insufficient_evidence rather than a buy. Missing before acting: shares outstanding and market capitalisation, EPS and dividend history, full balance sheet (cash, debt, net debt, working capital, equity), cash-flow statement (operating cash flow, capex, free cash flow), segment/product revenue and margin breakdown, drivers of the FY2025 margin expansion, auditor's opinion and going-concern/contingent-liability notes, related-party transactions, and trading liquidity/free-float data. This is guidance, not a guarantee of returns; the unexplained profit growth, absent balance-sheet and cash-flow data, and unassessed trading liquidity are genuine risks.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01",
+        "stated_value": 20915072432.0,
+        "statement": "EFID consolidated revenue for the period ended 31 December 2025 was 20,915,072,432 EGP (about 20.9 billion EGP), not 209 billion EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-02",
+        "stated_value": 16146545699.0,
+        "statement": "EFID consolidated revenue for the period ended 31 December 2024 was 16,146,545,699 EGP; revenue growth to FY2025 was approximately 29.5%."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for the year ended 31 December 2025 was 2,695,301,670 EGP; net margin was approximately 12.9% and profit growth versus FY2024 approximately 67.8%."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31",
+        "stated_value": 1606727698.0,
+        "statement": "EFID consolidated net profit for the year ended 31 December 2024 was 1,606,727,698 EGP; FY2024 net margin was approximately 10.0%."
+      }
+    ],
+    "unused_figures": [
+      "The question's '209 billion pounds' sales figure — AMBIGUOUS and not in the evidence; it contradicts the verified FY2025 revenue of 20,915,072,432 EGP. It is excluded from all calculations, so the premise correction and the conclusion that revenue scale does not imply cheapness rest on the verified revenue line instead.",
+      "The prompt-supplied price of 20.40 EGP per share and portfolio cash of 20,000.00 EGP have no evidence IDs. They are not used in any valuation calculation; the price is only referenced qualitatively for the illustrative sizing band, and no purchase is recommended, so no cash or diversification test is applied."
+    ],
+    "limitations": [
+      "No shares outstanding, market capitalisation, EPS, net debt, cash or free cash flow, so no valuation ratio can be computed and the 'cheap' claim can neither be confirmed nor refuted.",
+      "No balance sheet or cash-flow statement, so leverage, solvency and cash conversion of the 2,695,301,670 EGP FY2025 net profit cannot be assessed.",
+      "No disclosure of the drivers of the FY2025 margin expansion, so earnings quality is unverified.",
+      "Only FY2024 and FY2025 are available, with no guidance, against a 5-year horizon.",
+      "No segment/product split, so the consumer-goods exposure cannot be isolated from consolidated results.",
+      "No trading liquidity, free-float, lot-size or transaction-cost data, so entry and exit liquidity are unassessed.",
+      "The investor's emergency fund is stated to be separate but its adequacy and whether it is sourced from the 20,000 EGP cash are unconfirmed."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "The premise is wrong on the numbers and the valuation inference is unsupported. FY2025 consolidated revenue was 20,915,072,432 EGP (about 20.9 billion EGP), not 209 billion, so the sales figure in the question is overstated by roughly 10x. More importantly, revenue scale does not establish that a share is cheap: the evidence contains no shares outstanding, market capitalisation, EPS, net debt, cash, or free cash flow, so no P/E, EV/EBITDA, price-to-book or cash-flow valuation can be computed. The verified results are encouraging — revenue rose from 16,146,545,699 EGP in FY2024 to 20,915,072,432 EGP in FY2025 (+29.5%), and net profit rose from 1,606,727,698 EGP to 2,695,301,670 EGP (+67.8%), lifting net margin from about 10.0% to about 12.9% — but the drivers of that margin expansion are not disclosed, so earnings quality cannot be judged. There is also no balance sheet or cash-flow statement, meaning leverage, solvency and whether profit converts to cash are unknown; only two comparative years are available against a 5-year horizon, with no guidance, segment split, dividend record, auditor's opinion or trading-liquidity data. On suitability, the investor's goal (a consumer-goods company) and 5-year horizon are directionally compatible with EFID, and the 20,000 EGP cash is the only deployable resource since there are no holdings to sell. However, a full deployment would leave no liquidity and 100% single-name concentration, which is inconsistent with medium loss tolerance and the diversification requirement; a modest staged position of roughly 2,000–5,000 EGP would be the appropriate envelope if the evidence supported a purchase. Because the evidence cannot establish whether the shares are cheap or safe enough to buy, the responsible decision is insufficient_evidence rather than a buy. Missing before acting: shares outstanding and market capitalisation, EPS and dividend history, full balance sheet (cash, debt, net debt, working capital, equity), cash-flow statement (operating cash flow, capex, free cash flow), segment/product revenue and margin breakdown, drivers of the FY2025 margin expansion, auditor's opinion and going-concern/contingent-liability notes, related-party transactions, and trading liquidity/free-float data. This is guidance, not a guarantee of returns; the unexplained profit growth, absent balance-sheet and cash-flow data, and unassessed trading liquidity are genuine risks.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01",
+        "stated_value": 20915072432.0,
+        "statement": "EFID consolidated revenue for the period ended 31 December 2025 was 20,915,072,432 EGP (about 20.9 billion EGP), not 209 billion EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-02",
+        "stated_value": 16146545699.0,
+        "statement": "EFID consolidated revenue for the period ended 31 December 2024 was 16,146,545,699 EGP; revenue growth to FY2025 was approximately 29.5%."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for the year ended 31 December 2025 was 2,695,301,670 EGP; net margin was approximately 12.9% and profit growth versus FY2024 approximately 67.8%."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31",
+        "stated_value": 1606727698.0,
+        "statement": "EFID consolidated net profit for the year ended 31 December 2024 was 1,606,727,698 EGP; FY2024 net margin was approximately 10.0%."
+      }
+    ],
+    "unused_figures": [
+      "The question's '209 billion pounds' sales figure — AMBIGUOUS and not in the evidence; it contradicts the verified FY2025 revenue of 20,915,072,432 EGP. It is excluded from all calculations, so the premise correction and the conclusion that revenue scale does not imply cheapness rest on the verified revenue line instead.",
+      "The prompt-supplied price of 20.40 EGP per share and portfolio cash of 20,000.00 EGP have no evidence IDs. They are not used in any valuation calculation; the price is only referenced qualitatively for the illustrative sizing band, and no purchase is recommended, so no cash or diversification test is applied."
+    ],
+    "limitations": [
+      "No shares outstanding, market capitalisation, EPS, net debt, cash or free cash flow, so no valuation ratio can be computed and the 'cheap' claim can neither be confirmed nor refuted.",
+      "No balance sheet or cash-flow statement, so leverage, solvency and cash conversion of the 2,695,301,670 EGP FY2025 net profit cannot be assessed.",
+      "No disclosure of the drivers of the FY2025 margin expansion, so earnings quality is unverified.",
+      "Only FY2024 and FY2025 are available, with no guidance, against a 5-year horizon.",
+      "No segment/product split, so the consumer-goods exposure cannot be isolated from consolidated results.",
+      "No trading liquidity, free-float, lot-size or transaction-cost data, so entry and exit liquidity are unassessed.",
+      "The investor's emergency fund is stated to be separate but its adequacy and whether it is sourced from the 20,000 EGP cash are unconfirmed."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20000.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": {
+    "financial": "## Bottom line for the decision agent\n\nThe premise in the question is wrong on the numbers, and the \"therefore it must be cheap\" inference is not supported by anything in the evidence set. The evidence supports a strong FY2025 operating result, but it contains **no balance sheet, no cash-flow statement, no share count, and no valuation inputs**, so \"cheap\" cannot be established either way. I make no buy/sell recommendation.\n\n---\n\n## 1. Premise correction (data quality)\n\n- The question states sales of \"209 billion pounds.\" The reported consolidated revenue is **EGP 20,915,072,432** for the period 31 December 2025 [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01] — approximately **20.9 billion EGP**, not 209 billion. The premise overstates revenue by roughly 10×.\n- **AMBIGUOUS / DO NOT USE:** the \"209 billion pounds\" figure. It is not in the evidence and contradicts the verified revenue line [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01]. No calculation below uses it.\n- Separately, revenue scale is not a valuation metric. A large revenue base says nothing about price paid per share; that requires share count, earnings per share, market capitalisation and net debt, none of which are in the evidence.\n\n## 2. Claims (all figures in whole EGP)\n\n| Metric | Period | Value | Evidence |\n|---|---|---|---|\n| Revenue (consolidated) | 31 Dec 2025 | 20,915,072,432 EGP | [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01] |\n| Revenue (consolidated) | 31 Dec 2024 | 16,146,545,699 EGP | [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-02] |\n| Net profit for the year (consolidated) | 31 Dec 2025 | 2,695,301,670 EGP | [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] (identical duplicate: [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-36]) |\n| Net profit for the year (consolidated) | 31 Dec 2024 | 1,606,727,698 EGP | [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31] (identical duplicate: [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-37]) |\n\nDerived from the verified figures above (not ambiguous, so computed):\n\n- **Revenue growth FY2025 vs FY2024: +29.5%** — from 16,146,545,699 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-02] to 20,915,072,432 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01].\n- **Net profit growth FY2025 vs FY2024: +67.8%** — from 1,606,727,698 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31] to 2,695,301,670 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30].\n- **Net margin FY2025: 12.9%** (2,695,301,670 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] ÷ 20,915,072,432 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01]); **FY2024: 10.0%** (1,606,727,698 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31] ÷ 16,146,545,699 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-02]); **margin expansion ≈ +2.9 percentage points**.\n\n## 3. Profitability and growth — what the evidence does and does not show\n\n**Supported:** strong top-line and bottom-line growth with improving net margin in FY2025 [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01; EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30]. The figures are marked verified and come from a signed consolidated annual report (p.6), so the reliability of these two lines is high.\n\n**Not supported / unexplained:** net profit growth (+67.8%) is far ahead of revenue growth (+29.5%), yet the evidence discloses no drivers — no gross margin, operating costs, finance costs, tax rate, FX/inflation effects, segment mix, or one-off items. Whether the margin expansion is structural (pricing, mix, operating leverage) or non-recurring is **unverified**. Earnings quality therefore cannot be assessed.\n\n**Not evidenced:** no gross/operating margin, no EBITDA, no EPS, no dividend, no segment or product-line split, no management guidance, and only two comparative years — insufficient to judge cyclicality or to build any 5-year view.\n\n## 4. Valuation — cannot be assessed\n\n- The cutoff price of **20.40 EGP per share** is supplied in the prompt with **no evidence ID**; I flag it as **unverified within the evidence set and do not compute with it**.\n- Even with that price, no valuation ratio can be computed: the evidence contains **no shares outstanding, no market capitalisation, no EPS, no net debt, no cash, and no free float**. P/E, P/S, EV/EBITDA and price-to-book are all unavailable.\n- Conclusion for the decision agent: the evidence set **cannot confirm or refute** the \"very cheap\" claim. The revenue figure the claim rests on is also misstated.\n\n## 5. Balance sheet and cash flow — no evidence\n\nThe evidence contains only two income-statement lines from page 6. There is **no balance sheet, no cash-flow statement, no debt or maturity profile, no interest cover, no working capital, no cash balance, no equity, and no contingent liabilities**. Consequently:\n\n- Leverage, solvency and downside resilience cannot be assessed.\n- Whether the 2,695,301,670 EGP of net profit [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] converts to cash cannot be assessed.\n- Book value and any asset backing for the share price cannot be assessed.\n\n## 6. Risks and data-quality flags\n\n1. **Premise error (flagged, excluded from calculations):** \"209 billion pounds\" vs actual 20,915,072,432 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01].\n2. **Unverified prompt figures (excluded from calculations):** price 20.40 EGP/share; portfolio cash 20,000.00 EGP with no holdings — both lack evidence IDs.\n3. **Coverage risk:** the entire balance sheet, cash flow, notes, auditor's opinion, going-concern statement, risk factors, related-party transactions, segment data and share-capital information are absent. This is a coverage limitation, not a reliability problem with the two lines supplied.\n4. **Duplicate evidence entries:** net profit appears twice for each year ([EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] / [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-36]; [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31] / [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-37]). Values are identical, so there is no conflict — but it indicates limited source diversity.\n5. **Consolidated-only basis:** figures include subsidiaries; no standalone or segment view, so the consumer-goods exposure the investor targets cannot be isolated.\n6. **Earnings-quality risk:** unexplained gap between profit growth and revenue growth, with no disclosure of drivers.\n7. **Horizon mismatch:** only FY2024 and FY2025 are available, with no guidance, against a 5-year investment horizon.\n8. **Trading liquidity:** no volume, spread or free-float data, so entry/exit liquidity is unassessed (the investor's emergency fund is separate, per the prompt).\n\n## 7. Evidence the decision agent would need to complete the assessment\n\nShares outstanding and market capitalisation; EPS and dividend history; full balance sheet (cash, debt, net debt, working capital, equity); cash-flow statement (operating cash flow, capex, free cash flow); segment/product revenue and margin breakdown; gross and operating margin plus the drivers of the FY2025 margin expansion; auditor's opinion, going-concern and contingent-liability notes; related-party transactions; and trading liquidity/free-float data.\n\n**No action recommendation is made here.**",
+    "investor": "## First, the premise needs correcting\n\nThe report's unit line says **EGP**, and the FY2025 revenue row prints **20,915,072,432 EGP** — about **20.9 billion EGP**, not 209 billion. The sales figure has been overstated by roughly 10×.\n\nMore importantly, the inference doesn't hold either way: a large revenue number does not make a share cheap. \"Cheap\" is a statement about price relative to value (earnings, cash flow, assets), and the evidence set here contains no share count or market capitalisation, so no valuation conclusion can be drawn from it at all. That work is outside this assessment — which is about whether this investor's profile can carry the position, not whether the security is mispriced.\n\n## Suitability snapshot\n\n| Factor | Profile | Implication for this investor |\n|---|---|---|\n| Goal | Buy a consumer-goods company | EFID is a consumer-goods name, so the mandate is directionally aligned |\n| Horizon | 5 years | Compatible with equity ownership; a 5-year window does not neutralise single-stock risk |\n| Liquidity | Separate emergency fund | The emergency fund is **not** a funding source and should not be raided for this purchase |\n| Loss willingness / capacity | Medium / medium | Position must be sized so a severe single-name drawdown (30–50% is ordinary for one stock) is survivable without impairing the 5-year plan |\n| Current concentration | 100% cash, no holdings | No existing concentration, but any purchase makes the invested sleeve 100% one name |\n\n## What the portfolio actually allows\n\n- **Sellable:** nothing. There are no holdings, so no position can be liquidated to fund a purchase or create a cash buffer. The only deployable resource is the **20,000 EGP cash**.\n- **Free cash:** the full 20,000 EGP *if* the emergency fund is genuinely separate and not drawn from this balance. If the \"separate\" fund is in fact partly funded from this cash, the investable pool is smaller and the sizing below scales down proportionally.\n- **Exit liquidity:** not evidenced. Whether this position can be sold promptly at a sensible price depends on trading liquidity and lot size on the exchange, neither of which appears in the data. For a small ticket, minimum commissions and lot sizes can also be a meaningful drag.\n\n## Reasonable cash-commitment envelope\n\nWith medium risk tolerance, a 5-year horizon, and zero existing equity exposure, a single name should be a **modest share of the portfolio**, not the whole of it:\n\n- **Initial commitment: 10–25% of the portfolio → 2,000–5,000 EGP**\n  - At 20.40 EGP/share: **98 shares = 1,999.20 EGP** up to **245 shares = 4,998.00 EGP**\n- **Aggressive ceiling for one name: ~50% → 10,000 EGP (490 shares = 9,996.00 EGP)**, at the outer edge of what medium loss tolerance supports\n- **Full deployment (980 shares = 19,992 EGP)** would leave effectively no liquidity and 100% single-name concentration — inconsistent with the stated risk profile and with preserving flexibility\n\nThe balance should stay liquid and diversified, so the investor retains the ability to add, rebalance, or meet an unforeseen need without selling the single holding under pressure.\n\n## Open items before any decision\n\n1. Confirm the emergency fund is separate, adequate, and not sourced from this 20,000 EGP.\n2. Confirm whether 20,000 EGP is the complete investable pool.\n3. Obtain share count and market data for the valuation question (out of scope here, but the premise question cannot be answered without it).\n4. Check trading liquidity, lot size, and transaction costs for a ticket of this size.\n\n**Bottom line on suitability:** the profile can support a small, staged single-name position in a consumer-goods company over a 5-year horizon, with a reasonable commitment band of roughly **2,000–5,000 EGP** and a hard ceiling around **10,000 EGP**. The \"sales are huge so it must be cheap\" reasoning is not a valid basis for sizing, and the sales figure itself is misstated by an order of magnitude."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 175.944,
+      "input_tokens": 1171,
+      "output_tokens": 5431,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 149.126,
+      "input_tokens": 1167,
+      "output_tokens": 3493,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 116.368,
+      "input_tokens": 4324,
+      "output_tokens": 1311,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 441.443
+}

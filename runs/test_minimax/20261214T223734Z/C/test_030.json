@@ -1,0 +1,237 @@
+{
+  "case_id": "test_030",
+  "condition": "C",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "EFID",
+    "shares": 1225,
+    "explanation": "Recommendation: buy 1,225 EFID shares at 20.40 EGP (24,990 EGP), and build the remaining three positions as follows: ABUK 328 shares (24,996.88 EGP), TMGH 303 shares (24,997.50 EGP), ETEL 176 shares (24,983.20 EGP). Total deployed: 99,967.58 EGP, leaving 32.42 EGP cash. Each position is about 25% of the 100,000 EGP portfolio, so no single company exceeds the 50% limit and the four-stock goal is met.\n\nP/E ranking (lowest first, using the cutoff prices): ABUK 8.72x (9M EPS 8.74, not annualised and therefore not like-for-like), EFID 9.36x (FY2025 EPS 2.18), TMGH 11.82x (FY2025 EPS 6.98), ETEL 11.90x (FY2025 EPS 11.93). On a like-for-like full-year basis the order is EFID, then TMGH, then ETEL.\n\nNet-profit growth ranking (full year, like-for-like): EFID +67.75% (2,695,301,670 vs 1,606,727,698 EGP), TMGH +42.54% (18,201,981,482 vs 12,769,517,325 EGP, 2024 restated), ETEL -94.28% (578,063,000 vs 10,111,328,000 EGP). ABUK cannot be ranked on net profit because no net-profit figure is in the evidence; on EPS it grew +104.21% (8.74 vs 4.28 EGP for the nine months to 30/09/2026 vs 30/09/2025). EPS growth for the full-year names: ETEL +149.06% (11.93 vs 4.79), EFID +100.00% (2.18 vs 1.09), TMGH +59.36% (6.98 vs 4.38).\n\nWhy EFID is the lead buy: it has the cleanest evidence (clean unit lines), the lowest like-for-like P/E, and the strongest like-for-like net-profit growth. TMGH is second on both metrics with a restated comparative. ABUK is third because its P/E edge rests on nine-month earnings that cannot be annualised from the evidence, and its Q3 2026 EPS cell is ambiguous. ETEL is last because its net profit fell 94.28% while its EPS rose 149.06%, an unreconciled divergence that the evidence does not explain (no share-count or restatement note), so its growth signal and EPS-based P/E are unreliable.\n\nThe equal 25% split is a deliberate compromise rather than a conviction ranking: the evidence supports EFID and TMGH most strongly, but the investor's stated goal is a four-stock portfolio, and the evidence contains no balance-sheet, cash-flow, dividend, share-count or liquidity data with which to justify a larger tilt or to test the medium loss tolerance. The suitability analyst's 80,000-90,000 EGP commitment ceiling is not adopted here because the investor has a separate emergency fund, a 7+ year horizon and no near-term liquidity need in this account; the residual 32.42 EGP is a minimal buffer, so this is close to the upper edge of what medium loss capacity supports. If the investor prefers a larger cushion, reduce each position proportionally.\n\nRisks and uncertainty: this is guidance, not a guarantee of returns. The portfolio is entirely Egyptian equities and largely one sector (telecom/communications for ETEL, EFID and TMGH), so it is not diversified by market or currency; a 40% fall in all four positions would cost about 40,000 EGP. ETEL's data inconsistency could be a reporting artifact or a real earnings deterioration, and the evidence cannot distinguish these. ABUK's P/E advantage may disappear once a full-year figure is available. No balance-sheet, leverage, dividend or trading-liquidity evidence exists for any of the four names, so solvency and exit liquidity are unassessed. Prices will move from the 2026-11-18 cutoff, and brokerage fees on roughly 25,000 EGP tickets may be material.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 578063000.0,
+        "statement": "ETEL net profit for FY2025 was 578,063,000 EGP (printed 578 063 under unit L.E.(000))."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36",
+        "stated_value": 10111328000.0,
+        "statement": "ETEL net profit for FY2024 was 10,111,328,000 EGP (printed 10 111 328 under unit L.E.(000))."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted EPS for FY2025 was 11.93 EGP per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL basic and diluted EPS for FY2024 was 4.79 EGP per share."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for FY2025 was 2,695,301,670 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31",
+        "stated_value": 1606727698.0,
+        "statement": "EFID consolidated net profit for FY2024 was 1,606,727,698 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38",
+        "stated_value": 2.18,
+        "statement": "EFID consolidated basic and diluted EPS for FY2025 was 2.18 EGP per share."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39",
+        "stated_value": 1.09,
+        "statement": "EFID consolidated basic and diluted EPS for FY2024 was 1.09 EGP per share."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "TMGH consolidated net profit for 2025 was 18,201,981,482 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-56",
+        "stated_value": 12769517325.0,
+        "statement": "TMGH consolidated net profit for 2024 (restated) was 12,769,517,325 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-61",
+        "stated_value": 6.98,
+        "statement": "TMGH consolidated EPS for 2025 was 6.98 EGP per share."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-62",
+        "stated_value": 4.38,
+        "statement": "TMGH consolidated EPS for 2024 (restated) was 4.38 EGP per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "ABUK basic EPS for the nine months ended 30/09/2026 was 8.74 EGP per share (row label is per-share in pounds)."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "ABUK basic EPS for the nine months ended 30/09/2025 was 4.28 EGP per share."
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-33 (9M change %104, AMBIGUOUS): not used; ABUK's EPS growth is derived from the two verified EPS values instead, so the ranking of ABUK's EPS growth is unaffected.",
+      "ABUK-ABUK_9M2026_results-p2-34 (Q3 2026 EPS 1.99, AMBIGUOUS): not used; ABUK's P/E uses only the verified 9M EPS, so no P/E conclusion is affected, but no quarterly ABUK trend can be assessed.",
+      "ABUK-ABUK_9M2026_results-p2-36 (Q3 change %66, AMBIGUOUS): not used; no conclusion depends on it.",
+      "ABUK-ABUK_9M2026_results-p2-35 (Q3 2025 EPS 1.23, verified but not used): excluded because the matching Q3 2026 figure is ambiguous, so no like-for-like quarterly comparison is possible."
+    ],
+    "limitations": [
+      "ABUK's P/E of 8.72x uses nine-month EPS and is not annualised, so it is not directly comparable with the full-year P/E figures for EFID, TMGH and ETEL.",
+      "ETEL's FY2025 net profit (578,063,000 EGP) and EPS (11.93 EGP) are mutually inconsistent with the FY2024 figures; the evidence contains no share-count, bonus-issue or restatement note to explain the divergence, so ETEL's growth ranking and EPS-based P/E are unreliable.",
+      "No balance-sheet, cash-flow, dividend, share-count or trading-liquidity evidence is available for any of the four companies, so leverage, solvency, dividend capacity and exit liquidity could not be assessed.",
+      "The four-stock mandate is concentrated in one market (Egypt) and largely one sector (telecom/communications for ETEL, EFID and TMGH); a simultaneous 40% fall in all four positions would cost roughly 40,000 EGP.",
+      "Prices are as of the 2026-11-18 cutoff and will move; brokerage minimum fees on tickets of about 25,000 EGP may be material and were not quantified in the evidence.",
+      "The equal 25% split is a compromise between the investor's four-stock goal and the stronger evidence for EFID and TMGH; it is not a conviction-weighted allocation."
+    ]
+  },
+  "final": {
+    "action": "buy",
+    "ticker": "EFID",
+    "shares": 1225,
+    "explanation": "Recommendation: buy 1,225 EFID shares at 20.40 EGP (24,990 EGP), and build the remaining three positions as follows: ABUK 328 shares (24,996.88 EGP), TMGH 303 shares (24,997.50 EGP), ETEL 176 shares (24,983.20 EGP). Total deployed: 99,967.58 EGP, leaving 32.42 EGP cash. Each position is about 25% of the 100,000 EGP portfolio, so no single company exceeds the 50% limit and the four-stock goal is met.\n\nP/E ranking (lowest first, using the cutoff prices): ABUK 8.72x (9M EPS 8.74, not annualised and therefore not like-for-like), EFID 9.36x (FY2025 EPS 2.18), TMGH 11.82x (FY2025 EPS 6.98), ETEL 11.90x (FY2025 EPS 11.93). On a like-for-like full-year basis the order is EFID, then TMGH, then ETEL.\n\nNet-profit growth ranking (full year, like-for-like): EFID +67.75% (2,695,301,670 vs 1,606,727,698 EGP), TMGH +42.54% (18,201,981,482 vs 12,769,517,325 EGP, 2024 restated), ETEL -94.28% (578,063,000 vs 10,111,328,000 EGP). ABUK cannot be ranked on net profit because no net-profit figure is in the evidence; on EPS it grew +104.21% (8.74 vs 4.28 EGP for the nine months to 30/09/2026 vs 30/09/2025). EPS growth for the full-year names: ETEL +149.06% (11.93 vs 4.79), EFID +100.00% (2.18 vs 1.09), TMGH +59.36% (6.98 vs 4.38).\n\nWhy EFID is the lead buy: it has the cleanest evidence (clean unit lines), the lowest like-for-like P/E, and the strongest like-for-like net-profit growth. TMGH is second on both metrics with a restated comparative. ABUK is third because its P/E edge rests on nine-month earnings that cannot be annualised from the evidence, and its Q3 2026 EPS cell is ambiguous. ETEL is last because its net profit fell 94.28% while its EPS rose 149.06%, an unreconciled divergence that the evidence does not explain (no share-count or restatement note), so its growth signal and EPS-based P/E are unreliable.\n\nThe equal 25% split is a deliberate compromise rather than a conviction ranking: the evidence supports EFID and TMGH most strongly, but the investor's stated goal is a four-stock portfolio, and the evidence contains no balance-sheet, cash-flow, dividend, share-count or liquidity data with which to justify a larger tilt or to test the medium loss tolerance. The suitability analyst's 80,000-90,000 EGP commitment ceiling is not adopted here because the investor has a separate emergency fund, a 7+ year horizon and no near-term liquidity need in this account; the residual 32.42 EGP is a minimal buffer, so this is close to the upper edge of what medium loss capacity supports. If the investor prefers a larger cushion, reduce each position proportionally.\n\nRisks and uncertainty: this is guidance, not a guarantee of returns. The portfolio is entirely Egyptian equities and largely one sector (telecom/communications for ETEL, EFID and TMGH), so it is not diversified by market or currency; a 40% fall in all four positions would cost about 40,000 EGP. ETEL's data inconsistency could be a reporting artifact or a real earnings deterioration, and the evidence cannot distinguish these. ABUK's P/E advantage may disappear once a full-year figure is available. No balance-sheet, leverage, dividend or trading-liquidity evidence exists for any of the four names, so solvency and exit liquidity are unassessed. Prices will move from the 2026-11-18 cutoff, and brokerage fees on roughly 25,000 EGP tickets may be material.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 578063000.0,
+        "statement": "ETEL net profit for FY2025 was 578,063,000 EGP (printed 578 063 under unit L.E.(000))."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36",
+        "stated_value": 10111328000.0,
+        "statement": "ETEL net profit for FY2024 was 10,111,328,000 EGP (printed 10 111 328 under unit L.E.(000))."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted EPS for FY2025 was 11.93 EGP per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL basic and diluted EPS for FY2024 was 4.79 EGP per share."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for FY2025 was 2,695,301,670 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31",
+        "stated_value": 1606727698.0,
+        "statement": "EFID consolidated net profit for FY2024 was 1,606,727,698 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38",
+        "stated_value": 2.18,
+        "statement": "EFID consolidated basic and diluted EPS for FY2025 was 2.18 EGP per share."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39",
+        "stated_value": 1.09,
+        "statement": "EFID consolidated basic and diluted EPS for FY2024 was 1.09 EGP per share."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-55",
+        "stated_value": 18201981482.0,
+        "statement": "TMGH consolidated net profit for 2025 was 18,201,981,482 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-56",
+        "stated_value": 12769517325.0,
+        "statement": "TMGH consolidated net profit for 2024 (restated) was 12,769,517,325 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-61",
+        "stated_value": 6.98,
+        "statement": "TMGH consolidated EPS for 2025 was 6.98 EGP per share."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-62",
+        "stated_value": 4.38,
+        "statement": "TMGH consolidated EPS for 2024 (restated) was 4.38 EGP per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "ABUK basic EPS for the nine months ended 30/09/2026 was 8.74 EGP per share (row label is per-share in pounds)."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "ABUK basic EPS for the nine months ended 30/09/2025 was 4.28 EGP per share."
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-33 (9M change %104, AMBIGUOUS): not used; ABUK's EPS growth is derived from the two verified EPS values instead, so the ranking of ABUK's EPS growth is unaffected.",
+      "ABUK-ABUK_9M2026_results-p2-34 (Q3 2026 EPS 1.99, AMBIGUOUS): not used; ABUK's P/E uses only the verified 9M EPS, so no P/E conclusion is affected, but no quarterly ABUK trend can be assessed.",
+      "ABUK-ABUK_9M2026_results-p2-36 (Q3 change %66, AMBIGUOUS): not used; no conclusion depends on it.",
+      "ABUK-ABUK_9M2026_results-p2-35 (Q3 2025 EPS 1.23, verified but not used): excluded because the matching Q3 2026 figure is ambiguous, so no like-for-like quarterly comparison is possible."
+    ],
+    "limitations": [
+      "ABUK's P/E of 8.72x uses nine-month EPS and is not annualised, so it is not directly comparable with the full-year P/E figures for EFID, TMGH and ETEL.",
+      "ETEL's FY2025 net profit (578,063,000 EGP) and EPS (11.93 EGP) are mutually inconsistent with the FY2024 figures; the evidence contains no share-count, bonus-issue or restatement note to explain the divergence, so ETEL's growth ranking and EPS-based P/E are unreliable.",
+      "No balance-sheet, cash-flow, dividend, share-count or trading-liquidity evidence is available for any of the four companies, so leverage, solvency, dividend capacity and exit liquidity could not be assessed.",
+      "The four-stock mandate is concentrated in one market (Egypt) and largely one sector (telecom/communications for ETEL, EFID and TMGH); a simultaneous 40% fall in all four positions would cost roughly 40,000 EGP.",
+      "Prices are as of the 2026-11-18 cutoff and will move; brokerage minimum fees on tickets of about 25,000 EGP may be material and were not quantified in the evidence.",
+      "The equal 25% split is a compromise between the investor's four-stock goal and the stronger evidence for EFID and TMGH; it is not a conviction-weighted allocation."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 75010.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "EFID",
+        "shares": 1225
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": {
+    "financial": "## Scope and method\n\n- All monetary figures are converted to whole Egyptian pounds (LE/EGP). ETEL's page unit is `L.E.(000)`, so printed `578 063` = EGP 578,063,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] and printed `10 111 328` = EGP 10,111,328,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36].\n- Prices are the user-supplied cutoff prices at 2026-11-18 [user: cutoff price 2026-11-18]: ABUK 76.21, EFID 20.40, ETEL 141.95, TMGH 82.50 EGP.\n- Timing caveat: ETEL, EFID and TMGH earnings are FY2025 (year ended 31/12/2025) [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] [TMGH-TMGH_FY2025_consolidated_en-p7-55], i.e. ~11 months before the price date; ABUK's earnings are the nine months ended 30/09/2026 [ABUK-ABUK_9M2026_results-p2-31].\n\n## 1. Price-to-earnings ranking (lowest = cheapest on this metric)\n\n| Rank | Company | EPS used | Price | P/E | Comparability |\n|---|---|---|---|---|---|\n| 1 | ABUK | 8.74 EGP/share, 9M to 30/09/2026 [ABUK-ABUK_9M2026_results-p2-31] | 76.21 [user: cutoff price 2026-11-18] | **8.72x** (76.21 ÷ 8.74) | 9-month earnings, **not annualised** — not like-for-like |\n| 2 | EFID | 2.18 EGP/share, FY2025 [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38] | 20.40 [user: cutoff price 2026-11-18] | **9.36x** (20.40 ÷ 2.18) | Full year |\n| 3 | TMGH | 6.98 EGP/share, FY2025 [TMGH-TMGH_FY2025_consolidated_en-p7-61] | 82.50 [user: cutoff price 2026-11-18] | **11.82x** (82.50 ÷ 6.98) | Full year |\n| 4 | ETEL | 11.93 EGP/share, FY2025 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] | 141.95 [user: cutoff price 2026-11-18] | **11.90x** (141.95 ÷ 11.93) | Full year |\n\n- Like-for-like (full-year only): **EFID 9.36x → TMGH 11.82x → ETEL 11.90x**.\n- ABUK caveat: the 8.72x uses nine-month EPS [ABUK-ABUK_9M2026_results-p2-31]. A full-year P/E cannot be derived from the evidence without an annualisation assumption. Illustratively only, if 9M EPS were scaled by 4/3 (11.65 EGP), P/E would be ~6.54x — this assumes uniform quarterly earnings and is **not supported by the evidence** (the Q3 2026 EPS cell is ambiguous, see below).\n\n## 2. Profit growth ranking\n\n**Net profit growth (like-for-like, full year):**\n\n| Rank | Company | FY2025 | FY2024 | Growth |\n|---|---|---|---|---|\n| 1 | EFID | EGP 2,695,301,670 [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] | EGP 1,606,727,698 [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31] | **+67.75%** |\n| 2 | TMGH | EGP 18,201,981,482 [TMGH-TMGH_FY2025_consolidated_en-p7-55] | EGP 12,769,517,325 (restated) [TMGH-TMGH_FY2025_consolidated_en-p7-56] | **+42.54%** |\n| 3 | ETEL | EGP 578,063,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] | EGP 10,111,328,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36] | **−94.28%** |\n\n**ABUK has no net-profit evidence**, so it cannot be placed in this ranking. On EPS it is the strongest: 8.74 vs 4.28 EGP/share for the nine months to 30/09/2026 vs 30/09/2025 [ABUK-ABUK_9M2026_results-p2-31] [ABUK-ABUK_9M2026_results-p2-32] = **+104.21% EPS growth** (derived from the two verified EPS values, not from the printed change cell).\n\n**EPS growth ranking (all four):** ETEL +149.06% (11.93 vs 4.79 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56]) → ABUK +104.21% (9M) → EFID +100.00% (2.18 vs 1.09 [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38] [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39]) → TMGH +59.36% (6.98 vs 4.38 [TMGH-TMGH_FY2025_consolidated_en-p7-61] [TMGH-TMGH_FY2025_consolidated_en-p7-62]).\n\n## 3. Data-quality and earnings-quality flags\n\n- **ETEL — material unreconciled divergence (highest-priority flag).** Net profit fell 94.28% [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36] while EPS rose 149.06% [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56]. Implied share counts (derived: net profit ÷ EPS; share counts are not stated in the evidence) are ~48.45m for 2025 (578,063,000 ÷ 11.93) versus ~2,110.92m for 2024 (10,111,328,000 ÷ 4.79) — roughly a 43.6x reduction. The supplied evidence contains no share-count, bonus-issue or restatement note explaining this, so ETEL's growth ranking and its EPS-based P/E are not reliable on the evidence given.\n- **ABUK — ambiguous cells excluded from all calculations:** Q3 2026 EPS 1.99 [ABUK-ABUK_9M2026_results-p2-34] (OCR may have dropped a decimal mark); 9M change %104 [ABUK-ABUK_9M2026_results-p2-33]; Q3 change %66 [ABUK-ABUK_9M2026_results-p2-36]. The +104.21% above is derived only from the two verified EPS values [ABUK-ABUK_9M2026_results-p2-31] [ABUK-ABUK_9M2026_results-p2-32]. Q3 2025 EPS 1.23 [ABUK-ABUK_9M2026_results-p2-35] is verified but not used in any computation.\n- **EFID — per-share growth exceeds profit growth.** EPS +100.00% vs net profit +67.75%; implied share count ~1,236.38m (2,695,301,670 ÷ 2.18) vs ~1,474.06m (1,606,727,698 ÷ 1.09), about −16.1%. Part of the per-share improvement is therefore share-count driven, not purely operational.\n- **TMGH — per-share growth exceeds profit growth.** EPS +59.36% vs net profit +42.54%; implied share count ~2,607.73m (18,201,981,482 ÷ 6.98) vs ~2,915.64m (12,769,517,325 ÷ 4.38), about −10.6%. The 2024 comparative is labelled \"Restated\" [TMGH-TMGH_FY2025_consolidated_en-p7-56], so growth is measured against a restated base.\n- **Unit-line artifacts (values retained as verified):** ETEL's EPS row is labelled \"L.E. / Share\" while the page unit line reads `L.E.(000)` [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55]; ABUK's row is per-share in جنيه while the page unit line reads مليون جنيه [ABUK-ABUK_9M2026_results-p2-31]. Row labels were treated as controlling.\n- **Source-type mismatch:** ABUK's figures come from a 9M results announcement, whereas ETEL, EFID and TMGH come from consolidated financial statements — a comparability caveat for ABUK's ranking position.\n- **No balance-sheet, cash-flow, dividend, share-count or trading-liquidity evidence exists for any of the four names.** Leverage, solvency, dividend capacity, price volatility and lot-size/transaction-cost feasibility for a 100,000 EGP portfolio therefore cannot be assessed from this evidence.\n\n## 4. On the 100,000 EGP split\n\nI do not set portfolio weights or recommend an action — that is the decision agent's call. The decision-relevant inputs from the evidence are:\n\n- **Ranking on the two requested metrics:** P/E — ABUK 8.72x (9M basis, non-comparable) → EFID 9.36x → TMGH 11.82x → ETEL 11.90x; full-year net-profit growth — EFID +67.75% → TMGH +42.54% → ETEL −94.28%, with ABUK unrankable on net profit but +104.21% on 9M EPS.\n- **Ranking reliability:** EFID and TMGH are the only names with internally consistent, like-for-like full-year profit and EPS data. ETEL's growth signal is contradicted by its own EPS data (flag above). ABUK's P/E advantage depends on an annualisation assumption and its Q3 2026 figure is unusable.\n- **Portfolio facts to weigh:** cash 100,000.00 EGP, no holdings, four-stock target, 7+ year horizon, emergency fund held separately, medium willingness/ability to absorb losses [user: investor profile]. With no balance-sheet or volatility evidence, the medium loss tolerance cannot be tested against any specific name's financial risk.\n- **Open items the decision agent may want resolved before weighting:** ETEL's share-count/restatement explanation; ABUK's full-year net profit and Q3 2026 EPS; board-lot sizes and liquidity for all four; and balance-sheet/leverage data for all four.",
+    "investor": "## Scope note\n\nMy role on the team is investor suitability — whether the *investor* and the *portfolio* can support a given plan. Ranking the four names on P/E and profit growth is a valuation/selection step, and choosing the split is an allocation decision; both sit outside my remit, so I won't produce the ranking or the weights. What I can give you is the full suitability picture, the cash that can reasonably be committed, and the data-quality flags that the ranking step will need to clear.\n\n---\n\n## 1. Suitability snapshot\n\n| Factor | Profile | Implication |\n|---|---|---|\n| Horizon | 7+ years | Long enough to hold through drawdowns; no need to time entries or hold cash for near-term goals inside this account |\n| Liquidity | Separate emergency fund | Emergency needs are not served by this account, so liquidity is not the binding constraint |\n| Loss willingness | Medium | A fully invested, single-market equity portfolio is defensible; a 100% commitment is at the upper edge of \"medium\" |\n| Loss capacity | Medium | A ~50% portfolio drawdown (≈50,000 EGP) must be survivable without forced selling |\n| Current concentration | 100% cash, zero holdings | No concentration to unwind, no existing single-name or sector exposure, no tax/realisation events from selling |\n| Goal | Four-stock portfolio | Achievable mechanically; each name would be a ~25,000 EGP position |\n\n## 2. What the portfolio allows\n\n- **What can be sold:** nothing. There are no holdings, so there is no forced seller, no liquidity drag from existing positions, and no capital-gains event triggered by rebalancing.\n- **What cash is free:** the full **100,000 EGP**, *provided* the emergency fund genuinely sits outside this account. If any part of the emergency fund is actually held here, the deployable figure drops accordingly — worth confirming before anything is committed.\n- **Concentration created by the goal itself:** all four candidates are EGX-listed, so the portfolio is undiversified by market and currency. Three of the four (Telecom Egypt, Edita, Talaat Moustafa) sit in the telecom/communications complex, so a four-stock build is also largely a single-sector build. That is a concentration fact about the mandate, not a view on any company.\n- **Ticket size:** at ~25,000 EGP per name, minimum brokerage commissions and transaction fees can be a noticeable share of each ticket. Check your broker's minimum-fee schedule before committing.\n\n## 3. How much cash could reasonably be committed\n\n- **Reasonable range: 80,000–90,000 EGP (80–90%)**, retaining **10,000–20,000 EGP** as an uncommitted buffer for drawdown management, rebalancing, and fees.\n- Rationale: with medium loss capacity and no market diversification, a fully committed 100,000 EGP leaves no cushion if the account needs to absorb a 40–50% drawdown without selling.\n- The upper end (committing the full 100,000 EGP) is only consistent with the profile if a ~50,000 EGP paper loss would not change the investor's behaviour or force a sale.\n- Loss framing for the four-stock build: a 25,000 EGP position down 40% is a 10,000 EGP loss (10% of the account); all four down 40% simultaneously is a 40,000 EGP loss (40% of the account). That is the stress test the \"medium\" rating has to survive.\n\n## 4. Mechanical feasibility (not a recommendation)\n\nWhole-share purchases are feasible in all four names at the cutoff prices, so share granularity is not a constraint on any target weight. Odd-lot trading is generally permitted on EGX.\n\n| Name | Price (EGP) | Shares per 25,000 EGP | Cost | Max shares within 100,000 EGP |\n|---|---|---|---|---|\n| ABUK | 76.21 | 328 | 24,996.88 | 1,312 (99,987.52) |\n| EFID | 20.40 | 1,225 | 24,990.00 | 4,901 (99,980.40) |\n| ETEL | 141.95 | 176 | 24,983.20 | 704 (99,932.80) |\n| TMGH | 82.50 | 303 | 24,997.50 | 1,212 (99,990.00) |\n\nPrices are as of 2026-11-18 and will move; share counts are indicative. The table shows what any chosen weight buys — the choice of weights is the allocation decision, not mine.\n\n## 5. Flags for whoever runs the ranking step\n\nThese are evidence-quality issues that would distort a P/E and growth ranking if taken at face value:\n\n1. **Period mismatch.** ABUK's evidence is the nine months ended 30 September 2026; the other three are FY2025. A trailing P/E comparison across these is not like-for-like, and annualising a nine-month figure is a judgement call that needs to be stated.\n2. **ABUK per-share figures are ambiguous.** The row is labelled per-share in pounds, but the page unit line reads \"مليون جنيه\" (million pounds), and the decimal marks are OCR-uncertain: ٨،٧٤ could be 8.74 or 874; ١،٩٩ could be 1.99 or 199. The growth cell %١٠٤ is likewise ambiguous (104% vs 10.4%). These need verification against the source before any ABUK P/E is used.\n3. **ETEL EPS unit line is wrong.** The row is \"Basic and diluted earning per share (L.E. / Share)\" but carries a unit line of \"L.E.(000)\", which belongs to the net-profit row above it. The per-share values (11.93 and 4.79) are the usable figures; the unit line should not be applied to them.\n4. **TMGH 2024 is labelled \"Restated.\"** Growth measured against a restated base needs to be flagged as such.\n5. **EFID and TMGH unit lines are clean** (EGP and LE respectively), so their net-profit and EPS inputs are the most reliable of the set.\n\n## 6. Bottom line on suitability\n\nThe profile supports this mandate: a 7+ year horizon, a separate emergency fund, and no existing positions all mean the account can be built without liquidity pressure or forced sales. The constraints are loss capacity and the concentration the mandate itself creates (one market, largely one sector). On that basis, **80,000–90,000 EGP is a defensible commitment ceiling with a 10,000–20,000 EGP buffer**, and the ranking and weight split should be set by the valuation/selection process once the ABUK and ETEL unit issues above are resolved."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 211.737,
+      "input_tokens": 3587,
+      "output_tokens": 11170,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 119.189,
+      "input_tokens": 3583,
+      "output_tokens": 5311,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 57.429,
+      "input_tokens": 7915,
+      "output_tokens": 2459,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 388.357
+}

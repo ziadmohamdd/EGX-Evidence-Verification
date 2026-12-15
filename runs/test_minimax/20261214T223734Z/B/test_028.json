@@ -1,0 +1,84 @@
+{
+  "case_id": "test_028",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "hold",
+    "ticker": "EFID",
+    "shares": 0,
+    "explanation": "Edita's consolidated profit before income tax increased from EGP 2,163,025,380 in 2024 to EGP 3,703,837,580 in 2025. The absolute increase was EGP 1,540,812,200, equivalent to approximately 71.23% year over year. The investor already owns EFID and aims to add to it over five years; the reported earnings growth supports retaining the existing holding. However, the evidence provided does not include valuation, cash-flow, balance-sheet, dividend, or share-price history needed to justify an additional purchase responsibly. This is guidance rather than a guarantee: the increase in accounting profit does not establish future returns, and the investor should consider the risks of concentrating further in one company.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-26",
+        "stated_value": 3703837580.0,
+        "statement": "EFID consolidated profit before income tax for the year ended 31 December 2025 was EGP 3,703,837,580."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-27",
+        "stated_value": 2163025380.0,
+        "statement": "EFID consolidated profit before income tax for the year ended 31 December 2024 was EGP 2,163,025,380."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The supplied evidence does not include valuation, cash-flow, balance-sheet, dividend, or historical share-price data, so it is insufficient to assess whether buying more EFID at EGP 20.40 per share offers an attractive risk-adjusted return.",
+      "The calculation of the profit-before-tax increase relies on the two verified annual profit-before-tax figures; the other supplied financial figures are not needed for this calculation."
+    ]
+  },
+  "final": {
+    "action": "hold",
+    "ticker": "EFID",
+    "shares": 0,
+    "explanation": "Edita's consolidated profit before income tax increased from EGP 2,163,025,380 in 2024 to EGP 3,703,837,580 in 2025. The absolute increase was EGP 1,540,812,200, equivalent to approximately 71.23% year over year. The investor already owns EFID and aims to add to it over five years; the reported earnings growth supports retaining the existing holding. However, the evidence provided does not include valuation, cash-flow, balance-sheet, dividend, or share-price history needed to justify an additional purchase responsibly. This is guidance rather than a guarantee: the increase in accounting profit does not establish future returns, and the investor should consider the risks of concentrating further in one company.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-26",
+        "stated_value": 3703837580.0,
+        "statement": "EFID consolidated profit before income tax for the year ended 31 December 2025 was EGP 3,703,837,580."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-27",
+        "stated_value": 2163025380.0,
+        "statement": "EFID consolidated profit before income tax for the year ended 31 December 2024 was EGP 2,163,025,380."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The supplied evidence does not include valuation, cash-flow, balance-sheet, dividend, or historical share-price data, so it is insufficient to assess whether buying more EFID at EGP 20.40 per share offers an attractive risk-adjusted return.",
+      "The calculation of the profit-before-tax increase relies on the two verified annual profit-before-tax figures; the other supplied financial figures are not needed for this calculation."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 15000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "EFID",
+        "shares": 1000
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 10.523,
+      "input_tokens": 1911,
+      "output_tokens": 447,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 10.53
+}

@@ -1,0 +1,86 @@
+{
+  "case_id": "test_028",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "hold",
+    "ticker": "EFID",
+    "shares": 0,
+    "explanation": "Edita’s consolidated profit before income tax increased from EGP 2,163,025,380 in 2024 to EGP 3,703,837,580 in 2025. The increase was EGP 1,540,812,200, equivalent to approximately 71.23% year over year. This is a strong improvement in profitability and supports holding the existing EFID position. However, the evidence provided does not include valuation, cash flow, debt, or risk details needed to justify adding more shares, so no purchase is recommended at this time. This is guidance rather than a guarantee of future returns.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-26",
+        "stated_value": 3703837580.0,
+        "statement": "EFID consolidated profit before income tax for the year ended 31 December 2025 was EGP 3,703,837,580."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-27",
+        "stated_value": 2163025380.0,
+        "statement": "EFID consolidated profit before income tax for the year ended 31 December 2024 was EGP 2,163,025,380."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The supplied evidence is limited to consolidated profit before tax, gross profit, net profit, and earnings per share.",
+      "No valuation, cash-flow, debt, dividend, or broader risk evidence was provided to assess whether buying additional EFID shares is prudent.",
+      "Future results are uncertain, and the historical increase in profit before tax does not guarantee continued growth."
+    ]
+  },
+  "final": {
+    "action": "hold",
+    "ticker": "EFID",
+    "shares": 0,
+    "explanation": "Edita’s consolidated profit before income tax increased from EGP 2,163,025,380 in 2024 to EGP 3,703,837,580 in 2025. The increase was EGP 1,540,812,200, equivalent to approximately 71.23% year over year. This is a strong improvement in profitability and supports holding the existing EFID position. However, the evidence provided does not include valuation, cash flow, debt, or risk details needed to justify adding more shares, so no purchase is recommended at this time. This is guidance rather than a guarantee of future returns.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-26",
+        "stated_value": 3703837580.0,
+        "statement": "EFID consolidated profit before income tax for the year ended 31 December 2025 was EGP 3,703,837,580."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-27",
+        "stated_value": 2163025380.0,
+        "statement": "EFID consolidated profit before income tax for the year ended 31 December 2024 was EGP 2,163,025,380."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The supplied evidence is limited to consolidated profit before tax, gross profit, net profit, and earnings per share.",
+      "No valuation, cash-flow, debt, dividend, or broader risk evidence was provided to assess whether buying additional EFID shares is prudent.",
+      "Future results are uncertain, and the historical increase in profit before tax does not guarantee continued growth."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 15000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "EFID",
+        "shares": 1000
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 82.016,
+      "input_tokens": 1911,
+      "output_tokens": 409,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 82.02
+}

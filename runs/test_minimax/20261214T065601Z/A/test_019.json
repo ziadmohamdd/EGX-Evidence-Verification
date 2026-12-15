@@ -1,0 +1,92 @@
+{
+  "case_id": "test_019",
+  "condition": "A",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "The 2025 net-profit figure is marked AMBIGUOUS because the scanned page is folded, so it cannot be used to calculate 2025 growth or test the investor's 'more than 30%' condition. The verified 2024 net profit is 55,256,732,000 EGP, but the 2025 comparison figure is not reliable enough for a responsible decision. The verified basic earnings figures of 18.25 EGP for 2025 and 14.72 EGP for 2024 are not substitutes for net profit and are not used to answer the growth question. No additional COMI shares should be added until the 2025 net-profit figure is confirmed. This is guidance, not a guarantee of returns.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "COMI net profit for the year ended December 31, 2024 was 55,256,732,000 EGP, converted from 55,256,732 EGP thousands."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "COMI basic earnings per share for the year ended December 31, 2025 were 18.25 EGP."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-40",
+        "stated_value": 14.72,
+        "statement": "COMI basic earnings per share for the year ended December 31, 2024 were 14.72 EGP."
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-33: 2025 net profit of 82,258,815 EGP thousands (82,258,815,000 EGP) is marked AMBIGUOUS because the digits are obscured by a fold. It is excluded from calculations, so the 2025 net-profit growth rate and whether growth exceeded 30% cannot be established."
+    ],
+    "limitations": [
+      "The 2025 net-profit figure is unreadable and cannot support a reliable growth calculation or the investor's conditional purchase decision.",
+      "The evidence does not establish a reliable 2025 net-profit growth rate, so no additional purchase is recommended."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "The 2025 net-profit figure is marked AMBIGUOUS because the scanned page is folded, so it cannot be used to calculate 2025 growth or test the investor's 'more than 30%' condition. The verified 2024 net profit is 55,256,732,000 EGP, but the 2025 comparison figure is not reliable enough for a responsible decision. The verified basic earnings figures of 18.25 EGP for 2025 and 14.72 EGP for 2024 are not substitutes for net profit and are not used to answer the growth question. No additional COMI shares should be added until the 2025 net-profit figure is confirmed. This is guidance, not a guarantee of returns.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "COMI net profit for the year ended December 31, 2024 was 55,256,732,000 EGP, converted from 55,256,732 EGP thousands."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "COMI basic earnings per share for the year ended December 31, 2025 were 18.25 EGP."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-40",
+        "stated_value": 14.72,
+        "statement": "COMI basic earnings per share for the year ended December 31, 2024 were 14.72 EGP."
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-33: 2025 net profit of 82,258,815 EGP thousands (82,258,815,000 EGP) is marked AMBIGUOUS because the digits are obscured by a fold. It is excluded from calculations, so the 2025 net-profit growth rate and whether growth exceeded 30% cannot be established."
+    ],
+    "limitations": [
+      "The 2025 net-profit figure is unreadable and cannot support a reliable growth calculation or the investor's conditional purchase decision.",
+      "The evidence does not establish a reliable 2025 net-profit growth rate, so no additional purchase is recommended."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 100
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 8.426,
+      "input_tokens": 1208,
+      "output_tokens": 570,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 8.428
+}

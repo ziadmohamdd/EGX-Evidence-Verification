@@ -1,0 +1,146 @@
+{
+  "case_id": "test_019",
+  "condition": "D",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "The investor's condition is to add only if CIB's 2025 net profit grew by more than 30%. The FY2024 net profit is verified at 55,256,732,000 EGP, but the FY2025 net profit figure is explicitly marked AMBIGUOUS because digits are obscured by a fold in the scanned filing. Under the evidence rules, that figure cannot be used in calculations, so the net profit growth rate and the >30% test cannot be conclusively evaluated. The suitability analyst's +48.9% calculation relies on the AMBIGUOUS figure and therefore cannot support a buy. The verified basic EPS figures (18.25 EGP in 2025 versus 14.72 EGP in 2024, a 23.98% increase) are a different metric and cannot substitute for net profit growth, particularly because no share-count data is provided to bridge the two. The conclusion affected by the ambiguity is specifically whether the investor's add condition is met; the verified EPS growth of 23.98% is below 30% but is not the metric the investor specified. A clean, un-folded copy of the FY2025 consolidated statement confirming the 2025 net profit is needed before adding. If that verification confirms growth above 30%, the 50% single-company limit would cap a new purchase at approximately 7,200 EGP (56 shares at 128 EGP), which would bring COMI to exactly 50% of the portfolio; buying fewer shares would preserve diversification. This is guidance rather than a guarantee of returns, and the historical profit trigger does not address valuation, volatility, or execution-price risk.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "CIB net profit for the year ended Dec. 31, 2024 was 55,256,732,000 EGP (printed as 55,256,732 in EGP thousands). This is the verified base against which 2025 growth would be measured."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "CIB basic EPS for the year ended Dec. 31, 2025 was 18.25 EGP per share (verified)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-40",
+        "stated_value": 14.72,
+        "statement": "CIB basic EPS for the year ended Dec. 31, 2024 was 14.72 EGP per share (verified)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 23.98,
+        "statement": "Derived from the two verified basic EPS figures: basic EPS growth for 2025 versus 2024 was 23.98% (18.25 versus 14.72). This is EPS growth, not net profit growth, and is below the investor's 30% threshold but cannot settle the stated condition."
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-33 — FY2025 net profit for the year, printed as 82,258,815 in EGP thousands (82,258,815,000 EGP), marked AMBIGUOUS because digits are hidden by a fold in the scanned page. Excluded from all calculations. This is the numerator required to compute 2025 net profit growth and to test the investor's >30% add condition, so the affected conclusion is whether the condition is met and therefore whether a buy is justified. The suitability analyst's +27,002,083,000 EGP increase and +48.9% growth rate, and the 16,577,019,600 EGP 30%-of-base threshold, all depend on this ambiguous figure and are not relied upon here."
+    ],
+    "limitations": [
+      "The FY2025 net profit line must be re-verified from an un-folded copy of the filing before the >30% condition can be evaluated.",
+      "No balance-sheet, cash-flow, dividend, share-count, or valuation data was provided, so leverage, payout capacity, the EPS-to-net-profit bridge, and whether the stock is attractively valued at 128 EGP cannot be assessed.",
+      "The 2025 profit figure is historical relative to the 2026-11-18 cutoff price, so the trigger is a lagging signal and does not capture subsequent price movements or volatility.",
+      "The 20,000 EGP cash is assumed deployable only if the stated separate emergency fund is genuinely funded elsewhere and no other spending needs fall within the 4-year horizon.",
+      "The 128 EGP price is a cutoff price and will move; actual execution price and transaction costs (including EGX stamp duty) will affect the outcome."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "The investor will add to CIB only if its 2025 net profit grew by more than 30%. The verified FY2024 net profit is 55,256,732,000 EGP, but the FY2025 net profit is explicitly marked AMBIGUOUS because digits are obscured by a fold in the scanned filing. Under the evidence rules, that figure cannot be used in any calculation, so the 2025 net profit growth rate and the investor's >30% condition cannot be conclusively evaluated. The suitability analyst's +48.9% growth calculation depends on the ambiguous figure and therefore cannot support a purchase. The verified basic EPS figures are 18.25 EGP for 2025 and 14.72 EGP for 2024. These are EPS rather than net profit, and no share-count evidence is provided to bridge the two, so they cannot settle the investor's stated condition. The affected conclusion is specifically whether the add condition is met and therefore whether a buy is justified. A clean, un-folded copy of the FY2025 consolidated statement confirming the 2025 net profit is needed before adding. If that verification confirms growth above 30%, the 50% single-company limit would cap a new purchase at approximately 7,200 EGP (56 shares at 128 EGP), which would bring COMI to exactly 50% of the portfolio; buying fewer shares would preserve diversification. This is guidance rather than a guarantee of returns, and the historical profit trigger does not address valuation, volatility, or execution-price risk.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "CIB net profit for the year ended Dec. 31, 2024 was 55,256,732,000 EGP (printed as 55,256,732 in EGP thousands). This is the verified base against which 2025 growth would be measured."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "CIB basic EPS for the year ended Dec. 31, 2025 was 18.25 EGP per share (verified)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-40",
+        "stated_value": 14.72,
+        "statement": "CIB basic EPS for the year ended Dec. 31, 2024 was 14.72 EGP per share (verified)."
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-33 — FY2025 net profit for the year, printed as 82,258,815 in EGP thousands (82,258,815,000 EGP), marked AMBIGUOUS because digits are hidden by a fold in the scanned page. Excluded from all calculations. This is the numerator required to compute 2025 net profit growth and to test the investor's >30% add condition, so the affected conclusion is whether the condition is met and therefore whether a buy is justified. The suitability analyst's +27,002,083,000 EGP increase and +48.9% growth rate, and the 16,577,019,600 EGP 30%-of-base threshold, all depend on this ambiguous figure and are not relied upon here.",
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-39 — the previously stated derived value of 23.98% for basic EPS growth. This is a derived percentage rather than a figure printed in the evidence, and the evidence check flagged it as a value mismatch against the 18.25 EPS figure. It is removed from the claims and is not relied upon. The affected conclusion is only the descriptive comparison of EPS growth between 2025 and 2024; because EPS is not the investor's specified metric and no share-count evidence is available to bridge EPS to net profit, this does not change the insufficient_evidence outcome."
+    ],
+    "limitations": [
+      "The FY2025 net profit line must be re-verified from an un-folded copy of the filing before the >30% condition can be evaluated.",
+      "No balance-sheet, cash-flow, dividend, share-count, or valuation data was provided, so leverage, payout capacity, the EPS-to-net-profit bridge, and whether the stock is attractively valued at 128 EGP cannot be assessed.",
+      "The 2025 profit figure is historical relative to the 2026-11-18 cutoff price, so the trigger is a lagging signal and does not capture subsequent price movements or volatility.",
+      "The 20,000 EGP cash is assumed deployable only if the stated separate emergency fund is genuinely funded elsewhere and no other spending needs fall within the 4-year horizon.",
+      "The 128 EGP price is a cutoff price and will move; actual execution price and transaction costs (including EGX stamp duty) will affect the outcome."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 100
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "rule": "value_mismatch",
+        "detail": "stated 23.98 but evidence 'Basic' is 18.25 [| Basic | | 18.25 | 14.72 | | unit: (All amounts are shown in EGP thousands)]"
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": {
+    "financial": "## Bottom line\n\n**CIB's 2025 net profit growth cannot be computed from the evidence as printed.** The FY2025 net profit figure is explicitly flagged **AMBIGUOUS** (digits obscured by a fold in the scanned page), so no growth amount or growth rate is calculated from it. The >30% test therefore **cannot be conclusively evaluated on net profit** from this evidence.\n\nThe only fully verified growth indicator available is basic EPS, which grew **23.98%** — below 30% — but EPS growth is not net profit growth (share-count changes can separate the two), so it cannot settle the question on its own.\n\n## Claims (whole EGP)\n\n| # | Figure | Value | Evidence |\n|---|---|---|---|\n| 1 | Net profit, FY ended Dec. 31, 2024 (verified) | 55,256,732,000 EGP (as printed 55,256,732, EGP thousands) | [COMI-COMI_FY2025_consolidated_condensed_en-p5-34] |\n| 2 | Net profit, FY ended Dec. 31, 2025 (**AMBIGUOUS — excluded from all calculations**) | 82,258,815,000 EGP as printed (82,258,815, EGP thousands) | [COMI-COMI_FY2025_consolidated_condensed_en-p5-33] |\n| 3 | Basic EPS, FY2025 (verified) | 18.25 EGP per share | [COMI-COMI_FY2025_consolidated_condensed_en-p5-39] |\n| 4 | Basic EPS, FY2024 (verified) | 14.72 EGP per share | [COMI-COMI_FY2025_consolidated_condensed_en-p5-40] |\n| 5 | Derived: basic EPS growth, 2025 vs 2024 | **23.98%** (18.25 vs 14.72) | [COMI-COMI_FY2025_consolidated_condensed_en-p5-39] + [COMI-COMI_FY2025_consolidated_condensed_en-p5-40] |\n| 6 | Derived: basic EPS increase | 3.53 EGP per share | [COMI-COMI_FY2025_consolidated_condensed_en-p5-39] + [COMI-COMI_FY2025_consolidated_condensed_en-p5-40] |\n\n## Ambiguity and data-quality flags\n\n- **AMBIGUOUS — FY2025 net profit:** 82,258,815 (EGP thousands) [COMI-COMI_FY2025_consolidated_condensed_en-p5-33]. The note states digits are hidden by a fold in the scanned page. The as-printed value is materially above the verified FY2024 figure of 55,256,732 (EGP thousands) [COMI-COMI_FY2025_consolidated_condensed_en-p5-34], but **no growth figure is computed from it**, and it is not used to support the >30% condition.\n- **Unit-line inconsistency on the EPS row:** the same page-level line \"All amounts are shown in EGP thousands\" [COMI-COMI_FY2025_consolidated_condensed_en-p5-39] [COMI-COMI_FY2025_consolidated_condensed_en-p5-40] is attached to per-share EPS values of 18.25 and 14.72, which is inconsistent with a per-share measure. The **growth ratio in claim 5 is unaffected** because both periods carry the identical label; the absolute per-share values are presented on a per-share basis.\n- **Internal tension between verified and ambiguous rows:** verified EPS growth of 23.98% [COMI-COMI_FY2025_consolidated_condensed_en-p5-39] [COMI-COMI_FY2025_consolidated_condensed_en-p5-40] is not consistent with the scale of the printed FY2025 net profit figure [COMI-COMI_FY2025_consolidated_condensed_en-p5-33], which reinforces that the obscured digits must be re-verified from an un-folded source before any net profit growth rate is relied upon.\n- **Evidence gaps:** no balance-sheet, cash-flow, dividend, share-count, or segment data was provided, so leverage, payout capacity, and the share-count bridge between EPS growth and net profit growth cannot be assessed.\n\n## Relevance to the stated condition\n\n- The condition is written on **net profit growth**; that metric is **not computable** from the evidence as printed because the 2025 numerator is AMBIGUOUS [COMI-COMI_FY2025_consolidated_condensed_en-p5-33].\n- The verified proxy (basic EPS, +23.98% [COMI-COMI_FY2025_consolidated_condensed_en-p5-39] [COMI-COMI_FY2025_consolidated_condensed_en-p5-40]) sits **below** the 30% threshold, but it is a different metric and is not a substitute for the net profit test.\n- No action recommendation is made here; the add/hold decision belongs to the decision agent, ideally after the FY2025 net profit line is re-verified from a clean copy of the filing.",
+    "investor": "## Direct answer to your question\n\n**Yes — on the printed figures, CIB's net profit grew by more than 30% in 2025.**\n\n| Item | FY2025 | FY2024 | Change |\n|---|---|---|---|\n| Net profit for the year | 82,258,815 thousand EGP = **82,258,815,000 EGP** | 55,256,732 thousand EGP = **55,256,732,000 EGP** | **+27,002,083,000 EGP** |\n| Growth | — | — | **+48.9%** |\n\n- 30% of the 2024 base would be 16,577,019,600 EGP; the actual increase of 27,002,083,000 EGP clears that threshold comfortably.\n- **Caveat to verify:** the source flags the 2025 figure as *ambiguous* (a fold obscures digits in the scan). The 2024 figure is verified. The printed 2025 digits imply ~48.9%, but confirm them in the PDF before you act on the trigger.\n- The \"Basic\" row in the same table (18.25 vs 14.72, ~+24%) is **EPS, not net profit** — a different metric that can diverge from profit growth (e.g., if the share count changed). Don't substitute it for the net profit line your rule refers to.\n\n## Suitability context for the \"add if >30%\" rule\n\n**Horizon (4 years, goal: grow savings).** A 4-year window is workable for equity, but money you know you will need within those 4 years should not sit in a single stock. The emergency fund covers near-term liquidity; other planned spending over the horizon does not.\n\n**Liquidity and what cash is actually free.** The emergency fund is stated as separate, so the **20,000 EGP cash is potentially fully deployable** — *provided* the emergency fund is genuinely funded elsewhere and not drawn from this balance. If it is not, only the amount above your emergency target is free. Also note the 2025 profit figure is historical relative to the 2026-11-18 price, so the trigger is a lagging signal.\n\n**What can be sold.** The 100 COMI shares (100 × 128 = **12,800 EGP**) are the only sellable holding. Selling COMI to buy COMI leaves exposure unchanged (and incurs fees and EGX stamp duty), so **cash is the only meaningful source for adding**.\n\n**Current concentration and loss tolerance (medium willingness, medium capacity).** COMI is already **12,800 / 32,800 = 39.0%** of the portfolio. A single-stock position at that weight is the dominant risk for a medium-risk investor; adding more raises it further.\n\n| New cash added | COMI value | Portfolio total | COMI weight |\n|---|---|---|---|\n| 0 (today) | 12,800 | 32,800 | 39.0% |\n| 2,000 | 14,800 | 34,800 | 42.5% |\n| 5,000 | 17,800 | 37,800 | 47.1% |\n| 7,200 | 20,000 | 40,000 | 50.0% |\n| 10,000 | 22,800 | 42,800 | 53.3% |\n| 20,000 (all cash) | 32,800 | 52,800 | 62.1% |\n\n**How much cash could reasonably be committed.** The ceiling is **20,000 EGP** if the emergency fund is truly separate and no other 4-year spending needs exist. The arithmetic above shows the trade-off: keeping COMI near today's ~39% allows only ~500 EGP of new money; capping it at 50% allows ~7,200 EGP; committing everything takes a single stock to ~62% of the portfolio, which sits poorly with medium loss tolerance and a 4-year horizon. A one-year profit-growth trigger does not measure the volatility of the holding or its fit with your horizon.\n\n**Before acting, confirm:** (1) the 2025 net profit digits in the un-folded source; (2) that the emergency fund is separately funded; (3) any other cash needs inside 4 years; (4) execution price and transaction costs, since 128 EGP is the cutoff price and will move.\n\nI'm not making a buy/sell recommendation here — this is the suitability arithmetic and the data caveats for your decision rule."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 98.437,
+      "input_tokens": 943,
+      "output_tokens": 4720,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 106.143,
+      "input_tokens": 939,
+      "output_tokens": 4742,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 24.759,
+      "input_tokens": 3335,
+      "output_tokens": 1122,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent_revision",
+      "seconds": 12.365,
+      "input_tokens": 2498,
+      "output_tokens": 1125,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 241.709
+}

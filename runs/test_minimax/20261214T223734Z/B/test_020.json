@@ -1,0 +1,137 @@
+{
+  "case_id": "test_020",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "hold",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "Yes. Telecom Egypt's consolidated total equity increased from EGP 45,937,991,000 at 31/12/2024 (reclassified) to EGP 63,687,826,000 at 31/12/2025, a rise of EGP 17,749,835,000, or approximately 38.6%. This conclusion is supported by the verified 2024 equity figure and the verified 2025 total-assets figure, which shows the same 2025 equity amount in the balance-sheet row; the separately marked 2025 equity figure is ambiguous because a stamp obscures that column, so it is not used directly in the calculation. The increase is consistent with the reported rise in net profit from EGP 10,111,328,000 in 2024 to EGP 22,578,063,000 in 2025, although the evidence does not provide a full equity roll-forward or explain every component of the change. For the investor's existing ETEL position, the evidence supports holding rather than adding: the company delivered higher equity and profit, but there is no valuation, dividend, cash-flow, or forward-outlook information to justify a purchase at the current price. Holding also preserves diversification, with ETEL currently representing about 81% of the portfolio's EGP 52,585 total value, so any additional purchase would be constrained by the 50% single-company limit. This is guidance rather than a guarantee; equity growth does not by itself establish future share-price performance, and the investor should monitor the quality and sustainability of earnings and the concentration risk.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-46",
+        "stated_value": 45937991000.0,
+        "statement": "Total equity at 31/12/2024, reclassified, was EGP 45,937,991,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-31",
+        "stated_value": 225882527000.0,
+        "statement": "Total assets at 31/12/2025 were EGP 225,882,527,000; the same balance-sheet row prints 2025 total equity as EGP 63,687,826,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "Net profit for 2025 was EGP 22,578,063,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36",
+        "stated_value": 10111328000.0,
+        "statement": "Net profit for 2024 was EGP 10,111,328,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45",
+        "stated_value": 63687826000.0,
+        "statement": "The separately reported 2025 total-equity figure is EGP 63,687,826,000, but it is marked ambiguous because a stamp covers the 2025 column."
+      }
+    ],
+    "unused_figures": [
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45: the directly reported 2025 total-equity figure of EGP 63,687,826,000 is not used in the growth calculation because it is marked AMBIGUOUS. The conclusion that equity grew is instead supported by the verified 2024 equity figure and the verified 2025 balance-sheet row, which prints the same 2025 equity amount."
+    ],
+    "limitations": [
+      "The evidence does not include share count, earnings per share, dividends, cash flow, debt, or valuation, so it cannot establish whether the equity increase will translate into future share-price returns.",
+      "The evidence does not provide a complete equity roll-forward explaining all changes during 2025.",
+      "The investor's ETEL position is concentrated at approximately 81% of portfolio value, and the 50% single-company limit prevents adding to it without reducing the position."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "The evidence does not reliably establish whether Telecom Egypt's equity grew in 2025. The verified consolidated total-equity figure is available only for 31/12/2024, at EGP 45,937,991,000. The directly reported 31/12/2025 total-equity figure is marked AMBIGUOUS because a stamp obscures the relevant column, so it cannot be used to calculate the change or the growth rate. Although the verified 2025 total-assets row prints the same EGP 63,687,826,000 equity amount, that row is verified for total assets rather than for the equity figure; using it as a substitute would improperly rely on an ambiguous figure. Consequently, the conclusion that equity grew is unsupported by the admissible evidence. The verified increase in net profit—from EGP 10,111,328,000 in 2024 to EGP 22,578,063,000 in 2025—is consistent with improved profitability but does not by itself prove that equity increased, because the evidence provides no complete equity roll-forward. For the investor's existing ETEL position, the evidence is insufficient to justify either adding or reducing shares: there is no reliable 2025 equity comparison, valuation, dividend, cash-flow, debt, or forward-outlook information. The portfolio is also concentrated, with ETEL worth EGP 42,585 against total portfolio value of EGP 52,585, or approximately 81%, so buying more would be constrained by the 50% single-company limit. This is guidance rather than a guarantee; the missing verified 2025 equity figure and supporting financial information should be obtained before making a transaction.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-46",
+        "stated_value": 45937991000.0,
+        "statement": "Verified consolidated total equity at 31/12/2024, reclassified, was EGP 45,937,991,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-31",
+        "stated_value": 225882527000.0,
+        "statement": "Verified consolidated total assets at 31/12/2025 were EGP 225,882,527,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-32",
+        "stated_value": 197952788000.0,
+        "statement": "Verified consolidated total assets at 31/12/2024, reclassified, were EGP 197,952,788,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "Verified net profit for 2025 was EGP 22,578,063,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36",
+        "stated_value": 10111328000.0,
+        "statement": "Verified net profit for 2024 was EGP 10,111,328,000."
+      }
+    ],
+    "unused_figures": [
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45: the directly reported 2025 total-equity figure of EGP 63,687,826,000 is not used because it is marked AMBIGUOUS. This prevents a reliable calculation of the 2025 equity change or growth rate and is why the answer to whether equity grew cannot be confirmed. The same amount is not used indirectly through the verified total-assets row."
+    ],
+    "limitations": [
+      "There is no admissible verified 2025 total-equity figure, so the direction and size of the equity change cannot be established.",
+      "The evidence does not include a complete equity roll-forward, share count, earnings per share, dividends, cash flow, debt, valuation, or forward outlook.",
+      "The investor's ETEL position is concentrated at approximately 81% of portfolio value, and the 50% single-company limit prevents adding to it without reducing the position."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 10000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "ETEL",
+        "shares": 300
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45",
+        "rule": "ambiguous_used",
+        "detail": "'Total Equity (consolidated)' is ambiguous (unreadable: a stamp covers the 2025 column) and must not be used"
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": [
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45"
+    ]
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 31.181,
+      "input_tokens": 1679,
+      "output_tokens": 945,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 18.239,
+      "input_tokens": 2768,
+      "output_tokens": 949,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 49.426
+}

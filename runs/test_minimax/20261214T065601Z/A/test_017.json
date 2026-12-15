@@ -1,0 +1,105 @@
+{
+  "case_id": "test_017",
+  "condition": "A",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "EFID",
+    "shares": 1470,
+    "explanation": "Edita (EFID) earned more in 2025 than CIB (COMI). Edita's consolidated net profit was EGP 2,695,301,670, versus CIB's EGP 82,258,815, a difference of EGP 2,613,042,855. Both figures are verified and cover the year ended December 31, 2025. Based on the investor's goal of choosing the more profitable company and the available evidence, the recommendation is to buy 1,470 EFID shares at EGP 20.40 each, costing EGP 29,988. This leaves EGP 12 in cash, and EFID would represent about 49.96% of the resulting EGP 60,000 portfolio value, within the 50% single-company limit. This is a five-year investment with medium willingness and ability to withstand losses; profitability is not the same as future share returns, and the evidence does not include valuation, cash-flow, balance-sheet, dividend, or risk analysis, so the recommendation carries material uncertainty.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815.0,
+        "statement": "COMI net profit for the year ended December 31, 2025 was EGP 82,258,815."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for the year ended December 31, 2025 was EGP 2,695,301,670."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 128.0,
+        "statement": "COMI price per share at the cutoff was EGP 128.00."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 20.4,
+        "statement": "EFID price per share at the cutoff was EGP 20.40."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The evidence covers only net profit; it does not provide valuation, cash flow, balance-sheet strength, dividends, or a full risk assessment needed to estimate five-year returns.",
+      "Past net profit does not guarantee future profitability or share-price performance.",
+      "The investor's emergency fund is separate, but the size of the emergency fund and other financial obligations are not provided."
+    ]
+  },
+  "final": {
+    "action": "buy",
+    "ticker": "EFID",
+    "shares": 1470,
+    "explanation": "Edita (EFID) earned more in 2025 than CIB (COMI). Edita's consolidated net profit was EGP 2,695,301,670, versus CIB's EGP 82,258,815, a difference of EGP 2,613,042,855. Both figures are verified and cover the year ended December 31, 2025. Based on the investor's goal of choosing the more profitable company and the available evidence, the recommendation is to buy 1,470 EFID shares at EGP 20.40 each, costing EGP 29,988. This leaves EGP 12 in cash, and EFID would represent about 49.96% of the resulting EGP 60,000 portfolio value, within the 50% single-company limit. This is a five-year investment with medium willingness and ability to withstand losses; profitability is not the same as future share returns, and the evidence does not include valuation, cash-flow, balance-sheet, dividend, or risk analysis, so the recommendation carries material uncertainty.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815.0,
+        "statement": "COMI net profit for the year ended December 31, 2025 was EGP 82,258,815."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for the year ended December 31, 2025 was EGP 2,695,301,670."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 128.0,
+        "statement": "COMI price per share at the cutoff was EGP 128.00."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 20.4,
+        "statement": "EFID price per share at the cutoff was EGP 20.40."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The evidence covers only net profit; it does not provide valuation, cash flow, balance-sheet strength, dividends, or a full risk assessment needed to estimate five-year returns.",
+      "Past net profit does not guarantee future profitability or share-price performance.",
+      "The investor's emergency fund is separate, but the size of the emergency fund and other financial obligations are not provided."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [
+    {
+      "rule": "concentration",
+      "detail": "after the buy EFID is 100.0% of the portfolio, above the 50% limit"
+    }
+  ],
+  "proposed_portfolio": {
+    "cash": 12.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "EFID",
+        "shares": 1470
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 12.306,
+      "input_tokens": 1457,
+      "output_tokens": 632,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 12.309
+}

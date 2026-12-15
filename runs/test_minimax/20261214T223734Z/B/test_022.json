@@ -1,0 +1,106 @@
+{
+  "case_id": "test_022",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "Telecom Egypt's trailing price-to-earnings ratio at the given price is approximately 11.9x: EGP 141.95 per share divided by FY2025 basic and diluted earnings per share of EGP 11.93. This is a historical earnings multiple, not a forward P/E, and it does not by itself establish that the shares are fairly priced. The evidence does not include cash flow, balance-sheet strength, dividends, sector comparisons, or forward earnings, so a responsible investment recommendation for the five-year horizon is not possible. The investor should keep the EGP 25,000 in cash until fuller evidence is available. This is guidance rather than a guarantee of returns; earnings and the resulting valuation multiple can change, and the shares may remain volatile.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "Telecom Egypt's basic and diluted earnings per share for the year ended 31/12/2025 were EGP 11.93 per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063.0,
+        "statement": "Telecom Egypt's net profit for the year ended 31/12/2025 was EGP 22,578,063."
+      }
+    ],
+    "unused_figures": [
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56: FY2024 earnings per share of EGP 4.79 is not used because the P/E calculation uses the latest full-year EPS, FY2025.",
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-49 and ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50: duplicate FY2025 and FY2024 net-profit evidence is not used because the calculation relies on EPS.",
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36: duplicate FY2024 net-profit evidence is not used because the calculation relies on EPS."
+    ],
+    "limitations": [
+      "The supplied price is EGP 141.95 per share at the information cutoff.",
+      "The calculated trailing P/E is approximately 11.9x, based on FY2025 EPS of EGP 11.93.",
+      "No forward earnings, cash-flow, balance-sheet, dividend, or peer-valuation evidence was supplied to assess whether the stock is fairly priced for a five-year investment horizon.",
+      "The EPS evidence carries a printed unit line of L.E.(000), although the row itself explicitly labels the figure as L.E. per share. The per-share interpretation is used because the row heading specifies earnings per share; this unit-label inconsistency should be checked against the source report."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "Telecom Egypt's trailing price-to-earnings ratio at the supplied price is approximately 11.9x: EGP 141.95 per share divided by FY2025 basic and diluted earnings per share of EGP 11.93. This is a historical earnings multiple, not a forward P/E, and it does not by itself establish that the shares are fairly priced. The corrected FY2025 net profit is EGP 22,578,063,000, but it is not needed for the P/E calculation because earnings per share is used directly. The evidence does not include cash flow, balance-sheet strength, dividends, sector comparisons, or forward earnings, so a responsible buy or hold recommendation for the five-year horizon is not possible. The investor should keep the EGP 25,000 in cash until fuller evidence is available. This is guidance rather than a guarantee of returns; earnings and the resulting valuation multiple can change, and the shares may remain volatile.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "Telecom Egypt's basic and diluted earnings per share for the year ended 31/12/2025 were EGP 11.93 per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "Telecom Egypt's net profit for the year ended 31/12/2025 was EGP 22,578,063,000."
+      }
+    ],
+    "unused_figures": [
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56: FY2024 earnings per share of EGP 4.79 is not used because the P/E calculation uses the latest full-year EPS, FY2025.",
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-49 and ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50: duplicate FY2025 and FY2024 net-profit evidence is not used because the calculation relies directly on EPS.",
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36: duplicate FY2024 net-profit evidence is not used because the calculation relies directly on EPS."
+    ],
+    "limitations": [
+      "The supplied price is EGP 141.95 per share at the information cutoff.",
+      "The calculated trailing P/E is approximately 11.9x, based on FY2025 EPS of EGP 11.93.",
+      "No forward earnings, cash-flow, balance-sheet, dividend, or peer-valuation evidence was supplied to assess whether the stock is fairly priced for a five-year investment horizon.",
+      "The EPS evidence carries a printed unit line of L.E.(000), although the row itself explicitly labels the figure as L.E. per share. The per-share interpretation is used because the row heading specifies earnings per share; this unit-label inconsistency should be checked against the source report."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 25000.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "rule": "value_mismatch",
+        "detail": "stated 2.25781e+07 but evidence 'Net profit for the year' is 2.25781e+10 [Net profit for the year 22 578 063 10 111 328 | unit: L.E.(000)] (looks like a scale error by 1000)"
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 13.49,
+      "input_tokens": 1417,
+      "output_tokens": 655,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 11.395,
+      "input_tokens": 2243,
+      "output_tokens": 699,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 24.888
+}

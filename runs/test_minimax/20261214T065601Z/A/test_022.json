@@ -1,0 +1,79 @@
+{
+  "case_id": "test_022",
+  "condition": "A",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "Telecom Egypt's trailing price-to-earnings ratio at the cutoff price of EGP 141.95 is approximately 11.9x, calculated as EGP 141.95 divided by FY2025 basic earnings per share of EGP 11.93. This is a historical earnings-based multiple, not a forward P/E, and it does not by itself establish that the shares are fairly priced. The evidence does not include cash flow, balance-sheet strength, dividend policy, sector comparisons, or forward earnings, so a responsible buy/hold/sell decision for a five-year investment cannot be made from these data alone. The investor currently has no holdings and EGP 25,000 in cash; keeping the cash pending stronger evidence is appropriate. This is guidance rather than a guarantee of returns, and earnings and valuation multiples can change materially.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted earnings per share for FY2025 were EGP 11.93 per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063.0,
+        "statement": "ETEL net profit for FY2025 was EGP 22,578,063."
+      }
+    ],
+    "unused_figures": [
+      "ETEL FY2024 net profit of EGP 10,111,328 (evidence IDs ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50 and ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36): not needed for the cutoff-price trailing P/E calculation.",
+      "ETEL FY2024 basic and diluted earnings per share of EGP 4.79 (evidence ID ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56): not used because the calculation uses the latest reported FY2025 earnings."
+    ],
+    "limitations": [
+      "The supplied EPS row carries a unit line of L.E.(000), although the row itself labels the measure as EGP per share. The calculation treats EGP 11.93 as the per-share amount because the row explicitly states 'L.E. / Share'; if that interpretation is wrong, the P/E cannot be reliably calculated.",
+      "No forward earnings, cash-flow data, balance-sheet data, dividend information, or peer valuation evidence was supplied."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "Telecom Egypt's trailing price-to-earnings ratio at the cutoff price of EGP 141.95 is approximately 11.9x, calculated as EGP 141.95 divided by FY2025 basic earnings per share of EGP 11.93. This is a historical earnings-based multiple, not a forward P/E, and it does not by itself establish that the shares are fairly priced. The evidence does not include cash flow, balance-sheet strength, dividend policy, sector comparisons, or forward earnings, so a responsible buy/hold/sell decision for a five-year investment cannot be made from these data alone. The investor currently has no holdings and EGP 25,000 in cash; keeping the cash pending stronger evidence is appropriate. This is guidance rather than a guarantee of returns, and earnings and valuation multiples can change materially.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted earnings per share for FY2025 were EGP 11.93 per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063.0,
+        "statement": "ETEL net profit for FY2025 was EGP 22,578,063."
+      }
+    ],
+    "unused_figures": [
+      "ETEL FY2024 net profit of EGP 10,111,328 (evidence IDs ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50 and ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36): not needed for the cutoff-price trailing P/E calculation.",
+      "ETEL FY2024 basic and diluted earnings per share of EGP 4.79 (evidence ID ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56): not used because the calculation uses the latest reported FY2025 earnings."
+    ],
+    "limitations": [
+      "The supplied EPS row carries a unit line of L.E.(000), although the row itself labels the measure as EGP per share. The calculation treats EGP 11.93 as the per-share amount because the row explicitly states 'L.E. / Share'; if that interpretation is wrong, the P/E cannot be reliably calculated.",
+      "No forward earnings, cash-flow data, balance-sheet data, dividend information, or peer valuation evidence was supplied."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 25000.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": null,
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 33.115,
+      "input_tokens": 1417,
+      "output_tokens": 583,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 33.117
+}

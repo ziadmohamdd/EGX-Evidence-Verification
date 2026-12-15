@@ -1,0 +1,159 @@
+{
+  "case_id": "test_005",
+  "condition": "C",
+  "status": "ok",
+  "proposed": {
+    "action": "sell",
+    "ticker": "ABUK",
+    "shares": 100,
+    "explanation": "The verified evidence supports holding ABUK as a purposeful currency hedge: 9M 2026 basic EPS was 8.74 EGP/share versus 4.28 EGP/share in 9M 2025, a derived increase of about 104.2% [ABUK-ABUK_9M2026_results-p2-31] [ABUK-ABUK_9M2026_results-p2-32]. However, the portfolio is already concentrated: 400 ABUK shares at 76.21 EGP are worth 30,484 EGP, which is 60.4% of the 50,484 EGP total portfolio value (cash 20,000 EGP plus holdings). That exceeds the 50% single-company limit and is inconsistent with the investor's medium loss tolerance and medium ability to withstand losses. Selling 100 shares raises about 7,621 EGP and leaves 300 ABUK shares worth 22,863 EGP, or 53.4% of the resulting 42,863 EGP portfolio. This is a partial trim rather than an exit: it preserves most of the hedge while reducing concentration and rebuilding a cash buffer. The trim is only a partial remedy because the remaining position is still above the 50% limit; further trimming or adding a genuinely diversified holding would be needed to bring ABUK below 50%, but the evidence pack contains no information on any other company, so no diversifying purchase can be justified here. The 9M EPS figure is not annualised, and the pack contains no balance sheet, cash-flow statement, multi-year history, export/FX revenue mix, or trading-volume data, so the durability of the earnings growth, the currency-hedge characteristics, and exit liquidity are all unverified. This is guidance, not a guarantee of returns; the principal risks are that the earnings surge proves temporary or cyclical, the hedge rationale weakens, and the stock's price falls sharply before the concentration can be reduced further.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "ABUK basic EPS for the nine months ended 30 September 2026 was 8.74 EGP per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "ABUK basic EPS for the nine months ended 30 September 2025 was 4.28 EGP per share."
+      },
+      {
+        "evidence_id": "USER-price",
+        "stated_value": 76.21,
+        "statement": "ABUK price per share at the cutoff was 76.21 EGP."
+      },
+      {
+        "evidence_id": "USER-portfolio",
+        "stated_value": 400.0,
+        "statement": "The investor holds 400 ABUK shares, worth 30,484 EGP at 76.21 EGP per share."
+      },
+      {
+        "evidence_id": "USER-portfolio",
+        "stated_value": 20000.0,
+        "statement": "Cash available in the account is 20,000 EGP, giving a total portfolio value of 50,484 EGP and an ABUK weight of 60.4%."
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-25 (net profit, 9M 2026: 12,970 on an unresolved million/billion unit line) - not used; absolute earnings scale, margins and EPS-to-profit reconciliation cannot be assessed.",
+      "ABUK-ABUK_9M2026_results-p2-26 (net profit, 9M 2025: 6,396 on an unresolved million/billion unit line) - not used; no net-profit growth rate or margin computed.",
+      "ABUK-ABUK_9M2026_results-p2-28 (net profit, Q3 2026: 2,958 on an unresolved million/billion unit line) - not used; quarterly profitability and earnings concentration cannot be assessed.",
+      "ABUK-ABUK_9M2026_results-p2-29 (net profit, Q3 2025: 1,828 on an unresolved million/billion unit line) - not used; quarterly year-on-year comparison unavailable.",
+      "ABUK-ABUK_9M2026_results-p2-27 (net profit change, 9M: '%103') - not used; net-profit growth not asserted.",
+      "ABUK-ABUK_9M2026_results-p2-30 (net profit change, Q3: '%6062') - not used; quarterly net-profit growth not asserted.",
+      "ABUK-ABUK_9M2026_results-p2-33 (EPS change, 9M: '%104') - not used; the reported growth percentage is not relied on, only the derived comparison of the two verified EPS values.",
+      "ABUK-ABUK_9M2026_results-p2-34 (EPS, Q3 2026: '1.99' with lost decimal mark) - not used; Q3 2026 momentum and the distribution of 9M earnings across quarters cannot be assessed.",
+      "ABUK-ABUK_9M2026_results-p2-36 (EPS change, Q3: '%662') - not used; quarterly EPS growth not asserted.",
+      "ABUK-ABUK_9M2026_results-p2-35 (EPS, Q3 2025: 1.23 EGP/share) - not used in any calculation; with Q3 2026 EPS ambiguous, no quarterly comparison or annualisation is possible."
+    ],
+    "limitations": [
+      "The evidence pack contains no balance sheet, cash-flow statement, revenue, margin, dividend, share-count, multi-year earnings history, or forward guidance for ABUK.",
+      "No export share, FX revenue/expense mix, or hedging-policy data is provided, so the currency-hedge attribute of ABUK is assumed from the investor's stated goal rather than evidenced.",
+      "No trading-volume, free-float, bid-offer, transaction-cost, tax, or settlement data is provided, so the cost and executability of the partial sale cannot be quantified.",
+      "The 9M 2026 EPS figure is not annualised and the pack does not establish whether the earnings increase is recurring, cyclical, or concentrated in a single quarter.",
+      "The investor's emergency fund is stated to be separate, but its size and adequacy are not evidenced; the 20,000 EGP account cash is treated as free cash on that basis.",
+      "No information is provided on any other listed company, so the remaining 53.4% ABUK weight cannot be reduced below the 50% limit through diversification within this evidence pack."
+    ]
+  },
+  "final": {
+    "action": "sell",
+    "ticker": "ABUK",
+    "shares": 100,
+    "explanation": "The verified evidence supports holding ABUK as a purposeful currency hedge: 9M 2026 basic EPS was 8.74 EGP/share versus 4.28 EGP/share in 9M 2025, a derived increase of about 104.2% [ABUK-ABUK_9M2026_results-p2-31] [ABUK-ABUK_9M2026_results-p2-32]. However, the portfolio is already concentrated: 400 ABUK shares at 76.21 EGP are worth 30,484 EGP, which is 60.4% of the 50,484 EGP total portfolio value (cash 20,000 EGP plus holdings). That exceeds the 50% single-company limit and is inconsistent with the investor's medium loss tolerance and medium ability to withstand losses. Selling 100 shares raises about 7,621 EGP and leaves 300 ABUK shares worth 22,863 EGP, or 53.4% of the resulting 42,863 EGP portfolio. This is a partial trim rather than an exit: it preserves most of the hedge while reducing concentration and rebuilding a cash buffer. The trim is only a partial remedy because the remaining position is still above the 50% limit; further trimming or adding a genuinely diversified holding would be needed to bring ABUK below 50%, but the evidence pack contains no information on any other company, so no diversifying purchase can be justified here. The 9M EPS figure is not annualised, and the pack contains no balance sheet, cash-flow statement, multi-year history, export/FX revenue mix, or trading-volume data, so the durability of the earnings growth, the currency-hedge characteristics, and exit liquidity are all unverified. This is guidance, not a guarantee of returns; the principal risks are that the earnings surge proves temporary or cyclical, the hedge rationale weakens, and the stock's price falls sharply before the concentration can be reduced further.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "ABUK basic EPS for the nine months ended 30 September 2026 was 8.74 EGP per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "ABUK basic EPS for the nine months ended 30 September 2025 was 4.28 EGP per share."
+      },
+      {
+        "evidence_id": "USER-price",
+        "stated_value": 76.21,
+        "statement": "ABUK price per share at the cutoff was 76.21 EGP."
+      },
+      {
+        "evidence_id": "USER-portfolio",
+        "stated_value": 400.0,
+        "statement": "The investor holds 400 ABUK shares, worth 30,484 EGP at 76.21 EGP per share."
+      },
+      {
+        "evidence_id": "USER-portfolio",
+        "stated_value": 20000.0,
+        "statement": "Cash available in the account is 20,000 EGP, giving a total portfolio value of 50,484 EGP and an ABUK weight of 60.4%."
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-25 (net profit, 9M 2026: 12,970 on an unresolved million/billion unit line) - not used; absolute earnings scale, margins and EPS-to-profit reconciliation cannot be assessed.",
+      "ABUK-ABUK_9M2026_results-p2-26 (net profit, 9M 2025: 6,396 on an unresolved million/billion unit line) - not used; no net-profit growth rate or margin computed.",
+      "ABUK-ABUK_9M2026_results-p2-28 (net profit, Q3 2026: 2,958 on an unresolved million/billion unit line) - not used; quarterly profitability and earnings concentration cannot be assessed.",
+      "ABUK-ABUK_9M2026_results-p2-29 (net profit, Q3 2025: 1,828 on an unresolved million/billion unit line) - not used; quarterly year-on-year comparison unavailable.",
+      "ABUK-ABUK_9M2026_results-p2-27 (net profit change, 9M: '%103') - not used; net-profit growth not asserted.",
+      "ABUK-ABUK_9M2026_results-p2-30 (net profit change, Q3: '%6062') - not used; quarterly net-profit growth not asserted.",
+      "ABUK-ABUK_9M2026_results-p2-33 (EPS change, 9M: '%104') - not used; the reported growth percentage is not relied on, only the derived comparison of the two verified EPS values.",
+      "ABUK-ABUK_9M2026_results-p2-34 (EPS, Q3 2026: '1.99' with lost decimal mark) - not used; Q3 2026 momentum and the distribution of 9M earnings across quarters cannot be assessed.",
+      "ABUK-ABUK_9M2026_results-p2-36 (EPS change, Q3: '%662') - not used; quarterly EPS growth not asserted.",
+      "ABUK-ABUK_9M2026_results-p2-35 (EPS, Q3 2025: 1.23 EGP/share) - not used in any calculation; with Q3 2026 EPS ambiguous, no quarterly comparison or annualisation is possible."
+    ],
+    "limitations": [
+      "The evidence pack contains no balance sheet, cash-flow statement, revenue, margin, dividend, share-count, multi-year earnings history, or forward guidance for ABUK.",
+      "No export share, FX revenue/expense mix, or hedging-policy data is provided, so the currency-hedge attribute of ABUK is assumed from the investor's stated goal rather than evidenced.",
+      "No trading-volume, free-float, bid-offer, transaction-cost, tax, or settlement data is provided, so the cost and executability of the partial sale cannot be quantified.",
+      "The 9M 2026 EPS figure is not annualised and the pack does not establish whether the earnings increase is recurring, cyclical, or concentrated in a single quarter.",
+      "The investor's emergency fund is stated to be separate, but its size and adequacy are not evidenced; the 20,000 EGP account cash is treated as free cash on that basis.",
+      "No information is provided on any other listed company, so the remaining 53.4% ABUK weight cannot be reduced below the 50% limit through diversification within this evidence pack."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 27621.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "ABUK",
+        "shares": 300
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": {
+    "financial": "## Scope\n\nEvidence-only analysis of ABUK for the stated 5‑year horizon and currency-hedge objective. **No action recommendation is made here** — that is the decision agent's call. Every figure below is tagged with its evidence ID; figures marked AMBIGUOUS are flagged and excluded from all calculations.\n\n---\n\n## 1. Claims (verified evidence only)\n\n| # | Metric | Value | Evidence |\n|---|---|---|---|\n| C1 | Basic EPS, 9M ended 30 Sep 2026 | **8.74 EGP/share** | [ABUK-ABUK_9M2026_results-p2-31] |\n| C2 | Basic EPS, 9M ended 30 Sep 2025 | **4.28 EGP/share** | [ABUK-ABUK_9M2026_results-p2-32] |\n| C3 | Basic EPS, Q3 ended 30 Sep 2025 | **1.23 EGP/share** | [ABUK-ABUK_9M2026_results-p2-35] |\n| C4 | Derived: 9M EPS growth, 2026 vs 2025 | **+104.2%** (8.74 vs 4.28) | [ABUK-ABUK_9M2026_results-p2-31] + [ABUK-ABUK_9M2026_results-p2-32] |\n| C5 | Derived: 9M2026 EPS attributable to the 400-share holding | **3,496 EGP** (8.74 × 400) | [ABUK-ABUK_9M2026_results-p2-31] + [USER-portfolio] |\n| C6 | Derived: price ÷ 9M2026 EPS at 76.21 EGP | **8.72x** (not annualised) | [ABUK-ABUK_9M2026_results-p2-31] + [USER-price] |\n\n**Unit handling note:** the EPS row is labelled \"نصيب السهم الأساسي في الأرباح (جنيه)\" (per-share, in pounds), so the page-level unit line \"مليون جنيه\" does **not** scale it; EPS is read in whole pounds per share. The same unit line is the source of the unresolved conflict on the net-profit row (section 2).\n\n---\n\n## 2. AMBIGUOUS figures — flagged, not used in any calculation\n\n| Figure | As printed | Why ambiguous | Evidence |\n|---|---|---|---|\n| Net profit, 9M 2026 | 12,970 on a \"مليون جنيه\" (million EGP) unit line | Page carries both \"مليار\" (billion) and \"مليون\" (million) unit lines; scale unresolved | [ABUK-ABUK_9M2026_results-p2-25] |\n| Net profit, 9M 2025 | 6,396 on a \"مليون جنيه\" unit line | Same unit conflict | [ABUK-ABUK_9M2026_results-p2-26] |\n| Net profit, Q3 2026 | 2,958 on a \"مليون جنيه\" unit line | Same unit conflict | [ABUK-ABUK_9M2026_results-p2-28] |\n| Net profit, Q3 2025 | 1,828 on a \"مليون جنيه\" unit line | Same unit conflict | [ABUK-ABUK_9M2026_results-p2-29] |\n| Net profit change, 9M | \"%١٠٣\" | Not a single number: 103% vs 10.3% | [ABUK-ABUK_9M2026_results-p2-27] |\n| Net profit change, Q3 | \"%٦٠٦٢\" | Not a single number: 60.62% vs 6062% | [ABUK-ABUK_9M2026_results-p2-30] |\n| EPS change, 9M | \"%١٠٤\" | Not a single number: 104% vs 10.4% | [ABUK-ABUK_9M2026_results-p2-33] |\n| EPS, Q3 2026 | \"1.99\" | OCR lost the decimal mark: 1.99 vs 19.9 | [ABUK-ABUK_9M2026_results-p2-34] |\n| EPS change, Q3 | \"%٦٦٢\" | Not a single number: 66.2% vs 662% | [ABUK-ABUK_9M2026_results-p2-36] |\n\n**Consequence:** no whole-pound net-profit figure is asserted, and no net-profit growth rate, margin, or EPS-to-profit reconciliation is computed. The absolute scale of ABUK's earnings is unresolved in this pack.\n\n**Directional corroboration (not a substitute for the flagged figures):** the derived +104.2% from the two verified EPS values [ABUK-ABUK_9M2026_results-p2-31] + [ABUK-ABUK_9M2026_results-p2-32] is consistent with reading \"%١٠٤\" as 104% rather than 10.4% [ABUK-ABUK_9M2026_results-p2-33]. The Q3 2026 EPS reading is not resolvable this way: \"1.99\" and \"19.9\" [ABUK-ABUK_9M2026_results-p2-34] are not reconcilable with the verified 9M EPS of 8.74 [ABUK-ABUK_9M2026_results-p2-31] without an assumption about earlier-quarter results, so the Q3 comparison is left open.\n\n---\n\n## 3. Profitability\n\n- **Strong, verified earnings growth:** 9M2026 basic EPS of 8.74 EGP/share [ABUK-ABUK_9M2026_results-p2-31] versus 4.28 EGP/share [ABUK-ABUK_9M2026_results-p2-32], a derived +104.2% [C4].\n- **Earnings yield on the position:** 3,496 EGP of 9M2026 EPS attributable to 400 shares [C5], against a market value of 30,484 EGP (user inputs) — a 9M earnings yield of roughly 11.5%, equivalent to the 8.72x price/9M-EPS multiple [C6]. This is a nine-month figure, not a run rate.\n- **Not assessable from this pack:** revenue, gross/operating margin, net margin, ROE, ROA, cost structure, share count, and dividend capacity. The only profitability line that could be scaled to pounds (net profit) is flagged [ABUK-ABUK_9M2026_results-p2-25] through [ABUK-ABUK_9M2026_results-p2-30].\n- **Earnings quality unverified:** no cash-flow statement, working-capital movement, or non-cash item disclosure is provided, so the cash conversion of the reported EPS growth cannot be tested.\n\n## 4. Growth\n\n- Growth is confirmed only at the EPS level for the nine months to 30 Sep 2026 [C1, C2, C4].\n- **Q3 momentum is unmeasurable:** the Q3 2026 EPS is flagged [ABUK-ABUK_9M2026_results-p2-34] and the Q3 change column is flagged [ABUK-ABUK_9M2026_results-p2-36]; the only verified quarterly datapoint is Q3 2025 EPS of 1.23 EGP/share [ABUK-ABUK_9M2026_results-p2-35].\n- **No multi-year history, no guidance, no drivers:** the pack contains no FY2023–FY2025 series, no volume/price/mix decomposition, no segment or product split, and no forward statements. For a 5-year horizon, the evidence supports one strong nine-month period and nothing about its persistence.\n- **Seasonality unknown:** the verified 9M EPS of 8.74 [ABUK-ABUK_9M2026_results-p2-31] against a verified Q3 2025 EPS of 1.23 [ABUK-ABUK_9M2026_results-p2-35] shows the nine-month figure is not a single-quarter proxy; without quarterly history, annualising 8.74 would be an unsupported assumption.\n\n## 5. Balance sheet\n\n**No balance-sheet evidence exists in this pack.** There is no data on cash, debt, net debt, working capital, equity, capex, or off-balance-sheet obligations. Consequently:\n\n- Leverage and solvency cannot be assessed.\n- The ability of the business to fund maintenance capex, or to sustain distributions, over a 5-year hold cannot be assessed.\n- The resilience of the earnings growth to a commodity/input-cost or FX shock cannot be assessed from the balance sheet.\n- The only balance-sheet-like item available is the investor's own cash of 20,000 EGP [USER-portfolio], which the profile states is a separate emergency fund.\n\n## 6. Risks\n\n1. **Data-quality / unit risk (material):** 9 of 12 evidence items are flagged AMBIGUOUS. The net-profit scale is unresolved [ABUK-ABUK_9M2026_results-p2-25]–[p2-30], and OCR decimal loss affects the Q3 EPS and all three change columns [ABUK-ABUK_9M2026_results-p2-33], [ABUK-ABUK_9M2026_results-p2-34], [ABUK-ABUK_9M2026_results-p2-36]. Any downstream model that treats these as clean inputs will inherit the error.\n2. **Single-period evidence risk:** the entire verified case rests on one nine-month comparison [ABUK-ABUK_9M2026_results-p2-31], [ABUK-ABUK_9M2026_results-p2-32]. No confirmation from cash flow, balance sheet, or a second year.\n3. **Concentration risk:** ABUK is 30,484 EGP of a 50,484 EGP portfolio — **60.4%** — with cash at 39.6% [USER-portfolio] + [USER-price]. One issuer carries the majority of the portfolio, against a stated medium loss tolerance and medium financial ability to withstand losses.\n4. **Currency/hedge-thesis risk (unverified):** the stated objective is to hold a fertilizer exporter as a currency hedge, but the pack contains **no** export share, FX revenue/expense mix, USD/EUR exposure, or hedging-policy data. The hedge attribute is asserted in the profile, not evidenced here.\n5. **Liquidity/exit risk:** the position is small in notional (30,484 EGP) but the pack contains no trading-volume, free-float, or bid-offer data for ABUK, so exit capacity in a stressed market is unknown.\n6. **Earnings-concentration risk:** with no quarterly series, it cannot be shown whether the 9M EPS of 8.74 [ABUK-ABUK_9M2026_results-p2-31] is broadly distributed across 2026 quarters or concentrated in one, which bears directly on durability.\n7. **Input-cost/commodity risk:** unquantifiable from this pack — no cost line, no fertiliser price series, no import/export policy data.\n\n## 7. Portfolio context (user-provided inputs, outside the evidence pack)\n\n| Item | Value | Source |\n|---|---|---|\n| ABUK shares held | 400 | [USER-portfolio] |\n| Price per share at 2026-11-18 | 76.21 EGP | [USER-price] |\n| ABUK market value | 30,484 EGP | [USER-portfolio] + [USER-price] |\n| Cash | 20,000 EGP | [USER-portfolio] |\n| Total portfolio | 50,484 EGP | [USER-portfolio] + [USER-price] |\n| ABUK weight | 60.4% | [USER-portfolio] + [USER-price] |\n| Cash weight | 39.6% | [USER-portfolio] + [USER-price] |\n\n---\n\n## 8. Evidence summary for the decision agent\n\n- **Supported:** a doubling of nine-month EPS in 2026 (8.74 vs 4.28 EGP/share) [ABUK-ABUK_9M2026_results-p2-31], [ABUK-ABUK_9M2026_results-p2-32]; a 9M earnings yield of ~11.5% on the holding [C5]; a 60.4% single-issuer concentration [USER-portfolio] + [USER-price].\n- **Not supported by this pack:** absolute profit scale, margins, returns, leverage, cash generation, multi-year trend, quarterly momentum, and the currency-hedge characteristics that motivate the holding.\n- **Highest-value next evidence:** the audited FY2025 and FY2024 income statements and balance sheets, the cash-flow statement, the Q3 2026 EPS as printed (to settle the decimal), the net-profit unit as printed on p.2, export/FX revenue mix, and trading-volume data for ABUK.\n\nNo action is recommended in this analysis.",
+    "investor": "## Suitability assessment (as of 18 Nov 2026)\n\n**Note on scope:** I assess fit with this investor's profile and portfolio only. The supplied evidence is ABUK's 9M‑2026 results (EPS, net profit) — company financials, which are outside my remit here and do not drive the conclusions below. Several of those rows are also flagged AMBIGUOUS (OCR decimal loss, and a page unit line mixing \"مليار\"/\"مليون\"), so they should not be used to justify sizing in any case. I also do not recommend a specific action.\n\n---\n\n### 1. Portfolio position at cutoff\n\n| Item | Calculation | Value (EGP) | Weight |\n|---|---|---|---|\n| Cash | given | 20,000 | 39.6% |\n| ABUK | 400 × 76.21 | 30,484 | 60.4% |\n| **Total** | | **50,484** | 100% |\n\n### 2. Fit with the stated profile\n\n- **Goal (fertilizer exporter as currency hedge):** ABUK is the holding that serves this purpose, so the position is purposeful rather than incidental. The hedge is, however, a *single-issuer* hedge: it carries currency/exporter exposure **plus** issuer-specific risk, which is a different risk profile from a diversified currency hedge.\n- **Horizon (5 years):** Adequate for holding through volatility and for the hedge to work; it does not justify indefinite holding of an oversized single-stock weight.\n- **Liquidity:** The emergency fund is held separately, so the 20,000 EGP cash in this account is not the emergency reserve — on the stated facts it is **free cash**. The 400 ABUK shares are a marketable holding, so up to **30,484 EGP** is realizable if needed (before any settlement, transaction costs or taxes, which are not in the evidence).\n- **Loss willingness and capacity (both medium):** This is the binding constraint. At a 60.4% single-stock weight, a 30% fall in ABUK costs ~9,145 EGP (~18% of the portfolio); a 50% fall costs ~15,242 EGP (~30% of the portfolio). That is a drawdown profile consistent with a *high* risk budget, not a medium one, unless the investor accepts it explicitly as the price of the hedge.\n\n### 3. Concentration\n\nThe portfolio is effectively a two-line portfolio: one operating company and cash. The 60.4% weight in a single equity is the main suitability issue for a medium-risk investor. The hedge rationale justifies *holding* ABUK; it does not by itself justify the *size* of the weight relative to the rest of the portfolio.\n\n### 4. How much cash could reasonably be committed\n\n- **Absolute free-cash ceiling:** 20,000 EGP (100% of cash), assuming the emergency fund is genuinely separate and adequate.\n- **Reasonable commitment range for new positions: 5,000–10,000 EGP** (25–50% of free cash). This leaves 10,000–15,000 EGP liquid within the account for flexibility over the 5-year horizon and keeps the portfolio from becoming fully deployed in one risk.\n- **Deploying the full 20,000 into ABUK would leave the portfolio ~100% in one stock** — inconsistent with medium loss tolerance and with the concentration concern above.\n- **Additional funding beyond 20,000 EGP is only available by selling ABUK** (up to 30,484 EGP). That is the trade-off to weigh: it reduces concentration but also reduces the hedge that is the stated objective. I am not recommending either route.\n- **No borrowed or leveraged money** is consistent with medium loss capacity.\n\n### 5. Conditions and checks before any commitment\n\n1. **Confirm the 20,000 EGP is not the emergency fund.** If it is, free cash is effectively 0 and any commitment must come from selling ABUK.\n2. **Confirm the intended hedge weight** for ABUK — the profile states the goal but not the target size, and the current 60.4% is the key open variable.\n3. **Confirm the emergency fund's size and location** relative to the 5-year horizon and any known spending.\n4. **Check transaction costs, taxes and settlement** on any ABUK sale; these are not in the evidence and reduce the net cash raised.\n5. **Check trading liquidity/settlement for ABUK** if a partial sale is contemplated; the evidence contains no volume or settlement data.\n\n### 6. Bottom line on suitability\n\nThe portfolio is *directionally* consistent with the stated goal — a 5-year horizon, a separate emergency fund, and a purposeful hedge holding. The mismatch is one of **concentration and cash deployment**: a medium-risk investor with 60% in a single equity has less loss capacity than the position implies, and the free cash is large enough that committing all of it would remove the portfolio's only liquidity buffer. A commitment in the **5,000–10,000 EGP** range, with the hedge weight explicitly set and the emergency fund confirmed separate, is what this profile supports; anything beyond that depends on trimming ABUK and trading away part of the hedge."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 193.192,
+      "input_tokens": 3215,
+      "output_tokens": 9150,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 67.765,
+      "input_tokens": 3211,
+      "output_tokens": 3220,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 27.004,
+      "input_tokens": 7467,
+      "output_tokens": 1499,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 287.98
+}

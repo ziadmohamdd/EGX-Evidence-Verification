@@ -1,0 +1,127 @@
+{
+  "case_id": "test_019",
+  "condition": "C",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "The >30% net-profit-growth condition cannot be responsibly confirmed from the authoritative evidence. FY2024 net profit is verified at EGP 55,256,732,000, so FY2025 net profit would need to exceed EGP 71,833,751,600 for growth to exceed 30%. However, the FY2025 net-profit figure is explicitly marked AMBIGUOUS because digits are hidden by a fold in the scan, so it cannot be used in the calculation. The suitability analyst's approximately 48.87% growth result relies on that ambiguous figure and is therefore unsupported by the evidence list. Basic EPS increased from 14.72 to 18.25, approximately 24.0%, but EPS growth is not net-profit growth and cannot settle the threshold because the weighted-average share count may have changed. The missing item is a verified FY2025 net-profit figure from an un-folded copy of page 5. No additional purchase is justified until that is confirmed; this is guidance rather than a guarantee, and the supplied evidence also lacks balance-sheet, cash-flow, and risk information needed for a fuller investment assessment.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "Verified FY2024 net profit was EGP 55,256,732,000."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 71833751600.0,
+        "statement": "FY2025 net profit must exceed EGP 71,833,751,600 for growth to exceed 30%, calculated as EGP 55,256,732,000 multiplied by 1.30."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "Verified FY2025 basic EPS was EGP 18.25 per share."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-40",
+        "stated_value": 14.72,
+        "statement": "Verified FY2024 basic EPS was EGP 14.72 per share."
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-33 — FY2025 net profit printed as 82,258,815 EGP thousands (EGP 82,258,815,000), marked AMBIGUOUS because digits are obscured by a fold. It is excluded from all calculations, so the net-profit growth rate and the >30% threshold test remain unresolved; the suitability analyst's approximately 48.87% growth conclusion is not supported by the authoritative evidence."
+    ],
+    "limitations": [
+      "The FY2025 net-profit figure is unreadable and cannot establish whether growth exceeded 30%.",
+      "Basic EPS growth of approximately 24.0% is not a substitute for net-profit growth because the weighted-average share count may have changed.",
+      "No balance-sheet, cash-flow, or risk evidence was supplied, limiting assessment of financial strength and earnings quality.",
+      "Historical profit growth does not guarantee future returns."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "The >30% net-profit-growth condition cannot be responsibly confirmed from the authoritative evidence. FY2024 net profit is verified at EGP 55,256,732,000, so FY2025 net profit would need to exceed EGP 71,833,751,600 for growth to exceed 30%. However, the FY2025 net-profit figure is explicitly marked AMBIGUOUS because digits are hidden by a fold in the scan, so it cannot be used in the calculation. The suitability analyst's approximately 48.87% growth result relies on that ambiguous figure and is therefore unsupported by the evidence list. Basic EPS increased from 14.72 to 18.25, approximately 24.0%, but EPS growth is not net-profit growth and cannot settle the threshold because the weighted-average share count may have changed. The missing item is a verified FY2025 net-profit figure from an un-folded copy of page 5. No additional purchase is justified until that is confirmed; this is guidance rather than a guarantee, and the supplied evidence also lacks balance-sheet, cash-flow, and risk information needed for a fuller investment assessment.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "Verified FY2024 net profit was EGP 55,256,732,000."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 71833751600.0,
+        "statement": "FY2025 net profit must exceed EGP 71,833,751,600 for growth to exceed 30%, calculated as EGP 55,256,732,000 multiplied by 1.30."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "Verified FY2025 basic EPS was EGP 18.25 per share."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-40",
+        "stated_value": 14.72,
+        "statement": "Verified FY2024 basic EPS was EGP 14.72 per share."
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-33 — FY2025 net profit printed as 82,258,815 EGP thousands (EGP 82,258,815,000), marked AMBIGUOUS because digits are obscured by a fold. It is excluded from all calculations, so the net-profit growth rate and the >30% threshold test remain unresolved; the suitability analyst's approximately 48.87% growth conclusion is not supported by the authoritative evidence."
+    ],
+    "limitations": [
+      "The FY2025 net-profit figure is unreadable and cannot establish whether growth exceeded 30%.",
+      "Basic EPS growth of approximately 24.0% is not a substitute for net-profit growth because the weighted-average share count may have changed.",
+      "No balance-sheet, cash-flow, or risk evidence was supplied, limiting assessment of financial strength and earnings quality.",
+      "Historical profit growth does not guarantee future returns."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 100
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": {
+    "financial": "## Bottom line\n\n**The 2025 net profit growth rate cannot be computed from the supplied evidence, so the \">30%\" condition cannot be confirmed.** The 2025 net profit row is explicitly flagged AMBIGUOUS, and I have excluded it from all calculations.\n\n## What the evidence shows\n\n| Item | Value | Status |\n|---|---|---|\n| Net profit, FY2024 | EGP 55,256,732,000 (printed 55,256,732 in EGP thousands) [COMI-COMI_FY2025_consolidated_condensed_en-p5-34] | Verified |\n| Net profit, FY2025 | Printed 82,258,815 EGP thousands [COMI-COMI_FY2025_consolidated_condensed_en-p5-33] | **AMBIGUOUS — digits hidden by a fold in the scan; not used in any calculation** |\n\nBecause the FY2025 numerator is unreadable, no growth percentage is presented here.\n\n## The threshold that must be tested\n\nUsing only the verified FY2024 base of EGP 55,256,732,000 [COMI-COMI_FY2025_consolidated_condensed_en-p5-34], growth of more than 30% requires FY2025 net profit **above EGP 71,833,751,600** (55,256,732,000 × 1.30) [COMI-COMI_FY2025_consolidated_condensed_en-p5-34]. The FY2025 figure must be confirmed from an un-folded copy of page 5 before this condition can be evaluated.\n\n## Secondary indicator — not a substitute for net profit\n\n- Basic EPS: **18.25** for FY2025 [COMI-COMI_FY2025_consolidated_condensed_en-p5-39] versus **14.72** for FY2024 [COMI-COMI_FY2025_consolidated_condensed_en-p5-40] → an increase of **~24.0%** (18.25 ÷ 14.72 − 1; the ratio is unaffected by the page's unit line).\n- This is **below 30%**, but EPS growth is not net profit growth. The FY2024 implied weighted-average share count is approximately **3.754 billion shares** (EGP 55,256,732,000 ÷ 14.72) [COMI-COMI_FY2025_consolidated_condensed_en-p5-34] [COMI-COMI_FY2025_consolidated_condensed_en-p5-40]; any change in share count would make EPS growth diverge from net profit growth. EPS therefore cannot settle the question in either direction.\n\n## Data-quality flags\n\n1. **Unreadable FY2025 net profit** [COMI-COMI_FY2025_consolidated_condensed_en-p5-33] — the single figure the question depends on is not machine-verifiable.\n2. **Unit-line inconsistency:** the page states \"All amounts are shown in EGP thousands,\" yet the EPS row is a per-share amount [COMI-COMI_FY2025_consolidated_condensed_en-p5-39] [COMI-COMI_FY2025_consolidated_condensed_en-p5-40]. The EPS growth ratio is unit-invariant, but the absolute EPS values should be read as EGP per share.\n3. **Internal inconsistency in verification status:** the FY2025 EPS is marked verified while the FY2025 net profit row directly above it is not [COMI-COMI_FY2025_consolidated_condensed_en-p5-33] [COMI-COMI_FY2025_consolidated_condensed_en-p5-39].\n4. **Evidence scope:** only two income-statement lines were supplied. There is no balance-sheet, cash-flow, or risk evidence here, so leverage, liquidity, and earnings-quality assessment are not possible from this set.\n\n## What would resolve the question\n\nConfirm FY2025 net profit from an un-folded source; then growth = (FY2025 net profit − EGP 55,256,732,000) ÷ EGP 55,256,732,000 [COMI-COMI_FY2025_consolidated_condensed_en-p5-34], and compare with the EGP 71,833,751,600 threshold above.",
+    "investor": "## Net profit growth (CIB / COMI)\n\nSource figures are printed in **EGP thousands**, so they are converted to whole pounds below.\n\n| Item | 2025 | 2024 |\n|---|---:|---:|\n| Net profit for the year | 82,258,815,000 EGP | 55,256,732,000 EGP |\n| Increase | **27,002,083,000 EGP** | — |\n| Growth rate | **≈ 48.87%** | — |\n\nCalculation: (82,258,815,000 − 55,256,732,000) ÷ 55,256,732,000 = 48.87%.\n\n**Yes — the condition is met.** Growth of roughly **48.9%** is well above your 30% threshold (by about 18.9 percentage points).\n\n## Suitability context for your portfolio\n\n- **Horizon:** 4 years is long enough to hold through ordinary equity drawdowns, which fits a growth objective.\n- **Liquidity:** Your emergency fund is separate, so the **20,000 EGP cash balance is not earmarked for near-term needs** and is technically deployable.\n- **Current concentration:** COMI is 100 shares × 128 EGP = **12,800 EGP**, i.e. **~39%** of the 32,800 EGP portfolio; cash is ~61%.\n- **Key tension:** Committing the full 20,000 EGP cash into COMI would convert the portfolio to **100% in a single bank share**, moving concentration from ~39% to total. That sits awkwardly against *medium* willingness and *medium* capacity to absorb losses, even with a separate emergency fund and a 4-year horizon. The cash is available; the suitability question is how much single-name exposure is consistent with your stated risk profile.\n- **Caveat on the evidence:** The source marks the **2025 figure as ambiguous** (digits partly obscured by a fold in the scanned page); the 2024 figure is verified. The 48.87% result above uses the printed 2025 value of 82,258,815 (thousands) and should be confirmed against the original PDF before you rely on it.\n- **Framing:** This is a historical accounting outcome, not a forward return, and it does not by itself indicate what the share price will do over your 4-year horizon. No action is being recommended here — the threshold test is simply satisfied."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 96.772,
+      "input_tokens": 943,
+      "output_tokens": 4231,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 48.613,
+      "input_tokens": 939,
+      "output_tokens": 2815,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 12.239,
+      "input_tokens": 2668,
+      "output_tokens": 751,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 157.627
+}

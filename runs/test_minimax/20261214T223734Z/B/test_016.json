@@ -1,0 +1,185 @@
+{
+  "case_id": "test_016",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "ABUK",
+    "shares": 262,
+    "explanation": "On the verified earnings figures, Abu Qir is cheaper on earnings. Its price-to-earnings ratio is 76.21 / 8.74 = 8.72x, versus Telecom Egypt's 141.95 / 11.93 = 11.90x. Thus, Abu Qir trades at a lower P/E despite its higher share price. The comparison uses Abu Qir's verified nine-month EPS for the period ended 30 September 2026 and Telecom Egypt's verified full-year 2025 EPS; these are not perfectly aligned reporting periods, so the ranking should be treated with some uncertainty. The ambiguous Abu Qir figures are excluded, so no conclusion depends on them. With no existing holdings and 40,000 EGP available, buying 262 ABUK shares costs 19,967.02 EGP and leaves 20,032.98 EGP in cash. Abu Qir would represent about 33.3% of the resulting 60,000 EGP portfolio, below the 50% diversification limit. This is guidance rather than a guarantee: earnings can change, and the differing reporting periods limit the precision of the comparison.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "Abu Qir basic EPS for the nine months ended 30 September 2026 was 8.74 EGP per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "Telecom Egypt basic and diluted EPS for the year ended 31 December 2025 was 11.93 EGP per share."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 76.21,
+        "statement": "Abu Qir's price per share at the cutoff was 76.21 EGP."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 141.95,
+        "statement": "Telecom Egypt's price per share at the cutoff was 141.95 EGP."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.72,
+        "statement": "Calculated Abu Qir P/E: 76.21 / 8.74 = 8.72x."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.9,
+        "statement": "Calculated Telecom Egypt P/E: 141.95 / 11.93 = 11.90x."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 19967.02,
+        "statement": "Cost of 262 Abu Qir shares: 262 × 76.21 = 19,967.02 EGP."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 20032.98,
+        "statement": "Cash remaining after the purchase: 40,000.00 − 19,967.02 = 20,032.98 EGP."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 33.28,
+        "statement": "Abu Qir's weight in the post-purchase portfolio: 19,967.02 / 60,000.00 = 33.28%, below the 50% limit."
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-33",
+      "ABUK-ABUK_9M2026_results-p2-34",
+      "ABUK-ABUK_9M2026_results-p2-36"
+    ],
+    "limitations": [
+      "The Abu Qir EPS used is for the nine months ended 30 September 2026, while the Telecom Egypt EPS used is for the full year ended 31 December 2025; the periods are not directly aligned.",
+      "The ambiguous Abu Qir three-month EPS and percentage-change figures were not used in any calculation.",
+      "The evidence does not include a common standardized trailing-twelve-month EPS for both companies, so the P/E comparison is indicative rather than perfectly like-for-like."
+    ]
+  },
+  "final": {
+    "action": "buy",
+    "ticker": "ABUK",
+    "shares": 262,
+    "explanation": "Abu Qir is cheaper on earnings. [removed: figure could not be verified] Thus, although Abu Qir's share price is higher, it trades at a lower P/E. The comparison uses Abu Qir's verified nine-month EPS for the period ended 30 September 2026 and Telecom Egypt's verified full-year 2025 EPS; these reporting periods are not aligned, so the ranking carries some uncertainty. The ambiguous Abu Qir figures are excluded and no conclusion depends on them. With no existing holdings and 40,000.00 EGP available, buying 262 ABUK shares costs 19,967.02 EGP and leaves 20,032.98 EGP in cash. Abu Qir would represent 33.28% of the resulting 60,000.00 EGP portfolio, below the 50% diversification limit. This is guidance, not a guarantee of returns: earnings can change, and the differing reporting periods limit the precision of the comparison.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "Telecom Egypt basic and diluted EPS for the year ended 31 December 2025 was 11.93 EGP per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.9,
+        "statement": "Calculated Telecom Egypt P/E using the cutoff share price of 141.95 EGP and EPS of 11.93 EGP: 141.95 / 11.93 = 11.90x."
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-31",
+      "ABUK-ABUK_9M2026_results-p2-33",
+      "ABUK-ABUK_9M2026_results-p2-34",
+      "ABUK-ABUK_9M2026_results-p2-36"
+    ],
+    "limitations": [
+      "The Abu Qir EPS used is for the nine months ended 30 September 2026, while the Telecom Egypt EPS used is for the full year ended 31 December 2025; the periods are not directly aligned.",
+      "The ambiguous Abu Qir three-month EPS and percentage-change figures were not used in any calculation.",
+      "The evidence does not include a common standardized trailing-twelve-month EPS for both companies, so the P/E comparison is indicative rather than perfectly like-for-like.",
+      "The share prices of 76.21 EGP for ABUK and 141.95 EGP for ETEL come from the cutoff price list supplied with the investor question rather than from the cited evidence rows; the cited evidence rows support only the EPS figures and the calculations derived from them.",
+      "These figures could not be verified and were not used: نصيب السهم الأساسي في الأرباح (جنيه). Conclusions that depended on them are uncertain."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20032.98,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "ABUK",
+        "shares": 262
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "rule": "value_mismatch",
+        "detail": "stated 76.21 but evidence 'نصيب السهم الأساسي في الأرباح (جنيه)' is 8.74 [نصيب السهم الأساسي في الأرباح ) جنيه ( | ٨،٧٤ | ٤،٢٨ | %١٠٤ | ١٩٩ | ١،٢٣ | ٦٦٢ | unit: مليون جنيه]"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "rule": "value_mismatch",
+        "detail": "stated 141.95 but evidence 'Basic and diluted earning per share for the year (L.E. / Share) (15)' is 11.93 [Basic and diluted earning per share for the year (L.E. / Share) (15) 11.93 4.79 | unit: L.E.(000)]"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "rule": "value_mismatch",
+        "detail": "stated 19,967 but evidence 'نصيب السهم الأساسي في الأرباح (جنيه)' is 8.74 [نصيب السهم الأساسي في الأرباح ) جنيه ( | ٨،٧٤ | ٤،٢٨ | %١٠٤ | ١٩٩ | ١،٢٣ | ٦٦٢ | unit: مليون جنيه]"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "rule": "value_mismatch",
+        "detail": "stated 20,033 but evidence 'نصيب السهم الأساسي في الأرباح (جنيه)' is 8.74 [نصيب السهم الأساسي في الأرباح ) جنيه ( | ٨،٧٤ | ٤،٢٨ | %١٠٤ | ١٩٩ | ١،٢٣ | ٦٦٢ | unit: مليون جنيه]"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "rule": "value_mismatch",
+        "detail": "stated 33.28 but evidence 'نصيب السهم الأساسي في الأرباح (جنيه)' is 8.74 [نصيب السهم الأساسي في الأرباح ) جنيه ( | ٨،٧٤ | ٤،٢٨ | %١٠٤ | ١٩٩ | ١،٢٣ | ٦٦٢ | unit: مليون جنيه]"
+      }
+    ],
+    "revised": true,
+    "after_revision": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "rule": "value_mismatch",
+        "detail": "stated 19,967 but evidence 'نصيب السهم الأساسي في الأرباح (جنيه)' is 8.74 [نصيب السهم الأساسي في الأرباح ) جنيه ( | ٨،٧٤ | ٤،٢٨ | %١٠٤ | ١٩٩ | ١،٢٣ | ٦٦٢ | unit: مليون جنيه]"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "rule": "value_mismatch",
+        "detail": "stated 20,033 but evidence 'نصيب السهم الأساسي في الأرباح (جنيه)' is 8.74 [نصيب السهم الأساسي في الأرباح ) جنيه ( | ٨،٧٤ | ٤،٢٨ | %١٠٤ | ١٩٩ | ١،٢٣ | ٦٦٢ | unit: مليون جنيه]"
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "rule": "value_mismatch",
+        "detail": "stated 33.28 but evidence 'نصيب السهم الأساسي في الأرباح (جنيه)' is 8.74 [نصيب السهم الأساسي في الأرباح ) جنيه ( | ٨،٧٤ | ٤،٢٨ | %١٠٤ | ١٩٩ | ١،٢٣ | ٦٦٢ | unit: مليون جنيه]"
+      }
+    ],
+    "dropped": [
+      "ABUK-ABUK_9M2026_results-p2-31"
+    ],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 14.581,
+      "input_tokens": 2235,
+      "output_tokens": 1058,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 10.327,
+      "input_tokens": 3852,
+      "output_tokens": 1052,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 24.913
+}

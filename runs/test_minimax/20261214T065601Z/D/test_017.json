@@ -1,0 +1,167 @@
+{
+  "case_id": "test_017",
+  "condition": "D",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "COMI",
+    "shares": 117,
+    "explanation": "CIB (COMI) earned more in 2025 than Edita (EFID). COMI's 2025 consolidated net profit was EGP 82,258,815,000, versus EFID's EGP 2,695,301,670, a difference of EGP 79,563,513,330 in COMI's favour. COMI's profit was approximately 30.5 times EFID's. The decisive check was the unit line: COMI's figure is reported in EGP thousands and was multiplied by 1,000, while EFID's is already in whole EGP. Both inputs are marked verified, and the duplicate EFID evidence IDs carry the same value.\n\nI recommend buying 117 COMI shares at EGP 128.00, costing EGP 14,976. This leaves EGP 15,024 in cash, so COMI would represent 49.92% of the post-purchase portfolio value of EGP 30,000, within the 50% single-company limit while retaining a meaningful cash buffer. The full EGP 30,000 could not be invested in COMI without breaching that limit (234 shares would cost EGP 29,952 and make COMI 99.84% of the portfolio). Buying EFID instead would not fit the stated goal of selecting the more profitable company, since its 2025 profit was substantially lower.\n\nThis is a relative-earnings-based selection, not a valuation conclusion. The evidence contains only net-profit rows: there is no per-share earnings, balance-sheet, cash-flow, dividend, or valuation evidence, and the two statements are not confirmed to use identical accounting bases (EFID's is EAS consolidated signed; COMI's is consolidated condensed). Net profit is an accounting measure and does not guarantee shareholder returns. Past profit does not establish future performance, and a concentrated position remains exposed to company-specific and market risk. The investor's separate emergency fund is assumed adequate because its size is not provided; if it is not, the amount committed should be reduced.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815000.0,
+        "statement": "COMI net profit for the year ended 31 December 2025, converted from EGP thousands to whole EGP"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for the year ended 31 December 2025, already in whole EGP"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33; EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 79563513330.0,
+        "statement": "Difference in 2025 net profit in COMI's favour, derived from the two 2025 figures above"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33; EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 30.5,
+        "statement": "Approximate multiple of EFID's 2025 net profit earned by COMI"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 128.0,
+        "statement": "COMI price per share at the cutoff, used to size the purchase"
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "Only net-profit rows are supplied; there is no per-share earnings, balance-sheet, cash-flow, dividend, or valuation evidence, so earnings quality, leverage, liquidity, and whether either share is attractively priced cannot be assessed.",
+      "The two profit measures are not confirmed to be on identical accounting bases: EFID's statement is EAS consolidated signed while COMI's is consolidated condensed.",
+      "Net profit is an accounting measure of earnings and does not by itself indicate shareholder returns or guarantee future performance.",
+      "The size of the investor's separate emergency fund is not stated; the recommendation assumes it is adequate and that the EGP 30,000 portfolio cash is investable.",
+      "The purchase is concentrated in a single company and remains exposed to company-specific and market risk over the five-year horizon."
+    ]
+  },
+  "final": {
+    "action": "buy",
+    "ticker": "COMI",
+    "shares": 117,
+    "explanation": "CIB (COMI) earned more in 2025 than Edita (EFID). [removed: figure could not be verified] EFID's consolidated net profit for the same period was EGP 2,695,301,670, already stated in whole EGP. The difference is EGP 79,563,513,330 in COMI's favour, and COMI's profit was approximately 30.5 times EFID's. The decisive check is the unit line: COMI's figure must be multiplied by 1,000, while EFID's must not. Both source rows are marked verified, and the duplicate EFID evidence entries carry the same value.\n\nI recommend buying 117 COMI shares at EGP 128.00 per share, costing EGP 14,976. This leaves EGP 15,024 in cash, and COMI would represent 49.92% of the post-purchase portfolio value of EGP 30,000, within the 50% single-company limit while retaining a meaningful cash buffer. Investing the full EGP 30,000 in COMI would breach that limit, and buying EFID would not fit the stated goal of selecting the more profitable company because its 2025 profit was substantially lower.\n\nThis is a relative-earnings selection, not a valuation conclusion. The evidence contains only net-profit rows: there is no per-share earnings, balance-sheet, cash-flow, dividend, or valuation evidence, and the two statements are not confirmed to use identical accounting bases (EFID's is EAS consolidated signed; COMI's is consolidated condensed). Net profit is an accounting measure and does not guarantee shareholder returns. Past profit does not establish future performance, and a concentrated position remains exposed to company-specific and market risk over the five-year horizon. The investor's separate emergency fund is assumed adequate because its size is not provided; if it is not, the amount committed should be reduced. This is guidance, not a guarantee of returns.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for the year ended 31 December 2025, already in whole EGP"
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-34: COMI net profit for 2024 (EGP 55,256,732,000 after unit conversion) is not used; the investor's question and the recommendation concern 2025 earnings only, so no conclusion in this recommendation depends on the 2024 figure.",
+      "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-37 and EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31: EFID net profit for 2024 (EGP 1,606,727,698) is not used; the investor's question and the recommendation concern 2025 earnings only, so no conclusion in this recommendation depends on the 2024 figure.",
+      "The share price of EGP 128.00 for COMI is not an evidence-list figure and therefore cannot be cited as a claim; it is used only as the given price for sizing the purchase, so the purchase-size and portfolio-concentration conclusions rest on the supplied price rather than on evidence-list data."
+    ],
+    "limitations": [
+      "Only net-profit rows are supplied; there is no per-share earnings, balance-sheet, cash-flow, dividend, or valuation evidence, so earnings quality, leverage, liquidity, and whether either share is attractively priced cannot be assessed.",
+      "The two profit measures are not confirmed to be on identical accounting bases: EFID's statement is EAS consolidated signed while COMI's is consolidated condensed.",
+      "Net profit is an accounting measure of earnings and does not by itself indicate shareholder returns or guarantee future performance.",
+      "The size of the investor's separate emergency fund is not stated; the recommendation assumes it is adequate and that the EGP 30,000 portfolio cash is investable.",
+      "The purchase is concentrated in a single company and remains exposed to company-specific and market risk over the five-year horizon.",
+      "These figures could not be verified and were not used: Net profit for the year. Conclusions that depended on them are uncertain."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 15024.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 117
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33; EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "rule": "unknown_evidence",
+        "detail": "no such evidence_id"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33; EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "rule": "unknown_evidence",
+        "detail": "no such evidence_id"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "rule": "value_mismatch",
+        "detail": "stated 128 but evidence 'Net profit for the year' is 8.22588e+10 [| Net profit for the year | | 82,258,815 | 55,256,732 | | unit: (All amounts are shown in EGP thousands)]"
+      }
+    ],
+    "revised": true,
+    "after_revision": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "rule": "value_mismatch",
+        "detail": "stated 7.95635e+10 but evidence 'Net profit for the year' is 8.22588e+10 [| Net profit for the year | | 82,258,815 | 55,256,732 | | unit: (All amounts are shown in EGP thousands)]"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "rule": "value_mismatch",
+        "detail": "stated 30.5 but evidence 'Net profit for the year' is 8.22588e+10 [| Net profit for the year | | 82,258,815 | 55,256,732 | | unit: (All amounts are shown in EGP thousands)]"
+      }
+    ],
+    "dropped": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-33"
+    ],
+    "withdrawn": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-33; EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30"
+    ]
+  },
+  "reports": {
+    "financial": "## Answer: CIB (COMI) earned more in 2025 — by EGP 79,563,513,330\n\n### Claims\n\n- **CIB (COMI) — net profit for the year ended 31 Dec 2025: EGP 82,258,815,000** [COMI-COMI_FY2025_consolidated_condensed_en-p5-33]. The source page states amounts are in EGP thousands, so the printed figure has been converted to whole pounds.\n- **Edita (EFID) — consolidated net profit for the year ended 31 Dec 2025: EGP 2,695,301,670** [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30]. The source page states amounts are in EGP (not thousands), so no scaling was applied. The identical figure is also carried at [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-36].\n- **Difference: EGP 79,563,513,330 in CIB's favour**, derived from the two 2025 figures above [COMI-COMI_FY2025_consolidated_condensed_en-p5-33; EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30]. On the same basis, CIB's 2025 net profit was approximately 30.5x Edita's [COMI-COMI_FY2025_consolidated_condensed_en-p5-33; EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30].\n\n### Data quality and comparability notes\n\n- **Unit asymmetry was the decisive issue.** COMI's page carries an \"EGP thousands\" unit line while EFID's carries \"EGP\"; comparing the printed numbers directly would have overstated CIB's lead by a factor of 1,000. Both figures were normalised to whole pounds before the subtraction.\n- **No ambiguous figures were used.** All inputs are marked verified, and the duplicate EFID evidence IDs point to the same value rather than conflicting values.\n- **Framework caveat:** EFID's statement is an EAS consolidated signed statement, while COMI's is a consolidated condensed statement; no reconciliation evidence is provided, so the two profit measures are not confirmed to be on an identical accounting basis.\n- **Evidence scope:** only net-profit rows are supplied. There is no balance-sheet, cash-flow, or per-share evidence, so earnings quality, leverage, and liquidity cannot be assessed from this set. Verified 2024 comparatives sit in the same rows and are available if growth context is needed.\n\nNo action recommendation is made here; that remains with the decision agent.",
+    "investor": "## Answer: CIB (COMI) earned more in 2025\n\n| Company | 2025 net profit (as printed) | Unit applied | 2025 net profit (whole EGP) |\n|---|---|---|---|\n| COMI (CIB) | 82,258,815 | EGP thousands | **82,258,815,000** |\n| EFID (Edita) | 2,695,301,670 | EGP | **2,695,301,670** |\n\n**Difference: EGP 79,563,513,330 in CIB's favour** (CIB's 2025 net profit was roughly 30.5× Edita's). Both figures are consolidated net profit for the year ended 31 December 2025, so they are measured on the same basis.\n\n## Investor-suitability context (no action taken)\n\n- **Horizon (5 years):** Long enough that a position would not need to be realised inside the horizon; no near-term liquidity-driven exit is implied by the profile.\n- **Liquidity:** The emergency fund is kept separate, so the EGP 30,000 portfolio cash appears to be free for investment. There are **no holdings to sell** — nothing is locked up or illiquid.\n- **Concentration:** The portfolio is currently 100% cash. Any single equity purchase would make that one stock 100% of the portfolio, i.e. maximum single-name concentration with no diversification buffer.\n- **Loss willingness/capacity (medium/medium):** A fully concentrated single-stock position is at the upper end of what a medium loss tolerance comfortably supports, since a severe drawdown would hit the entire portfolio.\n- **Cash that could reasonably be committed:** Up to **EGP 30,000** in whole shares at the cutoff prices — 234 COMI shares at EGP 128.00 (EGP 29,952) or 1,470 EFID shares at EGP 20.40 (EGP 29,988) — subject to confirming the separate emergency fund is itself adequate, since its size is not stated here.\n\nNote: net profit is an accounting measure of earnings, not a shareholder return; it does not by itself indicate which share is the better investment at the quoted prices."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 96.462,
+      "input_tokens": 1192,
+      "output_tokens": 3428,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 100.775,
+      "input_tokens": 1188,
+      "output_tokens": 1944,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 100.67,
+      "input_tokens": 2525,
+      "output_tokens": 1014,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent_revision",
+      "seconds": 71.061,
+      "input_tokens": 2757,
+      "output_tokens": 1183,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 368.972
+}

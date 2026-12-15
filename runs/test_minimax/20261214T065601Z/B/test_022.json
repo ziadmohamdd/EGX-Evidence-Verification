@@ -1,0 +1,103 @@
+{
+  "case_id": "test_022",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "Telecom Egypt's trailing price-to-earnings ratio at the given price of EGP 141.95 per share is approximately 11.90x, calculated as EGP 141.95 divided by FY2025 basic and diluted earnings per share of EGP 11.93. This is a historical earnings-based multiple, not a forward P/E, and it does not by itself establish that the shares are fairly priced for a five-year horizon. The evidence does not include cash flow, balance-sheet strength, dividend policy, sector or historical valuation comparisons, or forward earnings, so a responsible buy, hold, or keep-cash recommendation cannot be made from the supplied information. The investor currently has no holdings and EGP 25,000 in cash; any eventual purchase would also need to respect the 50% single-company portfolio limit. This is guidance rather than a guarantee of returns, and earnings and valuation multiples can change.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted earnings per share for the year ended 31/12/2025 were EGP 11.93 per share. The printed unit line says L.E.(000), but the row itself explicitly labels the measure as L.E. per share; the per-share value is used as printed."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063.0,
+        "statement": "ETEL net profit for the year ended 31/12/2025 was EGP 22,578,063, converted from the printed L.E.(000) unit."
+      }
+    ],
+    "unused_figures": [
+      "ETEL FY2024 net profit of EGP 10,111,328 (evidence IDs ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50 and ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36) was not used in the current trailing P/E calculation.",
+      "ETEL FY2024 basic and diluted earnings per share of EGP 4.79 (evidence IDs ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56 and ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35) was not used in the current trailing P/E calculation."
+    ],
+    "limitations": [
+      "The supplied evidence contains only FY2025 and FY2024 net profit and earnings per share, so no forward P/E or broader valuation assessment can be made.",
+      "The printed unit line for the earnings-per-share row says L.E.(000), which conflicts with the row's explicit 'L.E. / Share' label. The calculation treats EGP 11.93 as the per-share amount; if the unit line instead applies literally, the P/E conclusion would be invalid.",
+      "No cash-flow, balance-sheet, dividend, or peer-valuation evidence is provided to assess whether the current multiple is fair for the investor's five-year horizon."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "Telecom Egypt's trailing price-to-earnings ratio at the supplied price of EGP 141.95 per share is approximately 11.90x, calculated as EGP 141.95 divided by FY2025 basic and diluted earnings per share of EGP 11.93. This is a historical earnings-based multiple, not a forward P/E, and it does not by itself establish that the shares are fairly priced for a five-year horizon. The supplied evidence does not include cash flow, balance-sheet strength, dividend policy, sector or historical valuation comparisons, or forward earnings, so a responsible buy, hold, or keep-cash recommendation cannot be made. The investor has no holdings and EGP 25,000 in cash; any eventual purchase would also need to respect the 50% single-company portfolio limit. This is guidance rather than a guarantee of returns, and earnings and valuation multiples can change.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted earnings per share for the year ended 31/12/2025 were EGP 11.93 per share. The printed unit line says L.E.(000), but the row itself explicitly labels the measure as L.E. per share; the per-share value is used as printed."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "ETEL net profit for the year ended 31/12/2025 was EGP 22,578,063,000, converted from the printed L.E.(000) unit. This corrected figure is not used in the trailing P/E calculation."
+      }
+    ],
+    "unused_figures": [
+      "ETEL FY2025 net profit of EGP 22,578,063,000 (evidence ID ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35) was not used in the trailing P/E calculation because the calculation uses the directly reported per-share earnings.",
+      "ETEL FY2024 net profit of EGP 10,111,328,000 (evidence IDs ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50 and ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36) was not used in the trailing P/E calculation.",
+      "ETEL FY2024 basic and diluted earnings per share of EGP 4.79 (evidence ID ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56) was not used in the trailing P/E calculation."
+    ],
+    "limitations": [
+      "The supplied evidence contains only FY2025 and FY2024 net profit and earnings per share, so no forward P/E or broader valuation assessment can be made.",
+      "The printed unit line for the earnings-per-share row says L.E.(000), which conflicts with the row's explicit 'L.E. / Share' label. The calculation treats EGP 11.93 as the per-share amount; if the unit line instead applies literally, the P/E conclusion would be invalid.",
+      "No cash-flow, balance-sheet, dividend, or peer-valuation evidence is provided to assess whether the current multiple is fair for the investor's five-year horizon."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 25000.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "rule": "value_mismatch",
+        "detail": "stated 2.25781e+07 but evidence 'Net profit for the year' is 2.25781e+10 [Net profit for the year 22 578 063 10 111 328 | unit: L.E.(000)] (looks like a scale error by 1000)"
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 13.554,
+      "input_tokens": 1417,
+      "output_tokens": 709,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 7.079,
+      "input_tokens": 2297,
+      "output_tokens": 766,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 20.636
+}

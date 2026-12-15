@@ -1,0 +1,97 @@
+{
+  "case_id": "test_022",
+  "condition": "A",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "Telecom Egypt's price-to-earnings ratio at the stated price of EGP 141.95 per share is approximately 11.90x, calculated as EGP 141.95 divided by FY2025 basic earnings per share of EGP 11.93. This is a historical FY2025 P/E, not a forward P/E. The evidence does not include a current trailing-twelve-month earnings figure, so a more current P/E cannot be established. The investor has no holdings and EGP 25,000 in cash; buying is not recommended because the evidence is insufficient to assess whether the stock is fairly priced over the five-year horizon, including its earnings sustainability, cash generation, debt, and risks. No purchase is made.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted earnings per share for FY2025 were EGP 11.93 per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 578063000.0,
+        "statement": "ETEL net profit for FY2025 was EGP 578,063,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "ETEL net profit for FY2024 was EGP 10,111,328,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL basic and diluted earnings per share for FY2024 were EGP 4.79 per share."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The supplied EPS evidence is for the years ended 31 December 2025 and 31 December 2024; no current trailing-twelve-month or forward earnings estimate is provided.",
+      "The evidence does not include cash flow, debt, dividend, business-risk, or valuation-comparison information needed to judge whether the historical P/E represents a fairly priced five-year investment.",
+      "The EPS evidence carries a printed unit line of L.E.(000), but the row itself explicitly states L.E. per share. The per-share values are used as printed; the unit-line inconsistency does not affect the P/E calculation because both the price and EPS are per share.",
+      "This is guidance rather than a guarantee of returns; earnings can change and the historical multiple may not persist."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "Telecom Egypt's price-to-earnings ratio at the stated price of EGP 141.95 per share is approximately 11.90x, calculated as EGP 141.95 divided by FY2025 basic earnings per share of EGP 11.93. This is a historical FY2025 P/E, not a forward P/E. The evidence does not include a current trailing-twelve-month earnings figure, so a more current P/E cannot be established. The investor has no holdings and EGP 25,000 in cash; buying is not recommended because the evidence is insufficient to assess whether the stock is fairly priced over the five-year horizon, including its earnings sustainability, cash generation, debt, and risks. No purchase is made.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL basic and diluted earnings per share for FY2025 were EGP 11.93 per share."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 578063000.0,
+        "statement": "ETEL net profit for FY2025 was EGP 578,063,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "ETEL net profit for FY2024 was EGP 10,111,328,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL basic and diluted earnings per share for FY2024 were EGP 4.79 per share."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The supplied EPS evidence is for the years ended 31 December 2025 and 31 December 2024; no current trailing-twelve-month or forward earnings estimate is provided.",
+      "The evidence does not include cash flow, debt, dividend, business-risk, or valuation-comparison information needed to judge whether the historical P/E represents a fairly priced five-year investment.",
+      "The EPS evidence carries a printed unit line of L.E.(000), but the row itself explicitly states L.E. per share. The per-share values are used as printed; the unit-line inconsistency does not affect the P/E calculation because both the price and EPS are per share.",
+      "This is guidance rather than a guarantee of returns; earnings can change and the historical multiple may not persist."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 25000.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": null,
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 38.211,
+      "input_tokens": 1417,
+      "output_tokens": 628,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 38.215
+}

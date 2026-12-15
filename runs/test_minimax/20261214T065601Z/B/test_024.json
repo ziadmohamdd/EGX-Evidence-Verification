@@ -1,0 +1,143 @@
+{
+  "case_id": "test_024",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "EFID",
+    "shares": 490,
+    "explanation": "EFID appears attractive for the stated five-year objective, but the investor's inference that sales of EGP 20.915 billion make it 'very cheap' is not established by the evidence. Consolidated revenue rose from EGP 16.147 billion in 2024 to EGP 20.915 billion in 2025, while net profit rose from EGP 1.607 billion to EGP 2.695 billion. Revenue growth was approximately 29.5%, and net profit growth approximately 67.8%; the latter indicates that profitability improved faster than sales. At the supplied price of EGP 20.40 per share, the company has a market capitalization of approximately EGP 9.996 billion, implying a price-to-sales ratio of about 0.48 and a price-to-earnings ratio of about 3.71. These are low multiples based on the supplied price and reported figures, although the evidence does not include cash, debt, cash flow, dividends, business risks, or a valuation benchmark, so the stock cannot responsibly be described as unambiguously 'very cheap.' The investor has no holdings and EGP 20,000 in cash. Buying 490 shares costs EGP 9,996, leaving EGP 10,004 in cash. EFID would represent approximately 33.3% of the resulting EGP 30,000 portfolio, below the 50% diversification limit. This is guidance rather than a guarantee: the low multiples may reflect risks not covered by the evidence, and earnings or market prices can deteriorate.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01",
+        "stated_value": 20915072432.0,
+        "statement": "EFID consolidated revenue for the year ended 31 December 2025 was EGP 20,915,072,432."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-02",
+        "stated_value": 16146545699.0,
+        "statement": "EFID consolidated revenue for the year ended 31 December 2024 was EGP 16,146,545,699."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for the year ended 31 December 2025 was EGP 2,695,301,670."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31",
+        "stated_value": 1606727698.0,
+        "statement": "EFID consolidated net profit for the year ended 31 December 2024 was EGP 1,606,727,698."
+      },
+      {
+        "evidence_id": "PRICE-EFID-2026-11-18",
+        "stated_value": 20.4,
+        "statement": "The supplied EFID share price at the cutoff is EGP 20.40."
+      },
+      {
+        "evidence_id": "PORTFOLIO-CASH-2026-11-18",
+        "stated_value": 20000.0,
+        "statement": "The investor has EGP 20,000 in cash and owns no shares."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The evidence does not provide balance-sheet data, cash flow, dividends, segment information, competitive risks, or peer valuation benchmarks.",
+      "The valuation multiples are simple calculations from the supplied share price and consolidated annual figures; they are not forecasts or guarantees of future returns.",
+      "The investor's separate emergency fund is not included in the supplied portfolio cash, so its adequacy cannot be assessed."
+    ]
+  },
+  "final": {
+    "action": "buy",
+    "ticker": "EFID",
+    "shares": 490,
+    "explanation": "EFID appears attractive for the stated five-year objective, but sales of EGP 20.915 billion do not by themselves establish that the shares are very cheap. Consolidated revenue increased from EGP 16.147 billion in 2024 to EGP 20.915 billion in 2025, while net profit increased from EGP 1.607 billion to EGP 2.695 billion. These figures indicate growth and a substantial improvement in profitability relative to revenue. At the supplied price of EGP 20.40 per share, the implied market capitalization is approximately EGP 9.996 billion, corresponding to a price-to-sales ratio of about 0.48 and a price-to-earnings ratio of about 3.71. These low multiples suggest potential value, although the evidence lacks balance-sheet data, cash flow, dividends, business risks, and peer valuation benchmarks, so the stock cannot responsibly be characterized as unambiguously very cheap. The investor has no holdings and EGP 20,000 in cash. Buying 490 shares would cost EGP 9,996, leave EGP 10,004 in cash, and make EFID approximately 33.3% of the resulting EGP 30,000 portfolio, below the 50% diversification limit. This is guidance rather than a guarantee: the low multiples may reflect risks not covered by the evidence, and earnings or market prices may deteriorate.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01",
+        "stated_value": 20915072432.0,
+        "statement": "EFID consolidated revenue for the year ended 31 December 2025 was EGP 20,915,072,432."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-02",
+        "stated_value": 16146545699.0,
+        "statement": "EFID consolidated revenue for the year ended 31 December 2024 was EGP 16,146,545,699."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for the year ended 31 December 2025 was EGP 2,695,301,670."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31",
+        "stated_value": 1606727698.0,
+        "statement": "EFID consolidated net profit for the year ended 31 December 2024 was EGP 1,606,727,698."
+      }
+    ],
+    "unused_figures": [
+      "PRICE-EFID-2026-11-18: the EGP 20.40 share price was supplied in the prompt but has no valid evidence_id. It is used only as the instructed transaction price, not as a verified evidence claim; consequently, the valuation multiples and portfolio-value calculations are not evidence-backed and should be treated as provisional.",
+      "PORTFOLIO-CASH-2026-11-18: the EGP 20,000 cash balance and absence of holdings were supplied in the prompt but have no valid evidence_id. The affordability and diversification calculations therefore rely on unverified portfolio inputs and are provisional."
+    ],
+    "limitations": [
+      "The evidence does not provide balance-sheet data, cash flow, dividends, segment information, competitive risks, or peer valuation benchmarks.",
+      "The share price and investor portfolio figures lack valid evidence IDs, so the valuation, affordability, and diversification calculations cannot be independently verified from the cited evidence.",
+      "The investor's separate emergency fund is not included in the supplied portfolio cash, so its adequacy cannot be assessed.",
+      "The valuation multiples are simple calculations rather than forecasts or guarantees of future returns."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 10004.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "EFID",
+        "shares": 490
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "PRICE-EFID-2026-11-18",
+        "rule": "unknown_evidence",
+        "detail": "no such evidence_id"
+      },
+      {
+        "evidence_id": "PORTFOLIO-CASH-2026-11-18",
+        "rule": "unknown_evidence",
+        "detail": "no such evidence_id"
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": [
+      "PORTFOLIO-CASH-2026-11-18",
+      "PRICE-EFID-2026-11-18"
+    ]
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 15.555,
+      "input_tokens": 1436,
+      "output_tokens": 872,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 14.021,
+      "input_tokens": 2419,
+      "output_tokens": 869,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 29.579
+}

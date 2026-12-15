@@ -1,0 +1,93 @@
+{
+  "case_id": "test_004",
+  "condition": "A",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "TMGH",
+    "shares": 485,
+    "explanation": "Buy 485 TMGH shares using 40,012.50 EGP of the available cash. TMGH's 2025 gross profit rose to 20,855,400,384 EGP from 14,002,196,445 EGP in restated 2024, while earnings per share increased to 6.98 EGP from 4.38 EGP and equity attributable to parent shareholders rose to 14,383,890,306 EGP from 9,025,066,065 EGP. These results support adding a measured growth position for an investor with a 10+ year horizon, no planned withdrawals, and high capacity to withstand losses. After the purchase, the portfolio would comprise 40,012.50 EGP cash, 2,040 EGP EFID, and 40,012.50 EGP TMGH, for a total value of 82,065 EGP. TMGH would represent approximately 48.8% of the portfolio and EFID approximately 2.5%, satisfying the 50% single-company limit. The purchase is based only on the supplied FY2025 evidence and cutoff price; no valuation multiple, cash-flow analysis, dividend information, or evidence about EFID's fundamentals was provided. TMGH could still be volatile or overvalued, and the recommendation is not a guarantee of returns.",
+    "claims": [
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-19",
+        "stated_value": 20855400384.0,
+        "statement": "TMGH consolidated gross profit for 2025 was 20,855,400,384 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-20",
+        "stated_value": 14002196445.0,
+        "statement": "TMGH consolidated gross profit for restated 2024 was 14,002,196,445 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-57",
+        "stated_value": 14383890306.0,
+        "statement": "TMGH equity attributable to shareholders of the parent company at 31 December 2025 was 14,383,890,306 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-58",
+        "stated_value": 9025066065.0,
+        "statement": "TMGH equity attributable to shareholders of the parent company at 31 December 2024 was 9,025,066,065 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-61",
+        "stated_value": 6.98,
+        "statement": "TMGH consolidated earnings per share for 2025 was 6.98 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-62",
+        "stated_value": 4.38,
+        "statement": "TMGH consolidated earnings per share for restated 2024 was 4.38 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-67",
+        "stated_value": 157708140765.0,
+        "statement": "TMGH consolidated total equity at 31 December 2025 was 157,708,140,765 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-68",
+        "stated_value": 129879813693.0,
+        "statement": "TMGH consolidated total equity at 31 December 2024 was 129,879,813,693 EGP."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The supplied evidence does not include TMGH's share count, valuation multiples, cash flow, debt, dividend policy, or segment details, so the purchase cannot be assessed for valuation or balance-sheet risk.",
+      "No fundamental evidence was supplied for the existing EFID holding, so this recommendation does not establish whether EFID should be retained or reduced.",
+      "The recommendation relies on the supplied cutoff price of 82.50 EGP per TMGH share and may not apply if the price changes materially."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "The proposed buy was blocked by the portfolio checks (buy costs 40,012.50 but cash is 40,000.00). No change to the portfolio is recommended.",
+    "claims": [],
+    "unused_figures": [],
+    "limitations": [
+      "Blocked recommendation: buy 485 TMGH"
+    ]
+  },
+  "blocked": true,
+  "violations": [
+    {
+      "rule": "insufficient_cash",
+      "detail": "buy costs 40,012.50 but cash is 40,000.00"
+    }
+  ],
+  "warnings": [],
+  "proposed_portfolio": null,
+  "verifier": null,
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 74.112,
+      "input_tokens": 1578,
+      "output_tokens": 968,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 74.114
+}

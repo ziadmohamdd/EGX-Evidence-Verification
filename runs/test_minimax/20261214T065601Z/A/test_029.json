@@ -1,0 +1,100 @@
+{
+  "case_id": "test_029",
+  "condition": "A",
+  "status": "ok",
+  "proposed": {
+    "action": "hold",
+    "ticker": "COMI",
+    "shares": 0,
+    "explanation": "Profit attributable to CIB's own shareholders was EGP 82,238,852 in 2025, up from EGP 55,196,394 in 2024. This is an increase of EGP 27,042,458, or approximately 49.0%. The figures are the bank's shareholders' profit from the consolidated income statement, rather than total net profit, which includes any non-controlling interests. For the existing COMI holding, the evidence supports holding for the long-term income objective: attributable profit and net interest income both improved year over year. However, the evidence does not include dividends per share, payout policy, capital adequacy, asset quality, or a valuation, so the sustainable cash income available to shareholders and the risk-adjusted return at the current price remain uncertain. This is guidance, not a guarantee of future returns.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-37",
+        "stated_value": 82238852.0,
+        "statement": "Profit attributable to the bank's shareholders for the year ended December 31, 2025 was EGP 82,238,852."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-38",
+        "stated_value": 55196394.0,
+        "statement": "Profit attributable to the bank's shareholders for the year ended December 31, 2024 was EGP 55,196,394."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-05",
+        "stated_value": 107699631.0,
+        "statement": "Net interest income for 2025 was EGP 107,699,631."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-06",
+        "stated_value": 91064222.0,
+        "statement": "Net interest income for 2024 was EGP 91,064,222."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "No dividend-per-share or payout information is provided, so the amount of shareholder cash income and its sustainability cannot be assessed.",
+      "No capital adequacy, asset-quality, or valuation evidence is provided, limiting assessment of bank risk and whether the current share price offers an attractive risk-adjusted return.",
+      "Only two annual periods are shown, so the durability of the improvement over the seven-year horizon is uncertain."
+    ]
+  },
+  "final": {
+    "action": "hold",
+    "ticker": "COMI",
+    "shares": 0,
+    "explanation": "Profit attributable to CIB's own shareholders was EGP 82,238,852 in 2025, up from EGP 55,196,394 in 2024. This is an increase of EGP 27,042,458, or approximately 49.0%. The figures are the bank's shareholders' profit from the consolidated income statement, rather than total net profit, which includes any non-controlling interests. For the existing COMI holding, the evidence supports holding for the long-term income objective: attributable profit and net interest income both improved year over year. However, the evidence does not include dividends per share, payout policy, capital adequacy, asset quality, or a valuation, so the sustainable cash income available to shareholders and the risk-adjusted return at the current price remain uncertain. This is guidance, not a guarantee of future returns.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-37",
+        "stated_value": 82238852.0,
+        "statement": "Profit attributable to the bank's shareholders for the year ended December 31, 2025 was EGP 82,238,852."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-38",
+        "stated_value": 55196394.0,
+        "statement": "Profit attributable to the bank's shareholders for the year ended December 31, 2024 was EGP 55,196,394."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-05",
+        "stated_value": 107699631.0,
+        "statement": "Net interest income for 2025 was EGP 107,699,631."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-06",
+        "stated_value": 91064222.0,
+        "statement": "Net interest income for 2024 was EGP 91,064,222."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "No dividend-per-share or payout information is provided, so the amount of shareholder cash income and its sustainability cannot be assessed.",
+      "No capital adequacy, asset-quality, or valuation evidence is provided, limiting assessment of bank risk and whether the current share price offers an attractive risk-adjusted return.",
+      "Only two annual periods are shown, so the durability of the improvement over the seven-year horizon is uncertain."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 250
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 8.127,
+      "input_tokens": 1442,
+      "output_tokens": 575,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 8.129
+}

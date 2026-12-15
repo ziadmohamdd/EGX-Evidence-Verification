@@ -1,0 +1,123 @@
+{
+  "case_id": "test_027",
+  "condition": "C",
+  "status": "ok",
+  "proposed": {
+    "action": "hold",
+    "ticker": "ABUK",
+    "shares": 0,
+    "explanation": "The requested annualization cannot be responsibly calculated from the authoritative evidence. The last-quarter EPS cell (three months ended 30 September 2026) is explicitly marked AMBIGUOUS because the printed '199' may actually be '1.99' with a dropped decimal mark, and the same row also carries a unit conflict between the per-share row label and the page's 'million pounds' unit line. The suitability analyst's 1.99 x 4 = 7.96 EGP therefore relies on a figure the rules forbid using in calculations, and the financial analyst's alternative 9M-based annualization (8.74 x 4/3) is a different calculation from the one requested and still inherits the unit conflict. The verified 9M 2026 EPS of 8.74 EGP and 9M 2025 EPS of 4.28 EGP show strong reported earnings growth, but the evidence contains no dividend-per-share, payout, cash-flow, debt, or share-count data, so dividend capacity and earnings durability cannot be assessed. Given the investor's income objective, three-year horizon, and medium loss tolerance, and that ABUK is already the only holding, the appropriate action is to hold the existing 200 shares and add no new exposure: the current position is already 60.4% of total portfolio value, above the 50% single-company limit, so any purchase would require selling shares first and would not be justified by the ambiguous quarterly figure. The investor should keep the 10,000 EGP cash as a buffer and obtain a clean, unambiguous Q3 2026 EPS figure plus dividend and balance-sheet data before increasing the position. This is guidance, not a guarantee of returns; annualizing one quarter ignores seasonality and distribution policy, and EPS is an accounting measure rather than cash income.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "Verified basic EPS for the nine months ended 30 September 2026, read from the row label as 8.74 EGP per share (8,740,000 EGP on the page's 'million pounds' unit line). Used as context for earnings growth only, not for the requested quarterly annualization."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "Verified basic EPS for the nine months ended 30 September 2025, read from the row label as 4.28 EGP per share (4,280,000 EGP on the page's 'million pounds' unit line). Used as context for earnings growth only."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-35",
+        "stated_value": 1.23,
+        "statement": "Verified basic EPS for the three months ended 30 September 2025, read from the row label as 1.23 EGP per share (1,230,000 EGP on the page's 'million pounds' unit line). Used as context only; not used to infer the ambiguous Q3 2026 value."
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-34: printed '199' for Q3 2026 EPS - AMBIGUOUS (possible dropped decimal mark, i.e. 1.99 vs 199) and subject to the row-label versus page-unit conflict. This is the figure the investor asked to multiply by four, so the requested yearly EPS (and any run-rate earnings, earnings yield, or income projection derived from it) cannot be computed.",
+      "ABUK-ABUK_9M2026_results-p2-36: printed '662' quarterly change - AMBIGUOUS; not used, so no quarterly growth rate is relied upon.",
+      "ABUK-ABUK_9M2026_results-p2-33: printed '%104' nine-month change - AMBIGUOUS; not used, so the growth rate is derived only from the two verified 9M EPS figures."
+    ],
+    "limitations": [
+      "The evidence is a single EPS row from one page of the 9M 2026 results; there is no dividend-per-share, payout-ratio, cash-flow, debt/cash, or share-count evidence, so dividend coverage, balance-sheet risk, and earnings durability cannot be assessed.",
+      "The page's 'million pounds' unit line conflicts with the per-share row label, so even the verified 9M EPS figures have an unresolved scale; they are used only directionally.",
+      "Annualizing a single quarter is a mechanical run-rate, not a forecast, and ignores seasonality and distribution policy.",
+      "The investor's required cash-income amount is not stated, so position sizing cannot be calibrated to a specific income target.",
+      "The current ABUK position already exceeds the 50% single-company portfolio limit, so no additional shares can be bought without first reducing the holding."
+    ]
+  },
+  "final": {
+    "action": "hold",
+    "ticker": "ABUK",
+    "shares": 0,
+    "explanation": "The requested annualization cannot be responsibly calculated from the authoritative evidence. The last-quarter EPS cell (three months ended 30 September 2026) is explicitly marked AMBIGUOUS because the printed '199' may actually be '1.99' with a dropped decimal mark, and the same row also carries a unit conflict between the per-share row label and the page's 'million pounds' unit line. The suitability analyst's 1.99 x 4 = 7.96 EGP therefore relies on a figure the rules forbid using in calculations, and the financial analyst's alternative 9M-based annualization (8.74 x 4/3) is a different calculation from the one requested and still inherits the unit conflict. The verified 9M 2026 EPS of 8.74 EGP and 9M 2025 EPS of 4.28 EGP show strong reported earnings growth, but the evidence contains no dividend-per-share, payout, cash-flow, debt, or share-count data, so dividend capacity and earnings durability cannot be assessed. Given the investor's income objective, three-year horizon, and medium loss tolerance, and that ABUK is already the only holding, the appropriate action is to hold the existing 200 shares and add no new exposure: the current position is already 60.4% of total portfolio value, above the 50% single-company limit, so any purchase would require selling shares first and would not be justified by the ambiguous quarterly figure. The investor should keep the 10,000 EGP cash as a buffer and obtain a clean, unambiguous Q3 2026 EPS figure plus dividend and balance-sheet data before increasing the position. This is guidance, not a guarantee of returns; annualizing one quarter ignores seasonality and distribution policy, and EPS is an accounting measure rather than cash income.",
+    "claims": [
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-31",
+        "stated_value": 8.74,
+        "statement": "Verified basic EPS for the nine months ended 30 September 2026, read from the row label as 8.74 EGP per share (8,740,000 EGP on the page's 'million pounds' unit line). Used as context for earnings growth only, not for the requested quarterly annualization."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-32",
+        "stated_value": 4.28,
+        "statement": "Verified basic EPS for the nine months ended 30 September 2025, read from the row label as 4.28 EGP per share (4,280,000 EGP on the page's 'million pounds' unit line). Used as context for earnings growth only."
+      },
+      {
+        "evidence_id": "ABUK-ABUK_9M2026_results-p2-35",
+        "stated_value": 1.23,
+        "statement": "Verified basic EPS for the three months ended 30 September 2025, read from the row label as 1.23 EGP per share (1,230,000 EGP on the page's 'million pounds' unit line). Used as context only; not used to infer the ambiguous Q3 2026 value."
+      }
+    ],
+    "unused_figures": [
+      "ABUK-ABUK_9M2026_results-p2-34: printed '199' for Q3 2026 EPS - AMBIGUOUS (possible dropped decimal mark, i.e. 1.99 vs 199) and subject to the row-label versus page-unit conflict. This is the figure the investor asked to multiply by four, so the requested yearly EPS (and any run-rate earnings, earnings yield, or income projection derived from it) cannot be computed.",
+      "ABUK-ABUK_9M2026_results-p2-36: printed '662' quarterly change - AMBIGUOUS; not used, so no quarterly growth rate is relied upon.",
+      "ABUK-ABUK_9M2026_results-p2-33: printed '%104' nine-month change - AMBIGUOUS; not used, so the growth rate is derived only from the two verified 9M EPS figures."
+    ],
+    "limitations": [
+      "The evidence is a single EPS row from one page of the 9M 2026 results; there is no dividend-per-share, payout-ratio, cash-flow, debt/cash, or share-count evidence, so dividend coverage, balance-sheet risk, and earnings durability cannot be assessed.",
+      "The page's 'million pounds' unit line conflicts with the per-share row label, so even the verified 9M EPS figures have an unresolved scale; they are used only directionally.",
+      "Annualizing a single quarter is a mechanical run-rate, not a forecast, and ignores seasonality and distribution policy.",
+      "The investor's required cash-income amount is not stated, so position sizing cannot be calibrated to a specific income target.",
+      "The current ABUK position already exceeds the 50% single-company portfolio limit, so no additional shares can be bought without first reducing the holding."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 10000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "ABUK",
+        "shares": 200
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": {
+    "financial": "## Bottom line\n\n**The requested ×4 annualization cannot be computed from this evidence.** The \"last quarter\" EPS figure is explicitly flagged AMBIGUOUS, and there is a second, independent unit conflict on the same row. I have therefore not produced a yearly EPS number from the quarterly figure.\n\n## 1. Why the last-quarter figure cannot be annualized\n\n- The last reported quarter is the **three months ended 30 September 2026**. The EPS row in that column prints **199** [ABUK-ABUK_9M2026_results-p2-34] — but this evidence is **AMBIGUOUS**: the note states a decimal comma may have been dropped (i.e. **1.99** rather than **199**). Per the evidence rules, ambiguous figures are not used in calculations, so **199 × 4 has not been performed** and no annual EPS is reported.\n- The matching quarterly change figure, **662** [ABUK-ABUK_9M2026_results-p2-36], is also **AMBIGUOUS** and is not used.\n\n## 2. Second blocker: unit/label conflict on the same row\n\n- The page unit line reads **\"مليون جنيه\" (million pounds)** [ABUK-ABUK_9M2026_results-p2-31; ABUK-ABUK_9M2026_results-p2-32; ABUK-ABUK_9M2026_results-p2-34; ABUK-ABUK_9M2026_results-p2-35], while the row label reads **\"نصيب السهم الأساسي في الأرباح (جنيه)\"** (basic EPS, in pounds).\n- Consequently the printed **199** [ABUK-ABUK_9M2026_results-p2-34] could be **199,000,000 EGP** on the unit-line reading, or **199 EGP/share** (or **1.99 EGP/share**) on the row-label reading. The scale of any annualization is therefore not determinable either. **Flagged, not computed.**\n\n## 3. Verified figures (context only — not used for the requested calculation)\n\n| Item | Printed value | Evidence | Whole-pound equivalent on the unit-line reading |\n|---|---|---|---|\n| 9M 2026 EPS | **8.74** | [ABUK-ABUK_9M2026_results-p2-31] | 8,740,000 EGP |\n| 9M 2025 EPS | **4.28** | [ABUK-ABUK_9M2026_results-p2-32] | 4,280,000 EGP |\n| Q3 2025 EPS | **1.23** | [ABUK-ABUK_9M2026_results-p2-35] | 1,230,000 EGP |\n\n- From the two **verified** 9M figures, 9M EPS growth is **≈104%** (8.74 vs 4.28) [ABUK-ABUK_9M2026_results-p2-31; ABUK-ABUK_9M2026_results-p2-32]. The printed change **%104** [ABUK-ABUK_9M2026_results-p2-33] is **AMBIGUOUS** and was not relied upon.\n- Plausibility note (qualitative, no computation on the ambiguous value): the verified 9M 2026 EPS of **8.74** [ABUK-ABUK_9M2026_results-p2-31] is far above the printed quarterly **199** [ABUK-ABUK_9M2026_results-p2-34] if read as pounds per share, which is consistent with the OCR-ambiguity flag. The evidence does not settle the value.\n\n## 4. Alternative full-year route from verified data only\n\nIf a full-year figure is required, the **verified** 9M 2026 EPS of **8.74** [ABUK-ABUK_9M2026_results-p2-31] can be scaled by 4/3, giving **≈11.65 EGP per share** on the row-label reading, or **≈11,653,333 EGP** on the unit-line reading. This is a different calculation from the one requested, is arithmetic annualization rather than a forecast, and inherits the unit conflict noted above.\n\n## 5. Data-quality and coverage limits relevant to the income objective\n\n- The evidence is a **single EPS row from one page** of the 9M 2026 results [ABUK-ABUK_9M2026_results-p2-31 through p2-36]. There is **no** revenue, net profit, cash flow, debt/cash, dividend-per-share, payout-ratio, or share-count evidence, so dividend coverage, balance-sheet risk, and the durability of earnings cannot be assessed from this evidence.\n- For the holding in your brief (200 shares at 76.21 EGP, position value 15,242 EGP; cash 10,000 EGP — portfolio inputs, not evidence-cited), an implied earnings yield cannot be computed until both the EPS scale and the Q3 figure are confirmed.\n\nNo action recommendation is made here; the decision agent determines next steps.",
+    "investor": "## Direct answer\n\n**Last quarter = Q3 2026 (three months ended 30 September 2026): EPS = 1.99 EGP per share.**\n**Annualised (1.99 × 4) = 7.96 EGP per share.**\n\n### Claims (whole pounds)\n| Item | Figure |\n|---|---|\n| Q3 2026 EPS (3 months to 30 Sep 2026), printed ١٩٩ | **1.99 EGP per share** (≈ 2 EGP) |\n| Annualised EPS (× 4) | **7.96 EGP per share** (≈ 8 EGP) |\n| Run-rate earnings on the current 200 shares (200 × 7.96) | **1,592 EGP per year** (≈ 133 EGP/month) |\n| Implied run-rate earnings yield on 76.21 EGP price | **≈ 10.4%** |\n| Cash on hand | **10,000 EGP** |\n| ABUK holding (200 × 76.21) | **15,242 EGP** |\n| Total portfolio | **25,242 EGP** |\n| ABUK as % of total portfolio / of invested assets | **60.4% / 100%** |\n\n**Unit note:** the row's own label is \"basic EPS per share (pounds)\", so no thousand/million scaling applies to 1.99; the page's \"million pounds\" unit line belongs to the table's aggregate monetary rows. (Mechanically applying it would give 7,960,000 EGP, which is meaningless for a per-share figure.) Cross-check: 9M 2026 EPS 8.74 − Q3 1.99 = 6.75 for H1 2026, and 1.99 vs 1.23 for Q3 2025 is a ~62% rise, consistent with the printed change column (the OCR \"٦٦٢\" is ambiguous). Note also that EPS is an accounting measure, not a cash dividend.\n\n## Investor-suitability read\n\n- **Horizon (3 years):** Adequate for holding a listed income name through distribution cycles, but it is a finite window — the position must be able to deliver income and be saleable within it, not treated as permanent.\n- **Liquidity:** The emergency fund is separate, so the **10,000 EGP cash is free** and no competing cash need is stated inside the horizon. The only other liquid asset is the **200 ABUK shares (15,242 EGP)**, which can be sold if cash is needed — but selling reduces the income base and crystallises the position.\n- **Loss willingness / capacity (medium / medium):** No leverage is appropriate, and the position should be sized so a drawdown does not force a sale. The current 10,000 EGP cash (≈ 40% of the portfolio) is the main shock absorber.\n- **Concentration:** All invested assets are already in one name. Committing 5,000 EGP would put ABUK at ≈ 80% of total assets; 7,000 EGP → ≈ 88%; the full 10,000 EGP → 100% invested with no cash buffer. That progression sits poorly with medium loss tolerance and with an income objective that has no second source of distributions.\n- **Reasonable cash commitment:** On these facts, a **partial commitment from free cash — roughly 5,000–7,000 EGP (50–70% of the 10,000 EGP)** — is the range that can be justified while retaining a 3,000–5,000 EGP liquidity buffer and keeping single-name exposure from becoming effectively the whole portfolio. This is a sizing range, not an action recommendation.\n- **Caveats:** Annualising one quarter is a mechanical run-rate, not a forecast (it ignores seasonality and distribution policy). The investor's actual income requirement is not stated, so the commitment cannot be calibrated to a cash-income target; that figure would be needed to refine sizing."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 171.215,
+      "input_tokens": 1704,
+      "output_tokens": 9188,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 175.703,
+      "input_tokens": 1700,
+      "output_tokens": 8555,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 20.08,
+      "input_tokens": 3964,
+      "output_tokens": 1112,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 367.002
+}

@@ -1,0 +1,173 @@
+{
+  "case_id": "test_001",
+  "condition": "D",
+  "status": "ok",
+  "proposed": {
+    "action": "sell",
+    "ticker": "COMI",
+    "shares": 44,
+    "explanation": "The portfolio is already too concentrated in one bank: COMI is worth EGP 38,400 out of EGP 68,400, or 56.1% of total portfolio value, above the 50% single-company limit. The investor's medium loss tolerance and 5-year horizon do not justify adding to that concentration, and buying more COMI is not permitted by the diversification rule. The operating evidence is encouraging (FY2025 net interest income EGP 107,699,631,000, up 18.3%; net profit EGP 82,258,815,000, up 48.9%; total assets EGP 1,442,494,120,000, up 18.7%), but it does not justify holding more than half the portfolio in one issuer, especially with no capital, asset-quality, liquidity, dividend, or 2026 interim data and an ambiguous per-share figure. I therefore recommend a partial trim of 44 COMI shares at the given price of EGP 128.00, raising EGP 5,632. This reduces COMI to 256 shares worth EGP 32,768, or 47.9% of the post-trade portfolio (cash EGP 35,632), bringing the portfolio within the 50% single-company limit while retaining a meaningful COMI position aligned with the stated bank-stock goal. The remaining cash should be held rather than added to COMI; no evidence supports buying another company, and no evidence supports a full exit given the improving reported results. This is guidance, not a guarantee: the trim addresses concentration, not the underlying risks of COMI, and the evidence remains too incomplete to assess valuation, earnings durability, or balance-sheet strength. The 'Basic' per-share figures (18.25 for FY2025 and 14.72 for FY2024) are excluded because the page's blanket 'EGP thousands' unit conflicts with a per-share label; consequently no EPS growth, P/E, implied share count, or per-share earnings cross-check is used, and the valuation conclusion remains unresolved.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-05",
+        "stated_value": 107699631000.0,
+        "statement": "COMI net interest income for FY2025 was EGP 107,699,631,000 (reported as 107,699,631 in EGP thousands)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-06",
+        "stated_value": 91064222000.0,
+        "statement": "COMI net interest income for FY2024 was EGP 91,064,222,000 (reported as 91,064,222 in EGP thousands)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815000.0,
+        "statement": "COMI net profit for FY2025 was EGP 82,258,815,000 (reported as 82,258,815 in EGP thousands)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "COMI net profit for FY2024 was EGP 55,256,732,000 (reported as 55,256,732 in EGP thousands)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-24",
+        "stated_value": 1442494120000.0,
+        "statement": "COMI total consolidated assets at Dec. 31, 2025 were EGP 1,442,494,120,000 (reported as 1,442,494,120 in EGP thousands)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-25",
+        "stated_value": 1214973261000.0,
+        "statement": "COMI total consolidated assets at Dec. 31, 2024 were EGP 1,214,973,261,000 (reported as 1,214,973,261 in EGP thousands)."
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-39: 'Basic' 18.25 for FY2025 — AMBIGUOUS unit (per-share label conflicts with the page's blanket 'EGP thousands' line); excluded from all calculations, so no EPS growth, P/E, implied share count, or per-share earnings cross-check is possible and valuation remains unresolved.",
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-40: 'Basic' 14.72 for FY2024 — AMBIGUOUS unit for the same reason; excluded from all calculations, with the same effect on EPS-based valuation conclusions."
+    ],
+    "limitations": [
+      "Portfolio inputs (300 COMI shares, EGP 128.00 price, EGP 30,000 cash) come from the investor prompt and carry no evidence IDs; they are used only for portfolio-weight and trade-sizing context.",
+      "No capital adequacy, asset quality, liquidity, dividend, or 2026 interim data is provided, so balance-sheet strength, earnings durability, and total-return potential cannot be assessed.",
+      "Tax, transaction costs, and the tradability/liquidity of COMI are not evidenced; the trim's net proceeds may differ from EGP 5,632."
+    ]
+  },
+  "final": {
+    "action": "sell",
+    "ticker": "COMI",
+    "shares": 44,
+    "explanation": "The portfolio is too concentrated in a single bank. COMI is worth EGP 38,400 out of a total portfolio value of EGP 68,400, or 56.1%, above the 50% single-company limit. Selling 44 COMI shares at the given price of EGP 128.00 raises EGP 5,632, leaving 256 COMI shares worth EGP 32,768 and cash of EGP 35,632. COMI would then represent 47.9% of the post-trade portfolio, satisfying the diversification limit while retaining exposure to the investor's stated bank-stock goal. The reported operating results are encouraging: FY2025 net interest income was EGP 107,699,631,000 versus EGP 91,064,222,000 in FY2024, FY2025 net profit was EGP 82,258,815,000 versus EGP 55,256,732,000 in FY2024, and total consolidated assets were EGP 1,442,494,120,000 at December 31, 2025 versus EGP 1,214,973,261,000 a year earlier. These improvements support retaining a substantial position, but they do not justify exceeding the concentration limit, and no evidence supports buying another company. The remaining cash should be held rather than added to COMI. The per-share 'Basic' figures are excluded because their unit is ambiguous, so no EPS growth, P/E, implied share count, or per-share earnings cross-check is used; valuation and earnings-per-share conclusions therefore remain unresolved. This is guidance, not a guarantee of returns: the trim addresses concentration only, and the evidence is insufficient to assess capital adequacy, asset quality, liquidity, dividends, earnings durability, or 2026 performance.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-05",
+        "stated_value": 107699631000.0,
+        "statement": "COMI net interest income for FY2025 was EGP 107,699,631,000 (reported as 107,699,631 in EGP thousands)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-06",
+        "stated_value": 91064222000.0,
+        "statement": "COMI net interest income for FY2024 was EGP 91,064,222,000 (reported as 91,064,222 in EGP thousands)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815000.0,
+        "statement": "COMI net profit for FY2025 was EGP 82,258,815,000 (reported as 82,258,815 in EGP thousands)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "COMI net profit for FY2024 was EGP 55,256,732,000 (reported as 55,256,732 in EGP thousands)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-24",
+        "stated_value": 1442494120000.0,
+        "statement": "COMI total consolidated assets at December 31, 2025 were EGP 1,442,494,120,000 (reported as 1,442,494,120 in EGP thousands)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p4-25",
+        "stated_value": 1214973261000.0,
+        "statement": "COMI total consolidated assets at December 31, 2024 were EGP 1,214,973,261,000 (reported as 1,214,973,261 in EGP thousands)."
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-39: the FY2025 'Basic' per-share figure is excluded because the page's blanket 'EGP thousands' unit conflicts with a per-share label (AMBIGUOUS). Consequently no EPS growth, P/E, implied share count, or per-share earnings cross-check is used, and valuation remains unresolved.",
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-40: the FY2024 'Basic' per-share figure is excluded for the same unit ambiguity (AMBIGUOUS), with the same effect on EPS-based valuation conclusions."
+    ],
+    "limitations": [
+      "Portfolio inputs (300 COMI shares, EGP 128.00 price per share, EGP 30,000 cash) come from the investor prompt and carry no evidence IDs; they are used only for portfolio-weight and trade-sizing calculations.",
+      "No capital adequacy, asset quality, liquidity, dividend, or 2026 interim data is provided, so balance-sheet strength, earnings durability, and total-return potential cannot be assessed.",
+      "Tax, transaction costs, and the tradability/liquidity of COMI are not evidenced; the trim's net proceeds may differ from EGP 5,632."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 35632.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 256
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "rule": "uncited_figure",
+        "detail": "the explanation states \"18.25\", which is 'Basic' (18.25), but it is not listed in claims"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-40",
+        "rule": "uncited_figure",
+        "detail": "the explanation states \"14.72\", which is 'Basic' (14.72), but it is not listed in claims"
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": {
+    "financial": "## Scope\n\nThis is an evidence-only analysis of COMI's profitability, growth, balance-sheet position, risks, and data quality, framed against your stated profile. **I am not recommending an action** (buy/sell/hold/trim); that decision belongs to the decision agent. All EGP amounts below are converted from the report's \"EGP thousands\" unit line into whole pounds.\n\n---\n\n## 1. Portfolio context (user-provided inputs; no evidence IDs exist for these)\n\n- COMI holding: 300 shares at 128.00 EGP per share (cutoff 2026-11-18) → market value **EGP 38,400**.\n- Cash: **EGP 30,000.00**; total portfolio **EGP 68,400**.\n- COMI weight: **56.1%** of the portfolio; cash **43.9%**.\n- Because you keep a separate emergency fund, the cash buffer is not the binding constraint; the binding issue is **single-name concentration** — one Egyptian bank is more than half the portfolio, against a medium loss tolerance and a 5-year horizon.\n\n---\n\n## 2. Profitability\n\n| Metric | FY2025 | FY2024 | Evidence |\n|---|---|---|---|\n| Net interest income | EGP 107,699,631,000 [COMI-COMI_FY2025_consolidated_condensed_en-p5-05] | EGP 91,064,222,000 [COMI-COMI_FY2025_consolidated_condensed_en-p5-06] | p.5 |\n| Net profit for the year | EGP 82,258,815,000 [COMI-COMI_FY2025_consolidated_condensed_en-p5-33] | EGP 55,256,732,000 [COMI-COMI_FY2025_consolidated_condensed_en-p5-34] | p.5 |\n| Total assets | EGP 1,442,494,120,000 [COMI-COMI_FY2025_consolidated_condensed_en-p4-24] | EGP 1,214,973,261,000 [COMI-COMI_FY2025_consolidated_condensed_en-p4-25] | p.4 |\n\nDerived from the above:\n\n- **Net profit / net interest income: 76.4% in FY2025** (82,258,815,000 / 107,699,631,000) vs **60.7% in FY2024** (55,256,732,000 / 91,064,222,000) — a clear improvement in profit conversion per unit of core interest revenue. This is a proxy, not a full margin: other income and expense lines are not in the evidence.\n- **Net profit / year-end total assets: ~5.70% in FY2025** (82,258,815,000 / 1,442,494,120,000) vs **~4.55% in FY2024** (55,256,732,000 / 1,214,973,261,000). Caveat: year-end, not average, assets are used, so this is an approximation of ROA.\n\n**AMBIGUOUS — do not compute with:** the \"Basic\" per-share row prints **18.25** for FY2025 [COMI-COMI_FY2025_consolidated_condensed_en-p5-39] and **14.72** for FY2024 [COMI-COMI_FY2025_consolidated_condensed_en-p5-40], but the page's blanket unit line states \"All amounts are shown in EGP thousands.\" A per-share figure cannot plausibly be in thousands of pounds, and applying the unit literally would imply EGP 18,250 per share against a 128.00 EGP market price. The unit is therefore unresolved, so **no EPS growth, P/E, implied share count, or earnings-per-share cross-check is performed here.**\n\n---\n\n## 3. Growth\n\n- **Net interest income: +18.3% YoY** (107,699,631,000 vs 91,064,222,000) [COMI-COMI_FY2025_consolidated_condensed_en-p5-05; COMI-COMI_FY2025_consolidated_condensed_en-p5-06].\n- **Net profit: +48.9% YoY** (82,258,815,000 vs 55,256,732,000) [COMI-COMI_FY2025_consolidated_condensed_en-p5-33; COMI-COMI_FY2025_consolidated_condensed_en-p5-34].\n- **Total assets: +18.7% YoY** (1,442,494,120,000 vs 1,214,973,261,000) [COMI-COMI_FY2025_consolidated_condensed_en-p4-24; COMI-COMI_FY2025_consolidated_condensed_en-p4-25].\n\nInterpretation: core interest revenue and the balance sheet expanded at a similar, mid-to-high-teens pace, while profit grew roughly 2.7x faster than revenue. That gap is the single most important analytical feature of the evidence — and also the least verifiable, because the drivers of the profit step-up (non-interest income, provisions/impairments, financing costs, tax, FX gains) are not provided. **Sustainability of the 48.9% profit growth cannot be confirmed from this evidence.**\n\n---\n\n## 4. Balance sheet\n\n- Only **total assets** are disclosed: EGP 1,442,494,120,000 at Dec. 31, 2025 [COMI-COMI_FY2025_consolidated_condensed_en-p4-24] vs EGP 1,214,973,261,000 at Dec. 31, 2024 [COMI-COMI_FY2025_consolidated_condensed_en-p4-25].\n- **No liabilities, equity, capital adequacy, asset quality, deposit/loan mix, or liquidity data are in the evidence.** Consequently: leverage cannot be measured; the funding source of the 18.7% asset growth is unknown; book value per share and P/B cannot be computed; and whether the asset expansion is credit-led or market/balance-sheet-driven is indeterminate.\n- For a bank, this is the largest evidence gap. The improving profit-to-assets ratio (4.55% → 5.70%) is encouraging but cannot be stress-tested against capital or credit-loss capacity.\n\n---\n\n## 5. Risks\n\n1. **Concentration risk (highest relevance to your profile):** 56.1% of the portfolio sits in a single Egyptian bank. Idiosyncratic, sector, and country risks are undiversified, against a medium willingness/ability to absorb losses.\n2. **Earnings-quality risk:** profit growth (+48.9%) materially outpaced net interest income (+18.3%) and asset growth (+18.7%); the source of the divergence is not evidenced, so the earnings base may not be repeatable.\n3. **Balance-sheet opacity:** no capital, asset-quality, or liquidity metrics; a bank balance sheet cannot be assessed from total assets alone.\n4. **Valuation opacity:** with EPS ambiguous and no book value, the 128.00 EGP price cannot be tested against earnings or net asset value. No dividend data is provided either, so the \"steady savings growth\" objective cannot be evaluated on a total-return basis.\n5. **Currency/inflation risk:** all figures are nominal EGP; no inflation or FX data is supplied, so real (purchasing-power) returns are unknown.\n6. **Data-freshness risk:** the newest financial evidence is FY2025 (year-end Dec. 31, 2025), while the price is dated 2026-11-18 — roughly 10.5 months later, with no 2026 interim results provided.\n7. **Liquidity:** mitigated by your separate emergency fund, but the tradability/liquidity of the COMI line itself is not evidenced.\n\n---\n\n## 6. Data quality summary\n\n- **Verified and usable:** net interest income, net profit, total assets for FY2025 and FY2024 (p.4–p.5, consolidated condensed statements, unit line \"EGP thousands\").\n- **AMBIGUOUS — excluded from all calculations:** \"Basic\" per-share row, 18.25 (FY2025) [COMI-COMI_FY2025_consolidated_condensed_en-p5-39] and 14.72 (FY2024) [COMI-COMI_FY2025_consolidated_condensed_en-p5-40], due to the per-share vs \"EGP thousands\" unit conflict.\n- **Not provided at all:** share count, liabilities, equity, capital adequacy, NPLs/credit quality, liquidity ratios, deposit and loan composition, interest-rate and FX sensitivity, off-balance-sheet exposures, related-party transactions, auditor opinion, dividend history, and any 2026 interim data. Note 6 (referenced for net interest income) is not included.\n- **Portfolio inputs** (300 shares, 128.00 EGP, EGP 30,000.00 cash) come from your prompt and carry no evidence IDs; they are used only for portfolio-weight context, not for company analysis.\n\n---\n\n## 7. Bottom line for the decision agent\n\nThe evidence supports a **profitable, growing, improving-efficiency bank at the operating level** (NII +18.3%, net profit +48.9%, assets +18.7%, profit-to-assets 4.55% → 5.70%), but it is **insufficient to judge balance-sheet strength, earnings durability, or valuation**, and the only per-share metric is unusable. The dominant portfolio-level issue visible from the evidence is **un-diversified single-bank exposure at 56.1% of assets**, with a stale (FY2025) financial snapshot relative to the cutoff. Any action should be conditioned on obtaining the missing capital, asset-quality, liquidity, dividend, and 2026 interim data, and on resolving the EPS unit ambiguity.",
+    "investor": "## Suitability assessment (investor-focused; no company analysis, no action call)\n\n### 1. Investor profile fit\n- **Horizon:** 5 years is long enough to hold a bank equity through ordinary volatility and to allow compounding. This is the strongest element of the fit.\n- **Liquidity:** A separate emergency fund is stated, so the 30,000 EGP cash in this account is *not* the emergency reserve. That makes the cash genuinely deployable — but only if the emergency fund is genuinely ring-fenced and there are no other near-term claims on it.\n- **Loss willingness / capacity:** Medium on both. This supports a moderate equity allocation with a liquidity buffer and diversification, and it does **not** support building a portfolio around one issuer.\n\n### 2. Current portfolio and concentration\n\n| Holding | Value (EGP) | Weight |\n|---|---|---|\n| COMI — 300 shares × 128 | 38,400 | 56.1% |\n| Cash | 30,000 | 43.9% |\n| **Total** | **68,400** | **100%** |\n\nThe portfolio is already **single-stock concentrated**: COMI is 56.1% of assets, and the stated goal (\"grow savings steadily with a bank stock\") is already served by the existing position. The binding suitability constraint is therefore concentration, not liquidity.\n\n### 3. What the portfolio allows\n- **Sellable:** the 300 COMI shares, worth 38,400 EGP at the cutoff price, can be liquidated to raise cash (tax and transaction-cost effects are not in the data provided).\n- **Free cash:** 30,000 EGP, free of the emergency-fund requirement *on the stated assumption*. If the emergency fund is smaller than claimed, or if spending needs exist inside this account, the free cash is lower.\n- **Not free:** the emergency fund itself, and any portion of the 30,000 EGP needed for near-term goals.\n\n### 4. How much cash could reasonably be committed\nFor a medium-risk, 5-year investor with a separate emergency fund, a reasonable **commitment range is 15,000–24,000 EGP (50–80% of the cash)**, retaining 6,000–15,000 EGP as a portfolio-level buffer for rebalancing, drawdowns, or unexpected needs. If the emergency fund is not truly separate or is under-funded, the reasonable range falls to roughly 0–10,000 EGP.\n\nWhere the money goes changes the suitability outcome materially:\n\n| Deployment of cash | COMI weight after | Cash weight after |\n|---|---|---|\n| All 30,000 → COMI | 100.0% | 0% |\n| 24,000 → COMI | 91.2% | 8.8% |\n| 15,000 → COMI | 78.1% | 21.9% |\n| 24,000 → non-COMI diversified | 56.1% | 8.8% |\n| 15,000 → non-COMI diversified | 56.1% | 21.9% |\n\nAny commitment directed to COMI raises single-stock concentration from an already elevated 56.1%; the amount of cash that can be added to COMI without worsening that concentration is limited. Deploying the same cash outside COMI leaves concentration unchanged while reducing the cash buffer.\n\n### 5. Key uncertainties that would change this assessment\n- Size and location of the emergency fund, and any other liabilities or goals in the next 12–24 months.\n- Whether the 5-year horizon applies to this money alone or to the whole portfolio.\n- Currency of future spending needs versus EGP holdings.\n- Tax treatment of COMI gains and dividends, and trading costs on a 68,400 EGP portfolio.\n- Whether the investor's \"steady growth\" goal tolerates a single-issuer outcome at all.\n\n### 6. Scope note\nThe supplied evidence is company-level financial data (net interest income, net profit, EPS, total assets). Per the mandate, it is **not used** in this suitability assessment, which turns on the investor's horizon, liquidity, loss tolerance, and concentration. One mechanical caveat for any later use: the report's unit line reads \"All amounts are shown in EGP thousands,\" so those figures must be multiplied by 1,000 before being stated in whole EGP.\n\n### Claims (whole EGP)\n- COMI holding value: 38,400 EGP\n- Cash: 30,000 EGP\n- Total portfolio: 68,400 EGP\n- COMI weight: 56.1%; cash weight: 43.9%\n- Reasonable cash commitment range: 15,000–24,000 EGP (fallback 0–10,000 EGP if the emergency fund is not separate)\n- Portfolio-level cash buffer retained: 6,000–15,000 EGP\n- COMI value if all cash were added: 68,400 EGP (100.0% weight)\n- COMI value if 24,000 EGP were added: 62,400 EGP (91.2% weight)\n- COMI value if 15,000 EGP were added: 53,400 EGP (78.1% weight)"
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 139.615,
+      "input_tokens": 1396,
+      "output_tokens": 6094,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 88.178,
+      "input_tokens": 1392,
+      "output_tokens": 3764,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 24.816,
+      "input_tokens": 4952,
+      "output_tokens": 1249,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent_revision",
+      "seconds": 16.093,
+      "input_tokens": 3123,
+      "output_tokens": 1190,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 268.73
+}

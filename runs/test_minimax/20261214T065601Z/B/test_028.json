@@ -1,0 +1,84 @@
+{
+  "case_id": "test_028",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "hold",
+    "ticker": "EFID",
+    "shares": 0,
+    "explanation": "Edita's consolidated profit before income tax increased from EGP 2,163,025,380 in 2024 to EGP 3,703,837,580 in 2025. The absolute increase was EGP 1,540,812,200, equivalent to approximately 71.23% year over year. This is a strong improvement in profitability and supports retaining the existing EFID holding over the five-year horizon. However, the evidence provided contains no valuation data, cash-flow information, balance-sheet analysis, or sector comparison, so it is insufficient to justify adding more shares despite the investor's goal. Holding the existing position preserves exposure without increasing concentration risk. This is guidance rather than a guarantee; the absence of valuation and cash-flow evidence means the sustainability of future earnings remains uncertain.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-26",
+        "stated_value": 3703837580.0,
+        "statement": "EFID consolidated profit before income tax for the year ended 31 December 2025 was EGP 3,703,837,580."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-27",
+        "stated_value": 2163025380.0,
+        "statement": "EFID consolidated profit before income tax for the year ended 31 December 2024 was EGP 2,163,025,380."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The evidence does not include valuation metrics, cash-flow figures, balance-sheet data, or peer comparisons needed to assess whether the current share price offers an attractive entry point for an additional purchase.",
+      "The analysis relies on one company's reported historical results and cannot guarantee future returns."
+    ]
+  },
+  "final": {
+    "action": "hold",
+    "ticker": "EFID",
+    "shares": 0,
+    "explanation": "Edita's consolidated profit before income tax increased from EGP 2,163,025,380 in 2024 to EGP 3,703,837,580 in 2025. The absolute increase was EGP 1,540,812,200, equivalent to approximately 71.23% year over year. This is a strong improvement in profitability and supports retaining the existing EFID holding over the five-year horizon. However, the evidence provided contains no valuation data, cash-flow information, balance-sheet analysis, or sector comparison, so it is insufficient to justify adding more shares despite the investor's goal. Holding the existing position preserves exposure without increasing concentration risk. This is guidance rather than a guarantee; the absence of valuation and cash-flow evidence means the sustainability of future earnings remains uncertain.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-26",
+        "stated_value": 3703837580.0,
+        "statement": "EFID consolidated profit before income tax for the year ended 31 December 2025 was EGP 3,703,837,580."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-27",
+        "stated_value": 2163025380.0,
+        "statement": "EFID consolidated profit before income tax for the year ended 31 December 2024 was EGP 2,163,025,380."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The evidence does not include valuation metrics, cash-flow figures, balance-sheet data, or peer comparisons needed to assess whether the current share price offers an attractive entry point for an additional purchase.",
+      "The analysis relies on one company's reported historical results and cannot guarantee future returns."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 15000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "EFID",
+        "shares": 1000
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 15.485,
+      "input_tokens": 1911,
+      "output_tokens": 424,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 15.488
+}

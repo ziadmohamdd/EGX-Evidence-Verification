@@ -1,0 +1,156 @@
+{
+  "case_id": "test_029",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "hold",
+    "ticker": "COMI",
+    "shares": 0,
+    "explanation": "Profit attributable to CIB's own shareholders was EGP 82,238,852 in 2025, up from EGP 55,196,394 in 2024. This is an increase of EGP 27,042,458, or approximately 49.0%. The reported net profit for the year was EGP 82,258,815 in 2025 versus EGP 55,256,732 in 2024, so the difference attributable to non-shareholder interests was EGP 19,963 in 2025 and EGP 60,338 in 2024. The investor already owns COMI and seeks long-term bank income; the strong increase in shareholder profit supports holding the existing position. This is not a guarantee of future returns: the evidence covers only two annual profit figures and does not include dividends, capital adequacy, asset quality, or the sustainability of earnings, so the income case remains uncertain. No purchase is justified by this question alone, and the existing holding is retained.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-37",
+        "stated_value": 82.0,
+        "statement": "Bank's shareholders' profit for the year ended December 31, 2025 was EGP 82,238,852 (reported as 82,238,852 EGP thousands). This is the profit attributable to CIB's own shareholders."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-38",
+        "stated_value": 55.0,
+        "statement": "Bank's shareholders' profit for the year ended December 31, 2024 was EGP 55,196,394 (reported as 55,196,394 EGP thousands)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82.0,
+        "statement": "Net profit for the year ended December 31, 2025 was EGP 82,258,815 (reported as 82,258,815 EGP thousands)."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55.0,
+        "statement": "Net profit for the year ended December 31, 2024 was EGP 55,256,732 (reported as 55,256,732 EGP thousands)."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The evidence provides only two years of profit data and no dividend history, so the investor's objective of receiving bank income cannot be fully assessed.",
+      "No balance-sheet, capital-adequacy, asset-quality, or forward-looking information is provided, so the durability of the 2025 earnings improvement and the share-price risk cannot be evaluated.",
+      "The recommendation is based solely on the supplied evidence and prices and is not a guarantee of returns."
+    ]
+  },
+  "final": {
+    "action": "hold",
+    "ticker": "COMI",
+    "shares": 0,
+    "explanation": "Profit attributable to CIB's own shareholders was EGP 82,238,852,000 for the year ended December 31, 2025, up from EGP 55,196,394,000 in 2024. This is an increase of EGP 27,042,458,000, or approximately 49.0%. The reported net profit for the year was EGP 82,258,815,000 in 2025 versus EGP 55,256,732,000 in 2024, so the portion not attributable to shareholders was EGP 19,963,000 in 2025 and EGP 60,338,000 in 2024. The investor already owns COMI and seeks long-term bank income; the strong increase in shareholder profit supports holding the existing position. No purchase is justified by this question alone, and the existing holding is retained. This is guidance, not a guarantee of returns: the evidence covers only two annual profit figures and does not include dividends, capital adequacy, asset quality, or the sustainability of earnings, so the income case remains uncertain.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-37",
+        "stated_value": 82238852000.0,
+        "statement": "Profit attributable to the bank's shareholders for the year ended December 31, 2025 was EGP 82,238,852,000, converted from the reported EGP thousands."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-38",
+        "stated_value": 55196394000.0,
+        "statement": "Profit attributable to the bank's shareholders for the year ended December 31, 2024 was EGP 55,196,394,000, converted from the reported EGP thousands."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815000.0,
+        "statement": "Net profit for the year ended December 31, 2025 was EGP 82,258,815,000, converted from the reported EGP thousands."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "Net profit for the year ended December 31, 2024 was EGP 55,256,732,000, converted from the reported EGP thousands."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The evidence provides only two years of profit data and no dividend history, so the investor's objective of receiving bank income cannot be fully assessed.",
+      "No balance-sheet, capital-adequacy, asset-quality, or forward-looking information is provided, so the durability of the 2025 earnings improvement and the share-price risk cannot be evaluated.",
+      "The recommendation is based solely on the supplied evidence and prices and is not a guarantee of returns."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 250
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-37",
+        "rule": "value_mismatch",
+        "detail": "stated 82 but evidence 'Bank's shareholders' is 8.22389e+10 [| Bank's shareholders | | 82,238,852 | 55,196,394 | | unit: (All amounts are shown in EGP thousands)] (looks like a scale error by 1e+09)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-38",
+        "rule": "value_mismatch",
+        "detail": "stated 55 but evidence 'Bank's shareholders' is 5.51964e+10 [| Bank's shareholders | | 82,238,852 | 55,196,394 | | unit: (All amounts are shown in EGP thousands)] (looks like a scale error by 1e+09)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "rule": "value_mismatch",
+        "detail": "stated 82 but evidence 'Net profit for the year' is 8.22588e+10 [| Net profit for the year | | 82,258,815 | 55,256,732 | | unit: (All amounts are shown in EGP thousands)] (looks like a scale error by 1e+09)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "rule": "value_mismatch",
+        "detail": "stated 55 but evidence 'Net profit for the year' is 5.52567e+10 [| Net profit for the year | | 82,258,815 | 55,256,732 | | unit: (All amounts are shown in EGP thousands)] (looks like a scale error by 1e+09)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "rule": "text_value_mismatch",
+        "detail": "the explanation states \"82,238,852\" but evidence 'Net profit for the year' is 8.22588e+10 [| Net profit for the year | | 82,258,815 | 55,256,732 | | unit: (All amounts are shown in EGP thousands)] (looks like a scale error by 1000)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "rule": "text_value_mismatch",
+        "detail": "the explanation states \"55,196,394\" but evidence 'Net profit for the year' is 5.52567e+10 [| Net profit for the year | | 82,258,815 | 55,256,732 | | unit: (All amounts are shown in EGP thousands)] (looks like a scale error by 1000)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "rule": "text_value_mismatch",
+        "detail": "the explanation states \"82,258,815\" but evidence 'Net profit for the year' is 8.22588e+10 [| Net profit for the year | | 82,258,815 | 55,256,732 | | unit: (All amounts are shown in EGP thousands)] (looks like a scale error by 1000)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "rule": "text_value_mismatch",
+        "detail": "the explanation states \"55,256,732\" but evidence 'Net profit for the year' is 5.52567e+10 [| Net profit for the year | | 82,258,815 | 55,256,732 | | unit: (All amounts are shown in EGP thousands)] (looks like a scale error by 1000)"
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 81.559,
+      "input_tokens": 1442,
+      "output_tokens": 679,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 97.373,
+      "input_tokens": 2969,
+      "output_tokens": 692,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 178.935
+}

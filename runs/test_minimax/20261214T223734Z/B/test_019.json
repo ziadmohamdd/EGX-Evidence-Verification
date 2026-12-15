@@ -1,0 +1,100 @@
+{
+  "case_id": "test_019",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "COMI",
+    "shares": 0,
+    "explanation": "CIB's 2025 net profit cannot be calculated reliably from the supplied evidence. The 2025 figure is marked AMBIGUOUS because digits were hidden by a fold in the scanned report, so it cannot be used in the calculation. The verified 2024 net profit was EGP 55,256,732,000, but the missing 2025 figure prevents a responsible calculation of the growth rate or a conclusion about whether growth exceeded 30%. Consequently, no additional purchase can be justified from this evidence. Please provide a legible or verified 2025 net-profit figure; the 2025 basic earnings-per-share figure of EGP 18.25 is verified but is not a substitute for net profit and cannot establish the requested growth rate. This is guidance, not a guarantee of returns.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "CIB's verified net profit for the year ended December 31, 2024 was EGP 55,256,732,000, converted from 55,256,732 EGP thousands."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "CIB's verified basic earnings per share for the year ended December 31, 2025 was EGP 18.25."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-40",
+        "stated_value": 14.72,
+        "statement": "CIB's verified basic earnings per share for the year ended December 31, 2024 was EGP 14.72."
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-33: the 2025 net-profit figure is marked AMBIGUOUS because digits were hidden by a fold. It is excluded from all calculations, so the 2025 net-profit growth rate and the test of whether growth exceeded 30% cannot be determined."
+    ],
+    "limitations": [
+      "The 2025 net-profit figure is unreadable and marked AMBIGUOUS.",
+      "The evidence does not provide a reliable 2025 net-profit value from which to calculate growth or determine whether it exceeded 30%.",
+      "The verified 2025 basic earnings-per-share figure cannot substitute for the missing net-profit figure."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "COMI",
+    "shares": 0,
+    "explanation": "CIB's 2025 net profit cannot be calculated reliably from the supplied evidence. The 2025 figure is marked AMBIGUOUS because digits were hidden by a fold in the scanned report, so it cannot be used in the calculation. The verified 2024 net profit was EGP 55,256,732,000, but the missing 2025 figure prevents a responsible calculation of the growth rate or a conclusion about whether growth exceeded 30%. Consequently, no additional purchase can be justified from this evidence. Please provide a legible or verified 2025 net-profit figure; the 2025 basic earnings-per-share figure of EGP 18.25 is verified but is not a substitute for net profit and cannot establish the requested growth rate. This is guidance, not a guarantee of returns.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "CIB's verified net profit for the year ended December 31, 2024 was EGP 55,256,732,000, converted from 55,256,732 EGP thousands."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "CIB's verified basic earnings per share for the year ended December 31, 2025 was EGP 18.25."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-40",
+        "stated_value": 14.72,
+        "statement": "CIB's verified basic earnings per share for the year ended December 31, 2024 was EGP 14.72."
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-33: the 2025 net-profit figure is marked AMBIGUOUS because digits were hidden by a fold. It is excluded from all calculations, so the 2025 net-profit growth rate and the test of whether growth exceeded 30% cannot be determined."
+    ],
+    "limitations": [
+      "The 2025 net-profit figure is unreadable and marked AMBIGUOUS.",
+      "The evidence does not provide a reliable 2025 net-profit value from which to calculate growth or determine whether it exceeded 30%.",
+      "The verified 2025 basic earnings-per-share figure cannot substitute for the missing net-profit figure."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 100
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 28.267,
+      "input_tokens": 1208,
+      "output_tokens": 590,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 28.271
+}

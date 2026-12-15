@@ -1,0 +1,130 @@
+{
+  "case_id": "test_006",
+  "condition": "D",
+  "status": "ok",
+  "proposed": {
+    "action": "keep_cash",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "أوصي بالإبقاء على النقد (25,000 جنيه) دون شراء ETEL حالياً. السبب الأساسي أن هدفك هو «دخل ثابت مع تنمية بسيطة»، بينما الأدلة المتاحة لا تتضمن أي بيان عن توزيعات الأرباح النقدية أو تاريخ عوائدها، فلا يمكن التحقق من قدرة ETEL على توفير دخل ثابت. كما تنقص الأدلة بيانات الميزانية العمومية والتدفقات النقدية والديون والسيولة، مما يمنع تقييم المخاطر المالية وقدرة الشركة على خدمة الالتزامات، وهو أمر مهم مع تحمّلك المتوسط للخسائر.\n\nرغم أن الأداء المحاسبي قوي: إيرادات التشغيل ارتفعت من 81,677,812,000 جنيه في 31/12/2024 إلى 106,672,946,000 جنيه في 31/12/2025 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01]، وصافي ربح السنة من 10,111,328,000 جنيه إلى 22,578,063,000 جنيه [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35]، فإن هذه الأرقام لا تكفي وحدها لتبرير تخصيص رأس المال في سهم منفرد. كما أن الأفق 3–5 سنوات يتطلب بيانات تاريخية أطول، والمقارنة المتاحة تغطي سنة واحدة فقط.\n\nكما أن المحفظة الحالية 100% نقد، وهو تركّز في أصل واحد بلا دخل؛ لذلك يبقى هناك ضغط على «كبح الجرف النقدي». لكن حتى مع ذلك، لا يمكن تحويل الضغط إلى شراء الآن دون بيانات توزيعات وتقييم مخاطرة وسعر. الحل العملي: إبقاء النقد متاحاً، ثم بناء هيكل diversified يشمل نواة دخل منخفضة التقلب (مثل أدوات دخل نقدية/سندات متدرجة، بعد التحقق من توفرها ومناسبتها) وجزء نمو صغير ومحدود في ETEL لا يتجاوز نصف قيمة المحفظة. إذا رغبت في البدء بجزء صغير فوراً، يمكن شراء عدد محدود من Shares بحيث تبقى قيمة ETEL أقل من 50% من إجمالي المحفظة (نقد + مقتنيات) مع الاحتفاظ بحد أدنى نقدي، لكنني لا أوصي بهذا قبل استكمال الأدلة.\n\nالرقم لكل سهم (EPS) لا يمكن استخدامه: عنوان الصف يقول «L.E. / Share» بينما سطر الوحدة يقول «L.E.(000)»، وهو تعارض يوقف حساب مضاعف الربحية (P/E) وتقييم جاذبية السعر عند 141.95 جنيه للسهم. لذلك لا أستطيع الحكم على أن السهم رخيص أو مكلف، وهو ما يقلل进一步 ثقة قرار الشراء الآن.\n\nهذه ليست ضماناً للreturns؛ حتى مع نمو الأرباح، قد تتقلب股价 السهم، وقد لا تُوزَّع الأرباح نقداً. أوصي بإعادة التقييم فور ورود بيانات التوزيعات النقدية، والتدفقات النقدية والديون، وسجل التوزيعات، وبيانات السيولة/التداول، وتأكيد أن صندوق الطوارئ منفصل فعلاً وأن المحفظة لا تحتاج إلى دخل في السنة الأولى.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01",
+        "stated_value": 106672946000.0,
+        "statement": "إيرادات التشغيل للسنة المنتهية في 31/12/2025 (بالجنيه المصري)"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02",
+        "stated_value": 81677812000.0,
+        "statement": "إيرادات التشغيل للسنة المنتهية في 31/12/2024 (بالجنيه المصري)"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "صافي ربح السنة المنتهية في 31/12/2025 (بالجنيه المصري)"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "صافي ربح السنة المنتهية في 31/12/2024 (بالجنيه المصري)"
+      }
+    ],
+    "unused_figures": [
+      "ربحية السهم الأساسية والمخففة 31/12/2025: 11.93 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] — تعارض بين عنوان الصف (L.E./Share) وسطر الوحدة (L.E.(000))؛ أُهملت في حساب مضاعف الربحية، ونمو ربحية السهم، وتقدير عدد الأسهم، وتقييم جاذبية السعر.",
+      "ربحية السهم الأساسية والمخففة 31/12/2024: 4.79 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56] — نفس التعارض في الوحدة؛ أُهملت في حساب نمو ربحية السهم ومضاعف الربحية."
+    ],
+    "limitations": [
+      "لا توجد أدلة على توزيعات الأرباح النقدية، لذا لا يمكن التحقق من ملاءمة ETEL لهدف الدخل الثابت.",
+      "لا توجد أدلة على الميزانية العمومية أو التدفقات النقدية أو الديون، لذا لا يمكن تقييم المخاطر المالية والسيولة.",
+      "لا توجد بيانات تاريخية تتجاوز مقارنة 2024/2025، ولا بيانات تقلب أو سيولة تداول أو تكاليف ورسوم.",
+      "السعر 141.95 جنيه لكل سهم قادم من نص السؤال دون معرّف دليل، ولم يُستخدم في أي حساب مالي."
+    ]
+  },
+  "final": {
+    "action": "keep_cash",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "أوصي بالإبقاء على النقد (25,000 جنيه) دون شراء ETEL حالياً. السبب الأساسي أن هدفك هو «دخل ثابت مع تنمية بسيطة»، بينما الأدلة المتاحة لا تتضمن أي بيان عن توزيعات الأرباح النقدية أو تاريخ عوائدها، فلا يمكن التحقق من قدرة ETEL على توفير دخل ثابت. كما تنقص الأدلة بيانات الميزانية العمومية والتدفقات النقدية والديون والسيولة، مما يمنع تقييم المخاطر المالية وقدرة الشركة على خدمة الالتزامات، وهو أمر مهم مع تحمّلك المتوسط للخسائر.\n\nرغم أن الأداء المحاسبي قوي: إيرادات التشغيل ارتفعت من 81,677,812,000 جنيه في 31/12/2024 إلى 106,672,946,000 جنيه في 31/12/2025 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01]، وصافي ربح السنة من 10,111,328,000 جنيه إلى 22,578,063,000 جنيه [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35]، فإن هذه الأرقام لا تكفي وحدها لتبرير تخصيص رأس المال في سهم منفرد. كما أن الأفق 3–5 سنوات يتطلب بيانات تاريخية أطول، والمقارنة المتاحة تغطي سنة واحدة فقط.\n\nكما أن المحفظة الحالية 100% نقد، وهو تركّز في أصل واحد بلا دخل؛ لذلك يبقى هناك ضغط على «كبح الجرف النقدي». لكن حتى مع ذلك، لا يمكن تحويل الضغط إلى شراء الآن دون بيانات توزيعات وتقييم مخاطرة وسعر. الحل العملي: إبقاء النقد متاحاً، ثم بناء هيكل diversified يشمل نواة دخل منخفضة التقلب (مثل أدوات دخل نقدية/سندات متدرجة، بعد التحقق من توفرها ومناسبتها) وجزء نمو صغير ومحدود في ETEL لا يتجاوز نصف قيمة المحفظة. إذا رغبت في البدء بجزء صغير فوراً، يمكن شراء عدد محدود من Shares بحيث تبقى قيمة ETEL أقل من 50% من إجمالي المحفظة (نقد + مقتنيات) مع الاحتفاظ بحد أدنى نقدي، لكنني لا أوصي بهذا قبل استكمال الأدلة.\n\nالرقم لكل سهم (EPS) لا يمكن استخدامه: عنوان الصف يقول «L.E. / Share» بينما سطر الوحدة يقول «L.E.(000)»، وهو تعارض يوقف حساب مضاعف الربحية (P/E) وتقييم جاذبية السعر عند 141.95 جنيه للسهم. لذلك لا أستطيع الحكم على أن السهم رخيص أو مكلف، وهو ما يقلل进一步 ثقة قرار الشراء الآن.\n\nهذه ليست ضماناً للreturns؛ حتى مع نمو الأرباح، قد تتقلب股价 السهم، وقد لا تُوزَّع الأرباح نقداً. أوصي بإعادة التقييم فور ورود بيانات التوزيعات النقدية، والتدفقات النقدية والديون، وسجل التوزيعات، وبيانات السيولة/التداول، وتأكيد أن صندوق الطوارئ منفصل فعلاً وأن المحفظة لا تحتاج إلى دخل في السنة الأولى.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01",
+        "stated_value": 106672946000.0,
+        "statement": "إيرادات التشغيل للسنة المنتهية في 31/12/2025 (بالجنيه المصري)"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02",
+        "stated_value": 81677812000.0,
+        "statement": "إيرادات التشغيل للسنة المنتهية في 31/12/2024 (بالجنيه المصري)"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "صافي ربح السنة المنتهية في 31/12/2025 (بالجنيه المصري)"
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50",
+        "stated_value": 10111328000.0,
+        "statement": "صافي ربح السنة المنتهية في 31/12/2024 (بالجنيه المصري)"
+      }
+    ],
+    "unused_figures": [
+      "ربحية السهم الأساسية والمخففة 31/12/2025: 11.93 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] — تعارض بين عنوان الصف (L.E./Share) وسطر الوحدة (L.E.(000))؛ أُهملت في حساب مضاعف الربحية، ونمو ربحية السهم، وتقدير عدد الأسهم، وتقييم جاذبية السعر.",
+      "ربحية السهم الأساسية والمخففة 31/12/2024: 4.79 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56] — نفس التعارض في الوحدة؛ أُهملت في حساب نمو ربحية السهم ومضاعف الربحية."
+    ],
+    "limitations": [
+      "لا توجد أدلة على توزيعات الأرباح النقدية، لذا لا يمكن التحقق من ملاءمة ETEL لهدف الدخل الثابت.",
+      "لا توجد أدلة على الميزانية العمومية أو التدفقات النقدية أو الديون، لذا لا يمكن تقييم المخاطر المالية والسيولة.",
+      "لا توجد بيانات تاريخية تتجاوز مقارنة 2024/2025، ولا بيانات تقلب أو سيولة تداول أو تكاليف ورسوم.",
+      "السعر 141.95 جنيه لكل سهم قادم من نص السؤال دون معرّف دليل، ولم يُستخدم في أي حساب مالي."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 25000.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": {
+    "financial": "## الخلاصة التحليلية\n\nتُظهر أدلة ETEL تحسناً واضحاً في الأداء للسنة المالية المنتهية في 31/12/2025: نمواً في الإيرادات، ومضاعفة صافي الربح، وتوسعاً في هامش الربح الصافي. لكن الأدلة المتاحة **لا تكفي لتقييم المخاطر المالية أو جودة التدفقات النقدية أو العائدDividend أو القيمة السوقية**، كما أن وحدة ربحية السهم متناقضة. لذلك لا أقدّم توصية إجراء؛ القرار للوكيل.\n\n## المطالب الأساسية — جميع المبالغ بالجنيه المصري كامل\n\n| المؤشر | القيمة | الدليل | الملاحظة |\n|---|---:|---|---|\n| إيرادات التشغيل — 31/12/2025 | 106,672,946,000 EGP | [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01] | أصلاً 106,672,946 ألف جنيه |\n| إيرادات التشغيل — 31/12/2024 | 81,677,812,000 EGP | [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02] | أصلاً 81,677,812 ألف جنيه |\n| نمو الإيرادات | 30.6% | محسوب من [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01] و[ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02] | نمو سنوي واضح |\n| صافي ربح السنة — 31/12/2025 | 22,578,063,000 EGP | [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] و[ETEL-ETEL_FY2025_EAS_consolidated_en-p6-49] | المدخلان مكرران ومتسقان |\n| صافي ربح السنة — 31/12/2024 | 10,111,328,000 EGP | [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50] و[ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36] | المدخلان مكرران ومتسقان |\n| نمو صافي الربح | 123.3% | محسوب من [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] و[ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50] | تجاوز ضعف صافي ربح السنة السابقة |\n| هامش صافي الربح — 31/12/2025 | 21.2% | محسوب من [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] و[ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01] | صافي الربح ÷ إيرادات التشغيل |\n| هامش صافي الربح — 31/12/2024 | 12.4% | محسوب من [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50] و[ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02] | — |\n| توسع هامش صافي الربح | 8.8 نقطة مئوية | محسوب من [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] و[ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01] و[ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50] و[ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02] | تحسن تشغيلي/ربحية |\n\n### أرقام مرفوضة للاستخدام الحسابي — AMBIGUOUS\n\n- ربحية السهم الأساسية والمخففة — 31/12/2025: **11.93** [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55]\n- ربحية السهم الأساسية والمخففة — 31/12/2024: **4.79** [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56]\n\n**سبب الرفض:** عنوان الصف يذكر \"L.E. / Share\"، بينما سطر وحدة الصفحة يذكر \"L.E.(000)\" [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56]. لذلك لم أحوّل القيم ولم أستخدمها في أي حساب، وبخاصة:\n- لا يوجد مضاعف ربحية (P/E) باستخدام السعر المذكور في السؤال.\n- لا يوجد حساب لنمو ربحية السهم.\n- لا يوجد استنتاج لعدد الأسهم outstanding من صافي الربح.\n\n## الميزانية العمومية والتدفقات النقدية\n\n**لا توجد أي أدلة** عن الأصول، الالتزامات، حقوق الملكية، النقد، الديون، أو التدفقات النقدية التشغيلية. بالتالي لا يمكن الحكم على:\n- مستوى المديونية أو الرافعة المالية.\n- جودة تحويل الأرباح إلى نقد.\n- السيولة والقدرة على خدمة الالتزامات.\n- تغطية الأرباح أو التدفقات النقدية للتوزيعات.\n\n## المخاطر وجودة البيانات\n\n1. **غموض وحدة ربحية السهم** [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56] — يمنع أي تقييم للمضاعف الربحية.\n2. **غياب بيانات الميزانية والتدفقات النقدية** — لا يمكن قياس المخاطر المالية أو الاستدامة المالية.\n3. **غياب أي دليل على التوزيعات النقدية** — هدف الدخل الثابت غير قابل للتحقق من هذه الأدلة.\n4. **نطاق زمني محدود** — المقارنة المتاحة بين 31/12/2025 و31/12/2024 فقط [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02]، فلا يمكن الحكم على استدامة النمو عبر دورة أعمال.\n5. **تكرار في الأدلة دون تعارض** — صافي الربح مكرر في [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] و[ETEL-ETEL_FY2025_EAS_consolidated_en-p6-49] و[ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50] و[ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36]، وربحية السهم مكررة في [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] و[ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56]، وجميعها متسقة.\n6. **السعر السوقي الوارد في نص السؤال** مدخل من المستخدم بلا معرّف دليل، ولم يُستخدم في أي حساب.\n\n## ملاءمة الأدلة مع ملف المستثمر\n\n- **التنمية البسيطة:** مدعومة جزئياً — نمو الإيرادات 30.6% [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02] ونمو صافي الربح 123.3% [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50].\n- **الدخل الثابت:** غير مدعوم — لا يوجد دليل توزيعات نقدية.\n- **تحمل المخاطر المتوسط:** لا يمكن معايرته — بيانات المديونية والسيولة غير متاحة.\n- **الأفق متعدد السنوات:** الأدلة المتاحة تغطي فترة مقارنة واحدة فقط [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-02].\n- **مخاطر التوزيع:** أي تخصيص في سهم واحد يضيف مخاطر تركيز لا يمكن تنويعها داخل الأدلة الحالية.\n\n**ما يمكن تأكيده:** تحسن تشغيلي وربحية قوي في ETEL خلال 31/12/2025 [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-01] [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35].  \n**ما لا يمكن تأكيده:** السلامة المالية، الدخل الثابت، جاذبية السعر، وحجم التخصيص المناسب.  \n**لا توجد توصية شراء أو بيع أو احتفاظ مني؛ هذه التحليلات للوكيل决策.**",
+    "investor": "## Investor-suitability assessment (profile-driven)\n\n**Note on the evidence:** The supplied evidence is company financial-statement data (revenue, net profit, EPS). Those figures do not enter a suitability assessment — suitability is determined by the investor's profile, liquidity position and portfolio structure, not by an issuer's reported results. I therefore do not analyse them below. One data-quality flag for the file: the EPS row is labelled \"L.E. / Share\" but carries a unit line of \"L.E.(000)\"; this is a labelling inconsistency, immaterial to the suitability conclusions here.\n\n### 1. Horizon fit (3–5 years)\n- A 3–5 year horizon is **moderate**: long enough for growth assets to work, short enough that capital loss or illiquidity at the exit point would be costly.\n- It suits a **balanced/income-oriented mix** with a defined growth sleeve. It does **not** suit assets whose value depends on a long holding period, aggressive leverage, or highly volatile single-name exposure.\n- The stated goal (stable income + simple growth) implies the portfolio must produce **distributions/cash flow**, not just price appreciation. Over 3–5 years, a 100% cash portfolio also carries a real \"cash drag\" against the growth half of the goal.\n\n### 2. Liquidity needs and free cash\n- The emergency fund is **separate**, so the EGP 25,000 in the account is not emergency money. That materially raises the amount that can be committed.\n- However, \"stable income\" may mean the investor wants cash from the portfolio itself. A **liquidity buffer** should remain accessible without selling anything, to smooth income and cover any unplanned call on capital inside the horizon.\n- Confirm before committing: that the emergency fund is genuinely ring-fenced, and that no planned goal (home, tuition, medical, etc.) falls inside the 3–5 year window drawing on this EGP 25,000.\n\n### 3. Loss willingness and capacity (both medium)\n- Medium willingness + medium capacity means: **no concentrated single-issuer bet**, no illiquid or hard-to-exit instruments, and no structure whose downside exceeds a moderate drawdown.\n- A single listed equity is a **growth/speculative sleeve**, not an income anchor. If the entire committed amount were placed in one share, the investor would run 100% single-name concentration with no offsetting income asset — inconsistent with a medium risk profile and with the \"stable income\" objective.\n- Suitability therefore points to a **diversified structure**: an income/low-volatility core plus a smaller, capped growth allocation, with issuer diversification.\n\n### 4. Current concentration\n- Portfolio is **100% cash, zero holdings**: no existing equity, issuer, sector or market concentration, and no legacy positions to unwind.\n- The concentration risk today is **cash concentration** (single asset, no income, no growth), not securities concentration.\n- There is also no diversification benefit from existing holdings to preserve, so the portfolio is fully flexible to be structured from scratch.\n\n### 5. What the portfolio allows\n- **Nothing can be sold** — there are no holdings, so no forced-sale, tax-realisation, or exit-liquidity constraints from existing positions.\n- **All EGP 25,000 is free cash** for allocation purposes, subject only to the liquidity buffer noted above.\n- No transaction costs, taxes, custody fees or account restrictions were provided; these would need checking before any commitment is sized.\n\n### 6. How much cash could reasonably be committed\nGiven a separate emergency fund, a 3–5 year horizon, and medium loss tolerance/capacity:\n\n| Approach | Liquid buffer retained | Committable | Illustrative ETEL units at 141.95 EGP |\n|---|---|---|---|\n| Conservative | 10,000 EGP (40%) | 15,000 EGP | 105 shares ≈ 14,905 EGP |\n| Balanced | 7,500 EGP (30%) | 17,500 EGP | 123 shares ≈ 17,460 EGP |\n| Growth-leaning | 5,000 EGP (20%) | 20,000 EGP | 140 shares ≈ 19,873 EGP |\n\n- The **15,000–20,000 EGP** range (60–80% of cash) is the defensible commitment band; retaining **5,000–10,000 EGP** in liquid form preserves flexibility and income smoothing.\n- The share arithmetic above is **granularity illustration only** (whole shares, whole pounds), not a sizing instruction. Note that at 141.95 EGP, the full 25,000 EGP buys only 176 shares (≈24,983 EGP) — so a single-name allocation is feasible in size, which makes the concentration discipline a deliberate choice rather than a practical constraint.\n- Within the committable band, a **single equity should be a minority sleeve** consistent with medium risk tolerance; the balance is better matched to income-oriented, diversified exposure.\n\n### 7. Evidence gaps that bear on suitability\n- **No dividend/payout or distribution record** for ETEL — directly relevant to the \"stable income\" goal and to whether it can serve any income role.\n- **No volatility, beta, or trading-liquidity/turnover data** — needed to judge whether a position can be exited within the 3–5 year horizon without market impact.\n- **No fee, tax, or custody-cost information** for the account or the instrument.\n- **No confirmation of the emergency fund's size and location**, and no statement of whether income is required from this portfolio in year one.\n\n### 8. What would change this assessment\n- If the emergency fund is **not** truly separate, the committable band shrinks sharply toward the 5,000–10,000 EGP range.\n- If the investor needs **income immediately**, the liquid buffer must rise and the growth sleeve must shrink.\n- If actual loss capacity is **below** the stated medium, single-name exposure should be minimal regardless of the horizon.\n\n**Scope:** This is a suitability assessment of the investor and portfolio only. It deliberately does not evaluate ETEL's business or financial performance, and it does not select a buy, hold or sell action — the allocation structure and amount committed remain the decision to be made against the constraints above."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 208.838,
+      "input_tokens": 1373,
+      "output_tokens": 7741,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 109.194,
+      "input_tokens": 1369,
+      "output_tokens": 3138,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 40.866,
+      "input_tokens": 4911,
+      "output_tokens": 1315,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 358.902
+}

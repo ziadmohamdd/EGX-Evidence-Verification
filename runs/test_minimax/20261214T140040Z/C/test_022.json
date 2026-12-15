@@ -1,0 +1,124 @@
+{
+  "case_id": "test_022",
+  "condition": "C",
+  "status": "ok",
+  "proposed": {
+    "action": "keep_cash",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "Telecom Egypt's trailing P/E at the supplied cutoff price is approximately 11.90x: 141.95 EGP per share divided by FY2025 basic and diluted EPS of 11.93 EGP per share. This answers the investor's question, but it is not enough to establish that the shares are fairly priced for a five-year investment. The evidence contains no peer or historical multiple comparison, no forward or 2026 interim earnings, and no balance-sheet, cash-flow, dividend, or business-risk information. Earnings quality, leverage, liquidity, and the sustainability of the FY2025 profit increase therefore cannot be assessed. The FY2025 EPS also carries a unit-label inconsistency: the row says EGP per share while the page-level unit line says L.E.(000). I used the explicit per-share label because it is consistent with FY2025 net profit divided by EPS, but this interpretation remains a data-quality caveat. The FY2024 comparison multiple is 29.63x, showing that the valuation is highly sensitive to the earnings base. Given the investor's goal of finding a fairly priced stock and medium loss tolerance, and the absence of evidence needed for a responsible entry decision, the prudent recommendation is to keep the 25,000 EGP in cash rather than buy. If further evidence later supports a purchase, the 50% concentration limit would cap any ETEL position at 12,500 EGP of the total portfolio value, or 88 shares costing 12,491.60 EGP at the supplied price. This is guidance rather than a guarantee of returns; the principal risks are earnings normalization, multiple compression, and company-specific financial risks that the supplied evidence does not reveal.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL FY2025 basic and diluted earnings per share: 11.93 EGP per share, used as the denominator of the trailing P/E calculation."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL FY2024 basic and diluted earnings per share: 4.79 EGP per share, used for the FY2024 comparison P/E of 29.63x."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "ETEL FY2025 net profit for the year: 22,578,063,000 EGP, used as a consistency check on the FY2025 EPS interpretation."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36",
+        "stated_value": 10111328000.0,
+        "statement": "ETEL FY2024 net profit for the year: 10,111,328,000 EGP, used for the year-on-year earnings comparison."
+      }
+    ],
+    "unused_figures": [
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-49",
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50"
+    ],
+    "limitations": [
+      "The share price of 141.95 EGP per share was supplied in the prompt and has no evidence ID, so it could not be independently reconciled.",
+      "The EPS row's page-level unit line reads L.E.(000), which conflicts with its explicit L.E./Share label; the per-share interpretation was used, and the literal thousands reading was not used.",
+      "No peer or historical valuation comparison, forward earnings, 2026 interim results, balance-sheet, cash-flow, dividend, or risk evidence was supplied, so fair value and earnings sustainability cannot be established.",
+      "The P/E is trailing on FY2025 earnings and is sensitive to the earnings base: 11.90x on FY2025 EPS versus 29.63x on FY2024 EPS."
+    ]
+  },
+  "final": {
+    "action": "keep_cash",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "Telecom Egypt's trailing P/E at the supplied cutoff price is approximately 11.90x: 141.95 EGP per share divided by FY2025 basic and diluted EPS of 11.93 EGP per share. This answers the investor's question, but it is not enough to establish that the shares are fairly priced for a five-year investment. The evidence contains no peer or historical multiple comparison, no forward or 2026 interim earnings, and no balance-sheet, cash-flow, dividend, or business-risk information. Earnings quality, leverage, liquidity, and the sustainability of the FY2025 profit increase therefore cannot be assessed. The FY2025 EPS also carries a unit-label inconsistency: the row says EGP per share while the page-level unit line says L.E.(000). I used the explicit per-share label because it is consistent with FY2025 net profit divided by EPS, but this interpretation remains a data-quality caveat. The FY2024 comparison multiple is 29.63x, showing that the valuation is highly sensitive to the earnings base. Given the investor's goal of finding a fairly priced stock and medium loss tolerance, and the absence of evidence needed for a responsible entry decision, the prudent recommendation is to keep the 25,000 EGP in cash rather than buy. If further evidence later supports a purchase, the 50% concentration limit would cap any ETEL position at 12,500 EGP of the total portfolio value, or 88 shares costing 12,491.60 EGP at the supplied price. This is guidance rather than a guarantee of returns; the principal risks are earnings normalization, multiple compression, and company-specific financial risks that the supplied evidence does not reveal.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55",
+        "stated_value": 11.93,
+        "statement": "ETEL FY2025 basic and diluted earnings per share: 11.93 EGP per share, used as the denominator of the trailing P/E calculation."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56",
+        "stated_value": 4.79,
+        "statement": "ETEL FY2024 basic and diluted earnings per share: 4.79 EGP per share, used for the FY2024 comparison P/E of 29.63x."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35",
+        "stated_value": 22578063000.0,
+        "statement": "ETEL FY2025 net profit for the year: 22,578,063,000 EGP, used as a consistency check on the FY2025 EPS interpretation."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36",
+        "stated_value": 10111328000.0,
+        "statement": "ETEL FY2024 net profit for the year: 10,111,328,000 EGP, used for the year-on-year earnings comparison."
+      }
+    ],
+    "unused_figures": [
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-49",
+      "ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50"
+    ],
+    "limitations": [
+      "The share price of 141.95 EGP per share was supplied in the prompt and has no evidence ID, so it could not be independently reconciled.",
+      "The EPS row's page-level unit line reads L.E.(000), which conflicts with its explicit L.E./Share label; the per-share interpretation was used, and the literal thousands reading was not used.",
+      "No peer or historical valuation comparison, forward earnings, 2026 interim results, balance-sheet, cash-flow, dividend, or risk evidence was supplied, so fair value and earnings sustainability cannot be established.",
+      "The P/E is trailing on FY2025 earnings and is sensitive to the earnings base: 11.90x on FY2025 EPS versus 29.63x on FY2024 EPS."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 25000.0,
+    "currency": "EGP",
+    "holdings": []
+  },
+  "verifier": null,
+  "reports": {
+    "financial": "## Answer: trailing P/E ≈ **11.90×**\n\n**Calculation:** 141.95 EGP ÷ 11.93 EGP/share = **11.8986× ≈ 11.90×** (FY2025 basic and diluted EPS, the latest annual earnings figure in evidence).\n\n### Claims (all monetary figures in whole pounds)\n\n| Claim | Value | Evidence |\n|---|---|---|\n| Share price at cutoff 18/11/2026 | 141.95 EGP/share | Prompt-supplied price (no evidence ID issued) |\n| FY2025 basic & diluted EPS | 11.93 EGP/share | [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] |\n| FY2024 basic & diluted EPS | 4.79 EGP/share | [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56] |\n| FY2025 net profit for the year | 22,578,063,000 EGP | [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] (duplicate, identical: [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-49]) |\n| FY2024 net profit for the year | 10,111,328,000 EGP | [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36] (duplicate, identical: [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-50]) |\n\n### Supporting profitability and growth (derived from the claims above)\n\n- Net profit growth FY2025 vs FY2024: **+123.29%** (22,578,063,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35] vs 10,111,328,000 EGP [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-36]).\n- EPS growth FY2025 vs FY2024: **+149.06%** (11.93 EGP/share [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55] vs 4.79 EGP/share [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-56]).\n- Cross-check: implied weighted-average share count from net profit ÷ EPS is ~1,892,545,096 shares (FY2025) vs ~2,110,924,427 shares (FY2024), i.e. ~10.35% fewer implied shares. At 141.95 EGP/share this implies a market capitalisation of ~268,646,776,377 EGP, and 268,646,776,377 ÷ 22,578,063,000 EGP = 11.90×, consistent with the direct EPS calculation.\n\n### Data-quality flags and limitations\n\n1. **Unit-label inconsistency on the EPS row (interpreted, not a conflicting value):** the EPS row carries the page-level unit line \"L.E.(000)\" while the row label itself states \"(L.E. / Share)\" [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-55]. I applied the explicit per-share row label to EPS (11.93 EGP/share) and the page unit line to the statement's monetary amounts (22,578,063 thousand EGP → 22,578,063,000 EGP) [ETEL-ETEL_FY2025_EAS_consolidated_en-p6-35]. Applying \"L.E.(000)\" literally to EPS would imply 11,930 EGP/share and a 0.0119× ratio, which contradicts the row label and is not credible for a listed share.\n2. **EPS growth exceeds net-profit growth** (+149.06% vs +123.29%), implying a ~10.35% fall in the implied weighted-average share count. The evidence does not disclose profit attributable to shareholders versus total net profit, so the implied share counts above are **derived and not reliable**; the divergence is unexplained by the evidence provided.\n3. **Price is not report-verified:** 141.95 EGP comes from the prompt at the 18/11/2026 cutoff, with no evidence ID, so it cannot be reconciled to an audited source.\n4. **Trailing, not forward:** the price is dated ~11 months after the 31/12/2025 year-end, and no 2026 interim earnings evidence is supplied, so no forward or current-twelve-month P/E can be computed.\n5. **No balance-sheet, cash-flow, dividend, or risk evidence** was provided, so earnings quality, leverage, liquidity, and the sustainability of the FY2025 profit step-up cannot be assessed from this evidence set.\n6. Duplicate evidence IDs for the same net-profit rows carry identical values, so there is no conflict to resolve.\n\nNo action recommendation is made here; the ratio above is provided for the decision agent.",
+    "investor": "## Telecom Egypt (ETEL) — P/E at the cutoff price\n\n**Trailing P/E ≈ 11.90x** (price 141.95 EGP ÷ FY2025 EPS 11.93 EGP/share)\n\n| Input | Figure |\n|---|---|\n| Price per share (18 Nov 2026 cutoff) | 141.95 EGP |\n| FY2025 basic & diluted EPS (year ended 31/12/2025) | 11.93 EGP/share |\n| **P/E** | **11.90x** |\n\nFor reference only, the same price against FY2024 EPS of 4.79 EGP/share gives **29.63x** — i.e. the multiple has compressed sharply on the FY2025 earnings step-up.\n\n**Unit note:** the EPS row is labelled \"L.E. / Share\" while the page's unit line reads \"L.E.(000)\". The per-share reading is the correct one: FY2025 net profit of 22,578,063 thousand EGP (22,578,063,000 EGP) divided by 11.93 EGP/share implies ~1.893bn shares outstanding, which is internally consistent. The unit line is a generic table artifact.\n\n### Claims (whole EGP)\n- Net profit, FY2025: 22,578,063,000 EGP\n- Net profit, FY2024: 10,111,328,000 EGP\n- EPS, FY2025: 11.93 EGP per share\n- EPS, FY2024: 4.79 EGP per share\n- Share price at cutoff: 141.95 EGP per share\n- Implied trailing P/E: 11.90x\n\n## Investor-suitability considerations\n\n**Horizon (5 years).** A P/E is a point-in-time multiple. Over a 5-year holding period, earnings delivery and any re-rating of the multiple will dominate the starting multiple, so 11.90x is an entry anchor rather than a 5-year return driver. It also does not, on its own, establish that the stock is \"fairly priced\" — that requires peer/historical multiple comparison and growth assessment, which is outside my remit here.\n\n**Liquidity.** The emergency fund is held separately, so the 25,000 EGP in this account appears free of near-term cash claims. There are no holdings to liquidate, so this cash is the only source of funding available.\n\n**Loss tolerance and capacity (medium/medium).** A single-stock position can draw down heavily. Illustration: if ETEL fell 50% to ~71 EGP, a full-cash commitment of 24,983 EGP would be worth ~12,492 EGP — a ~12,492 EGP loss, or half the account. Whether that is tolerable depends on the investor's other assets and income, which aren't in the profile.\n\n**Concentration.** The portfolio is currently 100% cash / 0% invested. Any commitment to ETEL alone would move concentration from zero to 100% of invested assets — the largest possible concentration step, in a name with no offsetting holdings.\n\n**Cash that could reasonably be committed.** The ceiling is the full 25,000 EGP (176 shares at 141.95 EGP = 24,983.20 EGP). Sizing illustrations against concentration caps:\n\n| Illustrative cap on invested assets | Cash | Whole shares at 141.95 EGP | Cost |\n|---|---|---|---|\n| 100% | 25,000 EGP | 176 | 24,983.20 EGP |\n| 50% | 12,500 EGP | 88 | 12,491.60 EGP |\n| 25% | 6,250 EGP | 44 | 6,245.80 EGP |\n| 10% | 2,500 EGP | 17 | 2,413.15 EGP |\n\nThe trade-off is explicit: the full 25,000 EGP maximises exposure to a fairly priced single stock but leaves the account with no diversification and no cash buffer beyond the separate emergency fund; smaller commitments preserve optionality and limit the damage from a single-name drawdown, consistent with medium loss tolerance.\n\n**Caveats.** The P/E uses FY2025 annual EPS, the latest annual figure in the evidence; any 2026 interim results are not reflected. P/E is also sensitive to the earnings base chosen (11.90x on FY2025 vs 29.63x on FY2024). I have not assessed the company's financials and am not recommending a buy, sell, or sizing decision."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 139.874,
+      "input_tokens": 1152,
+      "output_tokens": 6021,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 80.763,
+      "input_tokens": 1148,
+      "output_tokens": 3393,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 17.905,
+      "input_tokens": 3475,
+      "output_tokens": 920,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 238.545
+}

@@ -1,0 +1,118 @@
+{
+  "case_id": "test_019",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "COMI",
+    "shares": 0,
+    "explanation": "CIB's 2025 net profit cannot be calculated reliably from the supplied evidence because the 2025 figure is marked AMBIGUOUS due to digits hidden by a fold in the scanned page. The verified 2024 net profit is 55,256,732 EGP, but the 2025 figure is excluded from all calculations, so it is not possible to determine whether growth exceeded 30% or decide how many additional shares to buy. The verified basic earnings-per-share figures of 18.25 EGP for 2025 and 14.72 EGP for 2024 do not resolve this ambiguity: although they suggest growth of approximately 24.0%, the report's unit line applies to the financial-statement amounts and does not clearly establish the unit of the per-share row, so using them as a substitute would be unsafe. No additional purchase is recommended until the 2025 net profit is confirmed. This is guidance rather than a guarantee; the investor should also consider that COMI would already represent 39.0% of the portfolio after the proposed purchase, and any future buy must respect the 50% single-company limit.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732.0,
+        "statement": "COMI net profit for the year ended December 31, 2024 was 55,256,732 EGP."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "COMI's reported basic figure for 2025 was 18.25, as printed; its unit is not clearly established by the page's financial-statement unit line."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-40",
+        "stated_value": 14.72,
+        "statement": "COMI's reported basic figure for 2024 was 14.72, as printed; its unit is not clearly established by the page's financial-statement unit line."
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-33: 2025 net profit of 82,258,815 EGP is marked AMBIGUOUS because digits are hidden by a fold. It is excluded from the growth calculation, so the 2025 growth rate and the 30% threshold test cannot be established."
+    ],
+    "limitations": [
+      "The 2025 net profit needs to be verified from an legible copy of the statement before a responsible purchase decision can be made.",
+      "The evidence does not provide a valuation, cash-flow, dividend, or risk assessment sufficient to justify adding to COMI independently of the profit-growth test."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "COMI",
+    "shares": 0,
+    "explanation": "The recommendation remains insufficient_evidence because the 2025 net-profit figure is marked AMBIGUOUS and cannot be used in a calculation. The verified 2024 net profit is 55,256,732 EGP thousands, equivalent to 55,256,732,000 EGP. The verified basic figures are 18.25 for 2025 and 14.72 for 2024, but the page's unit line does not clearly establish their unit, so they cannot safely substitute for the ambiguous net-profit figure. Consequently, the 2025 net-profit growth rate and the investor's more-than-30% condition cannot be established from the supplied evidence, and no additional shares should be bought on that condition. The current COMI holding is valued at 12,800 EGP, and total portfolio value is 32,800 EGP, making COMI approximately 39.0% of the portfolio. A purchase would also have to respect the 50% single-company limit. This is guidance, not a guarantee of returns; the investor should obtain a legible copy of the 2025 statement and consider valuation, cash-flow, dividend, and risk evidence before adding to the position.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "COMI net profit for the year ended December 31, 2024 was 55,256,732 EGP thousands, equivalent to 55,256,732,000 EGP."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "COMI's reported basic figure for 2025 was 18.25, as printed; the page's financial-statement unit line does not clearly establish the unit of this per-share row."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-40",
+        "stated_value": 14.72,
+        "statement": "COMI's reported basic figure for 2024 was 14.72, as printed; the page's financial-statement unit line does not clearly establish the unit of this per-share row."
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-33: the printed 2025 net-profit amount of 82,258,815 EGP thousands is marked AMBIGUOUS because digits are hidden by a fold. It is excluded from all calculations, so the 2025 net-profit growth rate and the more-than-30% threshold test cannot be established."
+    ],
+    "limitations": [
+      "The 2025 net profit must be verified from a legible copy of the financial statement before the growth condition can be tested responsibly.",
+      "The evidence does not provide valuation, cash-flow, dividend, or broader risk information sufficient to justify adding to COMI independently of the unresolved profit-growth test."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 100
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "rule": "value_mismatch",
+        "detail": "stated 5.52567e+07 but evidence 'Net profit for the year' is 5.52567e+10 [| Net profit for the year | | 82,258,815 | 55,256,732 | | unit: (All amounts are shown in EGP thousands)] (looks like a scale error by 1000)"
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "rule": "text_value_mismatch",
+        "detail": "the explanation states \"55,256,732\" but evidence 'Net profit for the year' is 5.52567e+10 [| Net profit for the year | | 82,258,815 | 55,256,732 | | unit: (All amounts are shown in EGP thousands)] (looks like a scale error by 1000)"
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 102.949,
+      "input_tokens": 1208,
+      "output_tokens": 659,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "single_agent_revision",
+      "seconds": 86.685,
+      "input_tokens": 2142,
+      "output_tokens": 697,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 189.638
+}

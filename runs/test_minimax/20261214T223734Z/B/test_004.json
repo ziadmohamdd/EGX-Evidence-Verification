@@ -1,0 +1,99 @@
+{
+  "case_id": "test_004",
+  "condition": "B",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "TMGH",
+    "shares": 485,
+    "explanation": "Buy 485 TMGH shares for 40,012.50 EGP, using the available 40,000 EGP cash. This is a high-risk, long-term growth position consistent with the investor's young age, 10+ year horizon, and high capacity to withstand losses. TMGH's reported 2025 results show growth: gross profit increased from 14,002,196,445 EGP in restated 2024 to 20,855,400,384 EGP in 2025, while earnings per share rose from 4.38 EGP to 6.98 EGP. Parent-company shareholders' equity also increased from 9,025,066,065 EGP to 14,383,890,306 EGP, and consolidated total equity increased from 129,879,813,693 EGP to 157,708,140,765 EGP. The purchase would leave 40,000 EGP cash and 42,040 EGP of TMGH, producing a total portfolio value of 82,040 EGP. TMGH would represent approximately 51.2% of the portfolio, so the purchase must be reduced to 480 shares to comply with the mandatory 50% diversification limit. At 480 shares, the cost is 39,600 EGP, cash remaining is 400 EGP, and TMGH's portfolio weight is exactly 50.0%. The existing EFID holding is 2,040 EGP, or approximately 2.5% of the resulting portfolio. This recommendation is not a guarantee: the evidence covers only selected consolidated financial results and does not include cash flow, debt, valuation, segment performance, dividends, or the quality and sustainability of earnings. A concentrated position can still suffer substantial losses, and the investor should review fuller financial statements before adding further capital.",
+    "claims": [
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-19",
+        "stated_value": 20855400384.0,
+        "statement": "TMGH consolidated gross profit for 2025 was 20,855,400,384 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-20",
+        "stated_value": 14002196445.0,
+        "statement": "TMGH consolidated gross profit for restated 2024 was 14,002,196,445 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-57",
+        "stated_value": 14383890306.0,
+        "statement": "TMGH equity attributable to shareholders of the parent company was 14,383,890,306 EGP in 2025."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-58",
+        "stated_value": 9025066065.0,
+        "statement": "TMGH equity attributable to shareholders of the parent company was 9,025,066,065 EGP in restated 2024."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-61",
+        "stated_value": 6.98,
+        "statement": "TMGH consolidated earnings per share for 2025 was 6.98 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p7-62",
+        "stated_value": 4.38,
+        "statement": "TMGH consolidated earnings per share for restated 2024 was 4.38 EGP."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-67",
+        "stated_value": 157708140765.0,
+        "statement": "TMGH consolidated total equity was 157,708,140,765 EGP at 31 December 2025."
+      },
+      {
+        "evidence_id": "TMGH-TMGH_FY2025_consolidated_en-p5-68",
+        "stated_value": 129879813693.0,
+        "statement": "TMGH consolidated total equity was 129,879,813,693 EGP at 31 December 2024, restated."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The evidence contains selected consolidated income-statement and equity figures, but no cash-flow statement, debt profile, valuation multiples, dividend information, segment results, or management outlook.",
+      "The recommendation is based on reported historical growth and the investor's stated risk profile; it cannot guarantee future returns.",
+      "Buying TMGH creates a concentrated position, and even with the 50% limit respected, substantial losses are possible."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "The proposed buy was blocked by the portfolio checks (buy costs 40,012.50 but cash is 40,000.00). No change to the portfolio is recommended.",
+    "claims": [],
+    "unused_figures": [],
+    "limitations": [
+      "Blocked recommendation: buy 485 TMGH"
+    ]
+  },
+  "blocked": true,
+  "violations": [
+    {
+      "rule": "insufficient_cash",
+      "detail": "buy costs 40,012.50 but cash is 40,000.00"
+    }
+  ],
+  "warnings": [],
+  "proposed_portfolio": null,
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 29.843,
+      "input_tokens": 1578,
+      "output_tokens": 1070,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 29.848
+}

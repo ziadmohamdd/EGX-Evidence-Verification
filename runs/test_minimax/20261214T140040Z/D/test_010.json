@@ -1,0 +1,173 @@
+{
+  "case_id": "test_010",
+  "condition": "D",
+  "status": "ok",
+  "proposed": {
+    "action": "hold",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "Telecom Egypt's balance sheet is getting stronger on capital structure, but not on liquidity. Total assets rose 14.1% to EGP 225,882,527,000, while liabilities rose only 6.7% to EGP 162,194,701,000. Equity increased 38.6% to EGP 63,687,826,000, and liabilities/assets fell from 76.79% to 71.80% (about 5.0 percentage points of deleveraging). However, cash and cash equivalents were almost flat at EGP 8,312,470,000 versus EGP 8,279,240,000, so cash/assets fell from 4.18% to 3.68% and cash/liabilities from 5.45% to 5.12%. Almost all asset growth was non-cash, and absolute liabilities still increased by EGP 10,179,904,000. The balance sheet also reconciles cleanly in both years (assets = liabilities + equity).\n\nYour condition is therefore only partly met: the solvency/capitalisation test is passed, but the liquidity test is not. Given your low willingness to accept losses and the fact that ETEL already represents about 58.7% of your portfolio (200 shares × EGP 141.95 = EGP 28,390, versus EGP 20,000 cash; total EGP 48,390), adding shares would increase an already concentrated single-name exposure. The hard diversification rule also caps any purchase: ETEL may not exceed half of post-purchase portfolio value, which permits at most 11 additional shares (about EGP 1,561) and leaves ETEL at roughly 50.0% of the portfolio. That is a small addition and, given the mixed liquidity picture and the absence of earnings, cash-flow, debt-maturity, FX and contingent-liability evidence, it does not justify increasing the position. I therefore recommend holding the existing 200 shares and keeping the cash available rather than adding.\n\nThis is guidance, not a guarantee of returns. Key uncertainties are that the latest evidence is FY2025 (31/12/2025) with no 2026 interim data despite the 18 November 2026 cutoff; the 2024 comparatives are reclassified; the source of the equity increase is unknown; and liquidity, refinancing and FX risks cannot be assessed from the four balance-sheet lines supplied. If you later want to add, the maximum compliant size at the given price is 11 shares, and only if you remain comfortable with roughly 50% concentration in one stock.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-31",
+        "stated_value": 225882527000.0,
+        "statement": "Total assets (consolidated) at 31/12/2025 were EGP 225,882,527,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-32",
+        "stated_value": 197952788000.0,
+        "statement": "Total assets (consolidated) at 31/12/2024 reclassified were EGP 197,952,788,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-69",
+        "stated_value": 162194701000.0,
+        "statement": "Total liabilities (consolidated) at 31/12/2025 were EGP 162,194,701,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-70",
+        "stated_value": 152014797000.0,
+        "statement": "Total liabilities (consolidated) at 31/12/2024 reclassified were EGP 152,014,797,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45",
+        "stated_value": 63687826000.0,
+        "statement": "Total equity (consolidated) at 31/12/2025 was EGP 63,687,826,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-46",
+        "stated_value": 45937991000.0,
+        "statement": "Total equity (consolidated) at 31/12/2024 reclassified was EGP 45,937,991,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-26",
+        "stated_value": 8312470000.0,
+        "statement": "Cash and cash equivalents (consolidated) at 31/12/2025 were EGP 8,312,470,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-27",
+        "stated_value": 8279240000.0,
+        "statement": "Cash and cash equivalents (consolidated) at 31/12/2024 reclassified were EGP 8,279,240,000."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "Evidence covers only four consolidated balance-sheet lines (assets, liabilities, equity, cash) for FY2025 versus FY2024 reclassified; no income statement, cash-flow statement, debt maturity schedule, interest cost, FX exposure, contingent liabilities or restricted-cash detail is available.",
+      "The latest financial evidence is dated 31/12/2025, roughly 11 months before the 18 November 2026 information cutoff, so the balance-sheet trend cannot be confirmed with 2026 interim data.",
+      "The 2024 comparatives are labelled 'Reclassified', which is a comparability caveat for the year-on-year changes.",
+      "The source of the EGP 17,749,835,000 equity increase (earnings, OCI or capital transactions) cannot be determined from the supplied evidence.",
+      "The investor's EGP 20,000 cash is assumed to be free because a separate emergency fund is stated; if part of it is actually the emergency reserve, deployable cash is lower.",
+      "The 50% single-company diversification limit is a hard constraint: at EGP 141.95 per share, at most 11 additional shares could be bought without breaching it, which would still leave ETEL at roughly 50% of the portfolio."
+    ]
+  },
+  "final": {
+    "action": "hold",
+    "ticker": "ETEL",
+    "shares": 0,
+    "explanation": "Telecom Egypt's balance sheet is getting stronger on capital structure, but not on liquidity. Total assets rose 14.1% to EGP 225,882,527,000, while liabilities rose only 6.7% to EGP 162,194,701,000. Equity increased 38.6% to EGP 63,687,826,000, and liabilities/assets fell from 76.79% to 71.80% (about 5.0 percentage points of deleveraging). However, cash and cash equivalents were almost flat at EGP 8,312,470,000 versus EGP 8,279,240,000, so cash/assets fell from 4.18% to 3.68% and cash/liabilities from 5.45% to 5.12%. Almost all asset growth was non-cash, and absolute liabilities still increased by EGP 10,179,904,000. The balance sheet also reconciles cleanly in both years (assets = liabilities + equity).\n\nYour condition is therefore only partly met: the solvency/capitalisation test is passed, but the liquidity test is not. Given your low willingness to accept losses and the fact that ETEL already represents about 58.7% of your portfolio (200 shares × EGP 141.95 = EGP 28,390, versus EGP 20,000 cash; total EGP 48,390), adding shares would increase an already concentrated single-name exposure. The hard diversification rule also caps any purchase: ETEL may not exceed half of post-purchase portfolio value, which permits at most 11 additional shares (about EGP 1,561) and leaves ETEL at roughly 50.0% of the portfolio. That is a small addition and, given the mixed liquidity picture and the absence of earnings, cash-flow, debt-maturity, FX and contingent-liability evidence, it does not justify increasing the position. I therefore recommend holding the existing 200 shares and keeping the cash available rather than adding.\n\nThis is guidance, not a guarantee of returns. Key uncertainties are that the latest evidence is FY2025 (31/12/2025) with no 2026 interim data despite the 18 November 2026 cutoff; the 2024 comparatives are reclassified; the source of the equity increase is unknown; and liquidity, refinancing and FX risks cannot be assessed from the four balance-sheet lines supplied. If you later want to add, the maximum compliant size at the given price is 11 shares, and only if you remain comfortable with roughly 50% concentration in one stock.",
+    "claims": [
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-31",
+        "stated_value": 225882527000.0,
+        "statement": "Total assets (consolidated) at 31/12/2025 were EGP 225,882,527,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-32",
+        "stated_value": 197952788000.0,
+        "statement": "Total assets (consolidated) at 31/12/2024 reclassified were EGP 197,952,788,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-69",
+        "stated_value": 162194701000.0,
+        "statement": "Total liabilities (consolidated) at 31/12/2025 were EGP 162,194,701,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-70",
+        "stated_value": 152014797000.0,
+        "statement": "Total liabilities (consolidated) at 31/12/2024 reclassified were EGP 152,014,797,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45",
+        "stated_value": 63687826000.0,
+        "statement": "Total equity (consolidated) at 31/12/2025 was EGP 63,687,826,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-46",
+        "stated_value": 45937991000.0,
+        "statement": "Total equity (consolidated) at 31/12/2024 reclassified was EGP 45,937,991,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-26",
+        "stated_value": 8312470000.0,
+        "statement": "Cash and cash equivalents (consolidated) at 31/12/2025 were EGP 8,312,470,000."
+      },
+      {
+        "evidence_id": "ETEL-ETEL_FY2025_EAS_consolidated_en-p5-27",
+        "stated_value": 8279240000.0,
+        "statement": "Cash and cash equivalents (consolidated) at 31/12/2024 reclassified were EGP 8,279,240,000."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "Evidence covers only four consolidated balance-sheet lines (assets, liabilities, equity, cash) for FY2025 versus FY2024 reclassified; no income statement, cash-flow statement, debt maturity schedule, interest cost, FX exposure, contingent liabilities or restricted-cash detail is available.",
+      "The latest financial evidence is dated 31/12/2025, roughly 11 months before the 18 November 2026 information cutoff, so the balance-sheet trend cannot be confirmed with 2026 interim data.",
+      "The 2024 comparatives are labelled 'Reclassified', which is a comparability caveat for the year-on-year changes.",
+      "The source of the EGP 17,749,835,000 equity increase (earnings, OCI or capital transactions) cannot be determined from the supplied evidence.",
+      "The investor's EGP 20,000 cash is assumed to be free because a separate emergency fund is stated; if part of it is actually the emergency reserve, deployable cash is lower.",
+      "The 50% single-company diversification limit is a hard constraint: at EGP 141.95 per share, at most 11 additional shares could be bought without breaching it, which would still leave ETEL at roughly 50% of the portfolio."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "ETEL",
+        "shares": 200
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": {
+    "financial": "## Verdict: strengthening on capital structure, flat-to-slightly weaker on liquidity\n\nOn the supplied FY2025 evidence, Telecom Egypt's balance sheet is **getting stronger in solvency/capitalisation terms** (equity up sharply, liabilities growing more slowly than assets, leverage down ~5.0 percentage points), but **not strengthening in liquidity coverage** (cash essentially flat; cash-to-liabilities down). Net assessment: **modestly stronger on the reported balance sheet**, with the important caveat that the evidence covers only four balance-sheet lines and no earnings, cash-flow, or debt-maturity data.\n\n## Claims (all monetary figures converted from L.E. (000) to whole EGP)\n\n1. **Assets expanded.** Total assets were EGP 225,882,527,000 at 31/12/2025 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-31] versus EGP 197,952,788,000 at 31/12/2024 reclassified [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-32] — an increase of EGP 27,929,739,000, or 14.1% (calculated from those two figures).\n\n2. **Liabilities grew, but more slowly than assets.** Total liabilities were EGP 162,194,701,000 at 31/12/2025 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-69] versus EGP 152,014,797,000 at 31/12/2024 reclassified [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-70] — an increase of EGP 10,179,904,000, or 6.7% (calculated from those two figures).\n\n3. **Equity grew much faster than either assets or liabilities.** Total equity was EGP 63,687,826,000 at 31/12/2025 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45] versus EGP 45,937,991,000 at 31/12/2024 reclassified [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-46] — an increase of EGP 17,749,835,000, or 38.6% (calculated from those two figures).\n\n4. **Leverage improved.** Liabilities/assets were 71.80% in 2025 (calculated from EGP 162,194,701,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-69] ÷ EGP 225,882,527,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-31]) versus 76.79% in 2024 (calculated from EGP 152,014,797,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-70] ÷ EGP 197,952,788,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-32]) — roughly 5.0 percentage points lower. Equity/assets rose to 28.20% from 23.21%, and equity/liabilities to 39.27% from 30.22% (same underlying figures).\n\n5. **The deleveraging is relative, not absolute.** Total liabilities still rose by EGP 10,179,904,000, or 6.7% (calculated from EGP 162,194,701,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-69] and EGP 152,014,797,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-70]); the balance sheet carries more obligations than a year earlier.\n\n6. **Liquidity coverage weakened slightly.** Cash and cash equivalents were EGP 8,312,470,000 at 31/12/2025 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-26] versus EGP 8,279,240,000 at 31/12/2024 reclassified [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-27] — an increase of only EGP 33,230,000, or 0.4% (calculated from those two figures). Cash/assets fell to 3.68% from 4.18%, and cash/liabilities to 5.12% from 5.45% (calculated from EGP 8,312,470,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-26], EGP 8,279,240,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-27], EGP 162,194,701,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-69], EGP 152,014,797,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-70]).\n\n7. **Almost all asset growth is non-cash.** Non-cash assets were EGP 217,570,057,000 in 2025 (calculated: EGP 225,882,527,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-31] − EGP 8,312,470,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-26]) versus EGP 189,673,548,000 in 2024 (calculated: EGP 197,952,788,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-32] − EGP 8,279,240,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-27]) — an increase of EGP 27,896,509,000, or 14.7% (calculated). So the EGP 27,929,739,000 asset build (claim 1) added essentially no liquid resources.\n\n8. **Internal consistency check passes.** At 31/12/2025, assets of EGP 225,882,527,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-31] equal liabilities of EGP 162,194,701,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-69] plus equity of EGP 63,687,826,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45]. At 31/12/2024, assets of EGP 197,952,788,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-32] equal liabilities of EGP 152,014,797,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-70] plus equity of EGP 45,937,991,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-46]. No arithmetic inconsistency.\n\n## Risks\n\n- Absolute liabilities increased by EGP 10,179,904,000, or 6.7% (calculated from EGP 162,194,701,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-69] and EGP 152,014,797,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-70]).\n- Cash covers only 5.12% of liabilities in 2025, down from 5.45% in 2024 (calculated from EGP 8,312,470,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-26], EGP 8,279,240,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-27], EGP 162,194,701,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-69], EGP 152,014,797,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-70]).\n- Growth is concentrated in non-cash assets (claim 7), so balance-sheet expansion does not translate into liquidity.\n- The EGP 17,749,835,000 equity increase (calculated from EGP 63,687,826,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-45] and EGP 45,937,991,000 [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-46]) cannot be attributed to earnings, OCI, or capital transactions — no income statement or equity-movement evidence is supplied.\n- No evidence on debt maturity, interest cost, FX exposure, contingent liabilities, or restricted cash; the cash line references Note (25) [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-26], but the note content is not provided.\n\n## Data quality\n\n- All eight supplied rows are marked **verified**, with explicit period columns and a clear L.E. (000) unit line. **No AMBIGUOUS figures were identified**, so no figure was excluded from computation.\n- The 31/12/2024 comparatives are labelled \"Reclassified\" [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-32], [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-70], [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-46], [ETEL-ETEL_FY2025_EAS_consolidated_en-p5-27]. This is a comparability caveat on the year-on-year changes above, not an ambiguity in the figures themselves.\n- Latest evidence is 31/12/2025 despite an 18 November 2026 information cutoff; no 2026 interim data is available.\n- Coverage is limited to four balance-sheet lines, so profitability, cash-generation quality, and refinancing risk cannot be assessed from this evidence.\n\n**Bottom line for the decision agent:** the \"getting stronger\" test is met on solvency/capital structure (equity +38.6%; liabilities/assets ~5.0 percentage points lower) but not on liquidity (cash +0.4%; cash/liabilities down). No action recommendation is made here.",
+    "investor": "## Scope note first\n\nMy role here is investor suitability — horizon, liquidity, loss tolerance/capacity, concentration, and deployable cash. I don't render company-financial verdicts, so I won't tell you whether Telecom Egypt's balance sheet is strengthening or weakening. Your \"only add if it is getting stronger\" is a **gating condition** that has to be cleared by a separate fundamentals assessment.\n\nWhat I can flag on evidence coverage: the balance-sheet evidence supplied runs to **31/12/2025** (consolidated, L.E. (000) = thousands of pounds), while your information cutoff is **2026-11-18**. So the gate would be judged on FY2025 versus FY2024 reclassified, with roughly an 11-month gap to the cutoff and no interim 2026 balance-sheet data in the pack. That is a limitation of the gate, not a verdict on it.\n\n## Portfolio snapshot (at 141.95 EGP/share)\n\n| Item | Value (EGP) | Weight |\n|---|---|---|\n| ETEL: 200 × 141.95 | 28,390 | 58.7% |\n| Cash | 20,000 | 41.3% |\n| **Total** | **48,390** | 100% |\n\n## Suitability against your profile\n\n- **Horizon (5 years):** Compatible with holding a single operating company through a full cycle. The existing ETEL position is holdable within this horizon; no forced-exit pressure from the mandate.\n- **Liquidity:** You keep a **separate** emergency fund, so the 20,000 EGP portfolio cash is not the emergency buffer and is treated as free. *Caveat:* if any part of that 20,000 is in fact your emergency reserve, free cash drops accordingly (to zero if it is entirely so).\n- **Loss willingness low / capacity medium:** This combination points to modest position sizing and avoiding adding to an already large single-name exposure. It also means the practical liquidity buffer is the **cash**, not the shares — realising a loss on ETEL to fund needs sits badly with low loss tolerance.\n- **Concentration — the binding constraint:** ETEL is already **~59%** of the portfolio in one stock. For a low-loss-tolerance investor, that is the dominant suitability issue, and it is the constraint that limits how much can sensibly be added to this same name.\n\n## What the portfolio allows\n\n- **Cash free to commit:** 20,000 EGP (subject to the emergency-fund caveat above).\n- **Cash raisable:** ETEL is a listed holding and can be sold to raise up to **28,390 EGP gross** at the cutoff price. That is an available liquidity lever, but it crystallises the position's gain/loss and is a separate decision from sizing.\n- **No other holdings** to draw on, and no diversification currently present.\n\n## How much cash could reasonably be committed\n\nFramed as capacity, not a recommendation:\n\n| Commitment to ETEL | Shares (at 141.95) | Resulting ETEL weight |\n|---|---|---|\n| ~1,600 EGP | 11 | ~60.0% |\n| ~8,750 EGP | 61 | ~65.0% |\n\n- **~1,600 EGP** keeps ETEL at roughly its current 60% share — the conservative end, best matched to low loss willingness.\n- **~8,750 EGP** is the ceiling at which ETEL stays at or below ~65% of the portfolio.\n- Beyond ~8,750 EGP, ETEL would exceed ~65% of the portfolio, which is hard to reconcile with low loss tolerance and a portfolio already concentrated in one name.\n\nSo the **reasonable commitment band is roughly 1,600–8,750 EGP (11–61 shares)**, with the lower end better reflecting your stated loss profile. The full 20,000 EGP of free cash is not a sensible ceiling for this particular holding given where concentration already sits.\n\n## Bottom line\n\nThe investor-side constraints are not prohibitive, but they are already partly consumed: a 5-year horizon and a separate emergency fund support holding and deploying cash, while low loss tolerance and ~59% single-stock concentration are what cap the incremental commitment. The \"balance sheet getting stronger\" condition remains **unverified within my remit** and must be confirmed separately before it can serve as the gate you described."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 186.413,
+      "input_tokens": 1492,
+      "output_tokens": 8397,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 125.447,
+      "input_tokens": 1488,
+      "output_tokens": 3287,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 63.502,
+      "input_tokens": 4962,
+      "output_tokens": 1444,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 375.366
+}

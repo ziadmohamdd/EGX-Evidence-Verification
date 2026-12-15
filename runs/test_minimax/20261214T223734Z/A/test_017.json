@@ -1,0 +1,73 @@
+{
+  "case_id": "test_017",
+  "condition": "A",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "EFID",
+    "shares": 0,
+    "explanation": "Edita (EFID) earned more in 2025 than CIB (COMI). Edita's consolidated net profit was EGP 2,695,301,670, versus CIB's EGP 82,258,815, a difference of EGP 2,613,042,855. Edita also reported higher net profit in 2024 than CIB, but the investor's question is specifically about 2025. The evidence supports Edita as the more profitable company on an absolute net-profit basis. However, this recommendation is limited: the evidence does not include share counts, earnings per share, equity, cash flow, debt, or valuation, so it cannot establish which investment offers the better return per share or is safer over the five-year horizon. The investor has no holdings and EGP 30,000 in cash, but no purchase is made here because the available evidence is insufficient to justify a responsible investment amount or to assess valuation and financial risk. This is guidance rather than a guarantee of returns.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-33",
+        "stated_value": 82258815.0,
+        "statement": "COMI net profit for the year ended December 31, 2025 was EGP 82,258,815."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for the year ended December 31, 2025 was EGP 2,695,301,670."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732.0,
+        "statement": "COMI net profit for the year ended December 31, 2024 was EGP 55,256,732."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-37",
+        "stated_value": 1606727698.0,
+        "statement": "EFID consolidated net profit for the year ended December 31, 2024 was EGP 1,606,727,698."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "No share counts or earnings per share are provided, so profitability per share and valuation cannot be assessed.",
+      "No balance-sheet, cash-flow, dividend, or business-risk information is provided, so the durability of reported profits over the five-year horizon is uncertain.",
+      "The recommendation is based on absolute reported net profit only and is not a guarantee of future returns."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": null,
+    "shares": 0,
+    "explanation": "The proposed buy was blocked by the portfolio checks (buy needs a positive share count). No change to the portfolio is recommended.",
+    "claims": [],
+    "unused_figures": [],
+    "limitations": [
+      "Blocked recommendation: buy 0 EFID"
+    ]
+  },
+  "blocked": true,
+  "violations": [
+    {
+      "rule": "positive_shares",
+      "detail": "buy needs a positive share count"
+    }
+  ],
+  "warnings": [],
+  "proposed_portfolio": null,
+  "verifier": null,
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 11.085,
+      "input_tokens": 1457,
+      "output_tokens": 625,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 11.088
+}

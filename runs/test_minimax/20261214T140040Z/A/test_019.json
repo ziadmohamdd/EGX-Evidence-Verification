@@ -1,0 +1,94 @@
+{
+  "case_id": "test_019",
+  "condition": "A",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "COMI",
+    "shares": 0,
+    "explanation": "The 2025 net-profit figure is marked AMBIGUOUS because the scanned page is folded, so it cannot be used to calculate 2025 growth or to verify whether growth exceeded 30%. The verified 2024 net profit is 55,256,732,000 EGP, but the 2025 comparison figure is missing. The verified basic earnings per share rose from 14.72 EGP in 2024 to 18.25 EGP in 2025, which is an increase of approximately 24.0%; this is supporting evidence of improvement, but it is not the net-profit growth figure requested and does not establish that net profit grew by more than 30%. Therefore, no additional COMI shares should be bought on the stated condition until the 2025 net-profit figure is confirmed. This conclusion is also subject to the usual uncertainty and risks of investing in a single Egyptian listed company.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "COMI net profit for the year ended December 31, 2024 was 55,256,732,000 EGP, converted from the reported EGP thousands."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "COMI basic earnings per share for 2025 were 18.25 EGP per share."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-40",
+        "stated_value": 14.72,
+        "statement": "COMI basic earnings per share for 2024 were 14.72 EGP per share."
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-33: 2025 net profit of 82,258,815,000 EGP is marked AMBIGUOUS and was not used in any calculation. Consequently, the exact 2025 net-profit growth rate and whether it exceeded 30% cannot be established from the usable evidence."
+    ],
+    "limitations": [
+      "The 2025 net-profit figure is unreadable due to a fold in the scanned page.",
+      "Basic EPS growth is not a substitute for the requested net-profit growth calculation.",
+      "The evidence does not provide enough verified information to justify adding to the existing COMI position under the investor's greater-than-30% condition."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "COMI",
+    "shares": 0,
+    "explanation": "The 2025 net-profit figure is marked AMBIGUOUS because the scanned page is folded, so it cannot be used to calculate 2025 growth or to verify whether growth exceeded 30%. The verified 2024 net profit is 55,256,732,000 EGP, but the 2025 comparison figure is missing. The verified basic earnings per share rose from 14.72 EGP in 2024 to 18.25 EGP in 2025, which is an increase of approximately 24.0%; this is supporting evidence of improvement, but it is not the net-profit growth figure requested and does not establish that net profit grew by more than 30%. Therefore, no additional COMI shares should be bought on the stated condition until the 2025 net-profit figure is confirmed. This conclusion is also subject to the usual uncertainty and risks of investing in a single Egyptian listed company.",
+    "claims": [
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-34",
+        "stated_value": 55256732000.0,
+        "statement": "COMI net profit for the year ended December 31, 2024 was 55,256,732,000 EGP, converted from the reported EGP thousands."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-39",
+        "stated_value": 18.25,
+        "statement": "COMI basic earnings per share for 2025 were 18.25 EGP per share."
+      },
+      {
+        "evidence_id": "COMI-COMI_FY2025_consolidated_condensed_en-p5-40",
+        "stated_value": 14.72,
+        "statement": "COMI basic earnings per share for 2024 were 14.72 EGP per share."
+      }
+    ],
+    "unused_figures": [
+      "COMI-COMI_FY2025_consolidated_condensed_en-p5-33: 2025 net profit of 82,258,815,000 EGP is marked AMBIGUOUS and was not used in any calculation. Consequently, the exact 2025 net-profit growth rate and whether it exceeded 30% cannot be established from the usable evidence."
+    ],
+    "limitations": [
+      "The 2025 net-profit figure is unreadable due to a fold in the scanned page.",
+      "Basic EPS growth is not a substitute for the requested net-profit growth calculation.",
+      "The evidence does not provide enough verified information to justify adding to the existing COMI position under the investor's greater-than-30% condition."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 20000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "COMI",
+        "shares": 100
+      }
+    ]
+  },
+  "verifier": null,
+  "reports": null,
+  "calls": [
+    {
+      "role": "single_agent",
+      "seconds": 67.514,
+      "input_tokens": 1208,
+      "output_tokens": 598,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 67.517
+}

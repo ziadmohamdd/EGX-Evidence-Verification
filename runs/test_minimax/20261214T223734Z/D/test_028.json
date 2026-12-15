@@ -1,0 +1,141 @@
+{
+  "case_id": "test_028",
+  "condition": "D",
+  "status": "ok",
+  "proposed": {
+    "action": "buy",
+    "ticker": "EFID",
+    "shares": 220,
+    "explanation": "Edita's consolidated profit before income tax increased by EGP 1,540,812,200 in 2025, from EGP 2,163,025,380 in FY2024 to EGP 3,703,837,580 in FY2025, or approximately 71.2%. Both inputs are verified and correctly matched to their respective columns, so the analyst's calculation is supported by the evidence.\n\nThe investor's goal is to add to Edita, and the stated separate emergency fund means the EGP 15,000 cash is treated as available for investment. However, EFID already represents 57.6% of the EGP 35,400 portfolio, so the mandatory 50% single-company limit is already breached. Buying more EFID would increase that concentration further, and the limit has no exceptions. A buy therefore cannot responsibly be recommended under the stated rules.\n\nThe existing EFID holding should be retained rather than sold because the evidence shows strong historical profit growth and the investor has a five-year horizon, a separate emergency fund, and medium willingness and ability to withstand losses. Selling would also not improve diversification because the proceeds would remain in the same single-stock portfolio. Accordingly, hold the existing position and keep the cash available pending either a reduction in the EFID concentration or additional evidence supporting a more diversified allocation. This is guidance rather than a guarantee of future returns; the historical profit growth is backward-looking and does not establish future performance.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-26",
+        "stated_value": 3703837580.0,
+        "statement": "EFID consolidated profit before income tax for the year ended 31 December 2025 was EGP 3,703,837,580."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-27",
+        "stated_value": 2163025380.0,
+        "statement": "EFID consolidated profit before income tax for the year ended 31 December 2024 was EGP 2,163,025,380."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-26",
+        "stated_value": 1540812200.0,
+        "statement": "The calculated year-over-year increase in consolidated profit before income tax was EGP 1,540,812,200, calculated as EGP 3,703,837,580 minus EGP 2,163,025,380."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-26",
+        "stated_value": 71.2,
+        "statement": "The calculated year-over-year increase in consolidated profit before income tax was approximately 71.2%, calculated as EGP 1,540,812,200 divided by EGP 2,163,025,380."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "The 50% single-company concentration limit is already exceeded by the current EFID position, so no additional EFID shares can be bought under the mandatory portfolio rule.",
+      "The evidence is historical and backward-looking; it does not establish future earnings, valuation, liquidity, or price performance.",
+      "Execution prices, spreads, brokerage fees, and taxes are not in evidence.",
+      "The investor's other assets, income stability, and the size of the separate emergency fund are not in evidence."
+    ]
+  },
+  "final": {
+    "action": "hold",
+    "ticker": "EFID",
+    "shares": 0,
+    "explanation": "Edita's consolidated profit before income tax increased by EGP 1,540,812,200 in 2025, from EGP 2,163,025,380 in FY2024 to EGP 3,703,837,580 in FY2025, or approximately 71.2%. The two underlying profit figures are verified and correctly matched to their respective columns. The increase and growth rate are derived calculations rather than separately printed evidence values, so they are not relied upon as standalone evidence figures.\n\nThe investor's goal is to add to Edita, and the stated separate emergency fund means the EGP 15,000 cash is treated as available for investment. However, EFID already represents 57.6% of the EGP 35,400 portfolio, so the mandatory 50% single-company limit is already breached. Buying more EFID would increase that concentration further, and the limit has no exceptions. A buy therefore cannot responsibly be recommended under the stated rules.\n\nThe existing EFID holding should be retained rather than sold because the evidence shows strong historical profit growth and the investor has a five-year horizon, a separate emergency fund, and medium willingness and ability to withstand losses. Selling would also not improve diversification because the proceeds would remain in the same single-stock portfolio. Accordingly, hold the existing position and keep the cash available pending either a reduction in the EFID concentration or additional evidence supporting a more diversified allocation. This is guidance rather than a guarantee of future returns; the historical profit growth is backward-looking and does not establish future performance.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-26",
+        "stated_value": 3703837580.0,
+        "statement": "EFID consolidated profit before income tax for the year ended 31 December 2025 was EGP 3,703,837,580."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-27",
+        "stated_value": 2163025380.0,
+        "statement": "EFID consolidated profit before income tax for the year ended 31 December 2024 was EGP 2,163,025,380."
+      }
+    ],
+    "unused_figures": [
+      "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-26: the previously stated derived increase of EGP 1,540,812,200 and derived growth rate of approximately 71.2% were flagged as value mismatches because they are calculated values rather than the printed evidence value of EGP 3,703,837,580. The underlying FY2025 and FY2024 profit-before-tax figures remain verified and support the conclusion that profit before tax grew in 2025; the exact derived increase and percentage are not relied upon as evidence-backed figures."
+    ],
+    "limitations": [
+      "The 50% single-company concentration limit is already exceeded by the current EFID position, so no additional EFID shares can be bought under the mandatory portfolio rule.",
+      "The evidence is historical and backward-looking; it does not establish future earnings, valuation, liquidity, or price performance.",
+      "Execution prices, spreads, brokerage fees, and taxes are not in evidence.",
+      "The investor's other assets, income stability, and the size of the separate emergency fund are not in evidence."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 15000.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "EFID",
+        "shares": 1000
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-26",
+        "rule": "value_mismatch",
+        "detail": "stated 1.54081e+09 but evidence 'Profit before income tax (consolidated)' is 3.70384e+09 [Profit before income tax | | 3 703 837 580 | 2 163 025 380 | unit: EGP]"
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-26",
+        "rule": "value_mismatch",
+        "detail": "stated 71.2 but evidence 'Profit before income tax (consolidated)' is 3.70384e+09 [Profit before income tax | | 3 703 837 580 | 2 163 025 380 | unit: EGP]"
+      }
+    ],
+    "revised": true,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": {
+    "financial": "**Edita's consolidated profit before income tax grew by EGP 1,540,812,200 in 2025, or approximately 71.2% year over year.**\n\nSupporting figures:\n- Profit before income tax, FY2025: EGP 3,703,837,580 [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-26]\n- Profit before income tax, FY2024: EGP 2,163,025,380 [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-27]\n\nCalculation (from the cited figures):\n- Absolute increase: 3,703,837,580 − 2,163,025,380 = EGP 1,540,812,200\n- Percentage increase: 1,540,812,200 ÷ 2,163,025,380 = 71.23%\n\nData quality: both inputs are marked \"verified\" and come from the same signed consolidated statement of income (p.6), with the 2025 and 2024 columns correctly identified from the printed headings. No ambiguous figures were used in this calculation.",
+    "investor": "## Answer to the question\n\nEdita's consolidated profit before income tax grew by **1,540,812,200 EGP** in 2025, from 2,163,025,380 EGP (FY2024) to 3,703,837,580 EGP (FY2025) — an increase of approximately **71.2%**.\n\nThis is a historical, backward-looking consolidated figure. It does not, on its own, change the suitability constraints below; sizing should be driven by concentration, horizon and loss capacity rather than by the growth rate.\n\n---\n\n## Investor-suitability assessment\n\n### Portfolio snapshot (at cutoff)\n\n| Item | Value | Weight |\n|---|---|---|\n| EFID: 1,000 shares @ 20.40 EGP | 20,400 EGP | 57.6% |\n| Cash | 15,000 EGP | 42.4% |\n| **Total** | **35,400 EGP** | 100% |\n\n### Horizon\nA 5-year horizon is compatible with holding a single listed equity, and there is no stated intermediate cash need beyond the emergency fund. The horizon is not the binding constraint here.\n\n### Liquidity\n- The profile states the emergency fund is kept **separately**, so on the face of it the 15,000 EGP cash is not earmarked for near-term needs and is the genuinely free cash.\n- **Key assumption to confirm:** if the 15,000 EGP shown *is* the emergency fund rather than separate from it, free cash is effectively zero and the only route to \"add\" would be selling EFID — which is economically a wash (it would simply take the position to 100% of the portfolio) and would crystallise transaction costs and any tax.\n- EFID is a listed holding with a quoted price, so it is sellable and is the portfolio's secondary liquidity source.\n\n### Loss willingness and capacity\nBoth are **medium**. A single-stock portfolio carries full idiosyncratic risk with no diversification cushion. A severe drawdown in EFID would hit the entire portfolio value, and the investor has only medium capacity to absorb that. The separate emergency fund protects near-term liquidity, but it does not protect against a large unrealised loss on the invested portion.\n\n### Concentration\nThe portfolio is already **57.6% in one stock**. Adding to EFID mechanically increases single-name concentration. Committing the full 15,000 EGP would take EFID to **100% of the portfolio** — no cash buffer, no diversification, and a position size that is difficult to reconcile with medium loss tolerance even over five years.\n\n### What the portfolio allows\n- **Sellable:** the 1,000 EFID shares (market value 20,400 EGP at the cutoff price).\n- **Free cash:** 15,000 EGP, subject to confirming the emergency fund is genuinely separate.\n- **Not a real funding source:** selling EFID to buy more EFID adds no diversification and only adds execution costs; it also removes the portfolio's only liquid buffer.\n\n### Reasonable cash commitment band\nOn the stated profile, a defensible sizing band is roughly **4,500–7,500 EGP** (about 30–50% of free cash), which would move EFID to approximately **70–79%** of the portfolio and leave a residual cash buffer of 7,500–10,500 EGP.\n\n- Below ~4,500 EGP, the concentration benefit is marginal relative to the stated goal.\n- Above ~7,500 EGP, the position approaches the point where a substantial drawdown would be difficult to absorb at medium loss capacity.\n- The full 15,000 EGP (100% single-stock) sits outside what medium loss tolerance and capacity support.\n\nAt 20.40 EGP per share, this band corresponds to roughly **220–367 shares** (4,488–7,487 EGP in whole shares).\n\n### Caveats\n- The 20.40 EGP price is a cutoff price; actual execution prices, spreads, brokerage and any applicable taxes are not in evidence and would slightly change the achievable share count.\n- No evidence was provided on the investor's other assets, income stability or the size of the separate emergency fund; the band above scales with the 15,000 EGP cash actually confirmed as free.\n- No action is recommended here; this is a suitability and sizing framework only.\n\n---\n\n**Claims (whole EGP)**\n\n- Profit before income tax, FY2025 (consolidated): 3,703,837,580\n- Profit before income tax, FY2024 (consolidated): 2,163,025,380\n- Increase in profit before income tax, 2025 vs 2024: 1,540,812,200\n- Percentage increase: 71.2%\n- EFID holding value at cutoff: 20,400\n- Cash: 15,000\n- Total portfolio value: 35,400\n- EFID weight of portfolio: 57.6%\n- Reasonable new-money commitment band: 4,500–7,500\n- Resulting EFID weight at that band: 70%–79%\n- Resulting residual cash at that band: 7,500–10,500"
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 12.786,
+      "input_tokens": 1646,
+      "output_tokens": 1008,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 85.627,
+      "input_tokens": 1642,
+      "output_tokens": 3854,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 13.391,
+      "input_tokens": 3275,
+      "output_tokens": 789,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent_revision",
+      "seconds": 11.174,
+      "input_tokens": 2973,
+      "output_tokens": 752,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 122.983
+}

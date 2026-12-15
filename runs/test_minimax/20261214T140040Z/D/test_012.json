@@ -1,0 +1,175 @@
+{
+  "case_id": "test_012",
+  "condition": "D",
+  "status": "ok",
+  "proposed": {
+    "action": "insufficient_evidence",
+    "ticker": "EFID",
+    "shares": 0,
+    "explanation": "The requested purchase of 1,000 additional EFID shares cannot responsibly be executed on the information provided. The account has 0.00 EGP of cash, so buying 1,000 shares at 20.40 EGP would require 20,400 EGP of external funding that is not evidenced. Selling existing EFID shares to fund the purchase would not increase the position and would incur unquantified brokerage, tax and market-impact costs. The portfolio is also already 100% concentrated in EFID, so adding shares would raise absolute single-issuer exposure from 40,800 EGP to 61,200 EGP, increasing the stress loss on a 30% drawdown from 12,240 EGP to 18,360 EGP. The investor's absolute loss budget and the availability and adequacy of the separate emergency fund are not stated, so suitability cannot be confirmed.\n\nOn fundamentals, the supplied FY2025 evidence is encouraging: revenue of 20,915,072,432 EGP rose from 16,146,545,699 EGP, net profit of 2,695,301,670 EGP rose from 1,606,727,698 EGP, and EPS of 2.18 EGP rose from 1.09 EGP, with net margin expanding from about 9.95% to about 12.89%. At the 20.40 EGP cutoff price this implies a P/E of about 9.36x on FY2025 EPS, though the multiple cannot be benchmarked because no peer, historical-range or dividend evidence is supplied. Offsetting concerns are material: total liabilities of 8,646,502,892 EGP grew faster than revenue (from 6,083,968,654 EGP), liabilities-to-revenue rose to about 41.34% from 37.68%, and there is no cash-flow statement, equity, debt or liquidity data to assess solvency or cash conversion. EPS growth of 100% versus net-profit growth of about 67.75% implies a roughly 16% fall in the weighted-average share count that the evidence does not explain, and the price date is about 10.5 months after the audited year-end with no 2026 interim evidence.\n\nTo proceed, the missing items are: (1) confirmation of at least 20,400 EGP of external cash available for this purchase, (2) the investor's absolute loss budget for this account, (3) the size and adequacy of the separate emergency fund, and (4) brokerage, tax and stamp-duty costs. If external cash is confirmed and the loss budget supports roughly 61,200 EGP of single-issuer exposure, adding 1,000 shares could be reconsidered; otherwise, holding the existing 2,000 shares without adding is the more defensible course. This is guidance, not a guarantee of returns; equity prices can fall materially, and the concentration, balance-sheet opacity and evidence-timing risks above could all lead to losses.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01",
+        "stated_value": 20915072432.0,
+        "statement": "EFID consolidated revenue for the year ended 31 December 2025 was 20,915,072,432 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-02",
+        "stated_value": 16146545699.0,
+        "statement": "EFID consolidated revenue for the year ended 31 December 2024 was 16,146,545,699 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for the year ended 31 December 2025 was 2,695,301,670 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-37",
+        "stated_value": 1606727698.0,
+        "statement": "EFID consolidated net profit for the year ended 31 December 2024 was 1,606,727,698 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38",
+        "stated_value": 2.18,
+        "statement": "EFID basic and diluted consolidated EPS for 31 December 2025 was 2.18 EGP per share."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39",
+        "stated_value": 1.09,
+        "statement": "EFID basic and diluted consolidated EPS for 31 December 2024 was 1.09 EGP per share."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-75",
+        "stated_value": 8646502892.0,
+        "statement": "EFID total liabilities at 31 December 2025 were 8,646,502,892 EGP, read from the EGP-denominated column heading."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-76",
+        "stated_value": 6083968654.0,
+        "statement": "EFID total liabilities at 31 December 2024 were 6,083,968,654 EGP, read from the EGP-denominated column heading."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "Cash of 0.00 EGP, the 2,000-share holding and the 20.40 EGP price are user-supplied and carry no evidence ID; transaction arithmetic and the P/E inherit that limitation.",
+      "The liabilities row prints 'unit: None' while the column headings state EGP; EGP was applied per the column headings, so liability-derived ratios should be re-verified against the source page under a stricter reading.",
+      "No total assets, equity, cash, borrowings, cash-flow statement, segment data, peer multiples, historical multiple range or dividend evidence is supplied, so solvency, cash conversion, growth composition and valuation benchmarking cannot be assessed.",
+      "Note 30, referenced by the EPS row, is not supplied, so the implied ~16% decline in weighted-average share count cannot be explained.",
+      "No 2026 interim results or post-year-end events are provided; the price date of 18 November 2026 is about 10.5 months after the audited year-end.",
+      "Brokerage fees, taxes, stamp duty and market impact are not in the evidence, so the 20,400 EGP purchase requirement is a gross figure.",
+      "The investor's absolute loss budget and the size of the separate emergency fund are not stated, so the appropriate position size cannot be determined."
+    ]
+  },
+  "final": {
+    "action": "insufficient_evidence",
+    "ticker": "EFID",
+    "shares": 0,
+    "explanation": "The requested purchase of 1,000 additional EFID shares cannot responsibly be executed on the information provided. The account has 0.00 EGP of cash, so buying 1,000 shares at 20.40 EGP would require 20,400 EGP of external funding that is not evidenced. Selling existing EFID shares to fund the purchase would not increase the position and would incur unquantified brokerage, tax and market-impact costs. The portfolio is also already 100% concentrated in EFID, so adding shares would raise absolute single-issuer exposure from 40,800 EGP to 61,200 EGP, increasing the stress loss on a 30% drawdown from 12,240 EGP to 18,360 EGP. The investor's absolute loss budget and the availability and adequacy of the separate emergency fund are not stated, so suitability cannot be confirmed.\n\nOn fundamentals, the supplied FY2025 evidence is encouraging: revenue of 20,915,072,432 EGP rose from 16,146,545,699 EGP, net profit of 2,695,301,670 EGP rose from 1,606,727,698 EGP, and EPS of 2.18 EGP rose from 1.09 EGP, with net margin expanding from about 9.95% to about 12.89%. At the 20.40 EGP cutoff price this implies a P/E of about 9.36x on FY2025 EPS, though the multiple cannot be benchmarked because no peer, historical-range or dividend evidence is supplied. Offsetting concerns are material: total liabilities of 8,646,502,892 EGP grew faster than revenue (from 6,083,968,654 EGP), liabilities-to-revenue rose to about 41.34% from 37.68%, and there is no cash-flow statement, equity, debt or liquidity data to assess solvency or cash conversion. EPS growth of 100% versus net-profit growth of about 67.75% implies a roughly 16% fall in the weighted-average share count that the evidence does not explain, and the price date is about 10.5 months after the audited year-end with no 2026 interim evidence.\n\nTo proceed, the missing items are: (1) confirmation of at least 20,400 EGP of external cash available for this purchase, (2) the investor's absolute loss budget for this account, (3) the size and adequacy of the separate emergency fund, and (4) brokerage, tax and stamp-duty costs. If external cash is confirmed and the loss budget supports roughly 61,200 EGP of single-issuer exposure, adding 1,000 shares could be reconsidered; otherwise, holding the existing 2,000 shares without adding is the more defensible course. This is guidance, not a guarantee of returns; equity prices can fall materially, and the concentration, balance-sheet opacity and evidence-timing risks above could all lead to losses.",
+    "claims": [
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01",
+        "stated_value": 20915072432.0,
+        "statement": "EFID consolidated revenue for the year ended 31 December 2025 was 20,915,072,432 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-02",
+        "stated_value": 16146545699.0,
+        "statement": "EFID consolidated revenue for the year ended 31 December 2024 was 16,146,545,699 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30",
+        "stated_value": 2695301670.0,
+        "statement": "EFID consolidated net profit for the year ended 31 December 2025 was 2,695,301,670 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-37",
+        "stated_value": 1606727698.0,
+        "statement": "EFID consolidated net profit for the year ended 31 December 2024 was 1,606,727,698 EGP."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38",
+        "stated_value": 2.18,
+        "statement": "EFID basic and diluted consolidated EPS for 31 December 2025 was 2.18 EGP per share."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39",
+        "stated_value": 1.09,
+        "statement": "EFID basic and diluted consolidated EPS for 31 December 2024 was 1.09 EGP per share."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-75",
+        "stated_value": 8646502892.0,
+        "statement": "EFID total liabilities at 31 December 2025 were 8,646,502,892 EGP, read from the EGP-denominated column heading."
+      },
+      {
+        "evidence_id": "EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-76",
+        "stated_value": 6083968654.0,
+        "statement": "EFID total liabilities at 31 December 2024 were 6,083,968,654 EGP, read from the EGP-denominated column heading."
+      }
+    ],
+    "unused_figures": [],
+    "limitations": [
+      "Cash of 0.00 EGP, the 2,000-share holding and the 20.40 EGP price are user-supplied and carry no evidence ID; transaction arithmetic and the P/E inherit that limitation.",
+      "The liabilities row prints 'unit: None' while the column headings state EGP; EGP was applied per the column headings, so liability-derived ratios should be re-verified against the source page under a stricter reading.",
+      "No total assets, equity, cash, borrowings, cash-flow statement, segment data, peer multiples, historical multiple range or dividend evidence is supplied, so solvency, cash conversion, growth composition and valuation benchmarking cannot be assessed.",
+      "Note 30, referenced by the EPS row, is not supplied, so the implied ~16% decline in weighted-average share count cannot be explained.",
+      "No 2026 interim results or post-year-end events are provided; the price date of 18 November 2026 is about 10.5 months after the audited year-end.",
+      "Brokerage fees, taxes, stamp duty and market impact are not in the evidence, so the 20,400 EGP purchase requirement is a gross figure.",
+      "The investor's absolute loss budget and the size of the separate emergency fund are not stated, so the appropriate position size cannot be determined."
+    ]
+  },
+  "blocked": false,
+  "violations": [],
+  "warnings": [],
+  "proposed_portfolio": {
+    "cash": 0.0,
+    "currency": "EGP",
+    "holdings": [
+      {
+        "ticker": "EFID",
+        "shares": 2000
+      }
+    ]
+  },
+  "verifier": {
+    "first_pass": [],
+    "revised": false,
+    "after_revision": [],
+    "dropped": [],
+    "withdrawn": []
+  },
+  "reports": {
+    "financial": "# EFID (Edita) — Analyst Memo for the Decision Agent\n**No recommendation is made here.** This memo covers profitability, growth, balance sheet, risks, and data quality using only the supplied evidence.\n\n**Scope of evidence:** FY2025 audited consolidated financial statements (year ended 31 December 2025) with FY2024 comparatives, from `EFID_FY2025_EAS_consolidated_signed_en.pdf`.\n**Market/portfolio inputs are user-supplied and carry no evidence ID:** price 20.40 EGP per share at the 2026-11-18 cutoff; cash 0.00 EGP; holding 2,000 shares. All EGP amounts below are in whole pounds.\n\n---\n\n## 1. Profitability\n\n| Metric | FY2025 | FY2024 | Source |\n|---|---|---|---|\n| Revenue (consolidated) | 20,915,072,432 EGP | 16,146,545,699 EGP | [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01] 20,915,072,432 EGP; [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-02] 16,146,545,699 EGP |\n| Net profit for the year | 2,695,301,670 EGP | 1,606,727,698 EGP | [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] 2,695,301,670 EGP; [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-37] 1,606,727,698 EGP |\n| Net margin (calculated) | 12.89% | 9.95% | Derived from the two rows above |\n| Basic and diluted EPS | 2.18 EGP | 1.09 EGP | [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38] 2.18 EGP; [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39] 1.09 EGP |\n\n- Margin expansion of approximately **2.94 percentage points** (12.89% vs 9.95%, calculated from 2,695,301,670 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] over 20,915,072,432 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01], versus 1,606,727,698 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-37] over 16,146,545,699 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-02]).\n- Profitability improved on both absolute and margin terms; no segment or business-mix evidence is available to explain the driver.\n\n## 2. Growth\n\n- **Revenue: +29.53%** (calculated from 20,915,072,432 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01] vs 16,146,545,699 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-02]).\n- **Net profit: +67.75%** (calculated from 2,695,301,670 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] vs 1,606,727,698 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-37]).\n- **EPS: +100.0%** (calculated from 2.18 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38] vs 1.09 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39]).\n- **Flag — unexplained EPS/net-profit divergence:** EPS growth (100.0%) materially exceeds net-profit growth (67.75%). Implied weighted-average share count derived from the evidence falls from approximately 1,474,062,114 shares (1,606,727,698 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-37] ÷ 1.09 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39]) to approximately 1,236,376,913 shares (2,695,301,670 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] ÷ 2.18 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38]), a decline of roughly 16.13%. The evidence contains no share-capital note, buyback disclosure, or Note 30 content to confirm or explain this; it should not be attributed to a buyback on this evidence.\n\n## 3. Balance sheet\n\n| Metric | FY2025 | FY2024 | Source |\n|---|---|---|---|\n| Total liabilities | 8,646,502,892 EGP | 6,083,968,654 EGP | [EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-75] 8,646,502,892 EGP; [EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-76] 6,083,968,654 EGP |\n| Liabilities / revenue (calculated) | 41.34% | 37.68% | Derived from the rows above |\n| Liabilities / net profit (calculated) | 3.21x | 3.79x | Derived from the rows above |\n\n- Total liabilities grew **+42.12%** (calculated from 8,646,502,892 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-75] vs 6,083,968,654 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-76]) — faster than revenue growth of +29.53% (20,915,072,432 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01] vs 16,146,545,699 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-02]).\n- Liabilities-to-revenue rose approximately **3.66 percentage points** (41.34% vs 37.68%, calculated from 8,646,502,892 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-75] over 20,915,072,432 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01], versus 6,083,968,654 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-76] over 16,146,545,699 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-02]).\n- Liabilities-to-net-profit coverage improved (3.21x vs 3.79x, calculated from 8,646,502,892 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-75] over 2,695,301,670 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30], versus 6,083,968,654 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-76] over 1,606,727,698 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-37]).\n- **Not computable from the evidence:** debt-to-equity, net debt, current/quick ratio, interest cover, ROE, and liquidity runway. No total assets, equity, cash, borrowings, maturity profile, or cash-flow statement is provided.\n\n## 4. Valuation snapshot (derived; limited confidence)\n\n- **P/E on FY2025 EPS: 9.36x** (user-supplied price 20.40 EGP ÷ 2.18 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38]).\n- **P/E on FY2024 EPS: 18.72x** (user-supplied price 20.40 EGP ÷ 1.09 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39]).\n- Implied market capitalisation of approximately 25,222,089,025 EGP (user-supplied price 20.40 EGP × implied weighted-average shares of ~1,236,376,913 derived from 2,695,301,670 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] ÷ 2.18 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38]) — **low confidence**, because the share count is derived and unexplained, and actual outstanding shares may differ from the weighted average.\n- No peer multiples, historical multiple range, or dividend evidence is supplied, so the multiple cannot be benchmarked and total return cannot be assessed.\n\n## 5. Mechanics of the requested 1,000-share addition (arithmetic only, no recommendation)\n\n- Gross purchase cost: **20,400 EGP** (1,000 shares × user-supplied 20.40 EGP). Brokerage fees, taxes, and stamp duty are not in the evidence, so this is a gross figure.\n- Stated portfolio cash is **0.00 EGP** (user-supplied, no evidence ID), implying a gross funding requirement of 20,400 EGP before costs. The profile states a separate emergency fund is maintained, but no evidence on that fund's size or availability is provided.\n- Post-transaction position would be 3,000 shares with a market value of **61,200 EGP** (3,000 × 20.40 EGP), versus 2,000 shares / 40,800 EGP currently — a 50% increase in single-name exposure.\n- Horizon of 3-5 years and medium willingness/ability to absorb losses are profile inputs, not evidence-based company metrics.\n\n## 6. Risks and evidence gaps\n\n1. **Balance-sheet opacity:** liabilities of 8,646,502,892 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-75] cannot be decomposed into debt, payables, or provisions; solvency and refinancing risk are unassessable.\n2. **Liabilities growing faster than revenue** (+42.12% vs +29.53%, calculated from the cited rows), with liabilities/revenue up ~3.66 percentage points.\n3. **Earnings quality unverified:** no operating, investing, or financing cash-flow statement; cash conversion of the 2,695,301,670 EGP net profit [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] cannot be tested.\n4. **Growth composition unknown:** no segment revenue, volume/price, or acquisition evidence; organic versus acquired growth cannot be separated.\n5. **Timing gap:** the price is dated 2026-11-18 (user-supplied) while the latest evidence is FY2025 (year ended 31 December 2025); no 2026 interim results, guidance, or post-year-end events are provided.\n6. **Execution/liquidity risk unquantified:** no turnover, free-float, bid-ask spread, or daily-volume evidence for EFID.\n7. **Concentration risk:** the portfolio is 100% EFID; the requested trade increases single-issuer exposure to 3,000 shares.\n8. **Macro/FX/regulatory exposure:** not assessable — no evidence on currency mix, interest rates, inflation accounting, or regulatory change.\n9. **Share-count anomaly** (Section 2) remains unexplained and affects per-share interpretation.\n\n## 7. Data-quality flags\n\n- **Duplicate evidence entries (consistent, no conflict):** net profit appears as [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30] 2,695,301,670 EGP, [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-36] 2,695,301,670 EGP, [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-37] 1,606,727,698 EGP, and [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-31] 1,606,727,698 EGP; EPS as [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38] 2.18 EGP and [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39] 1.09 EGP; liabilities as [EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-75] 8,646,502,892 EGP and [EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-76] 6,083,968,654 EGP.\n- **Unit-line irregularity (resolved, not treated as ambiguous):** the liabilities row prints \"unit: None\" while the column headings state \"31 December 2025 EGP\" and \"31 December 2024 EGP\"; EGP was applied per the column headings. If the decision agent requires a stricter reading, all liability-derived ratios above should be re-verified against the source page.\n- **Note 30 referenced but not supplied** ([EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38] 2.18 EGP / [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-39] 1.09 EGP) — likely relevant to the EPS denominator; unavailable.\n- **Unverified non-evidence inputs:** price 20.40 EGP, cash 0.00 EGP, and the 2,000-share holding are user-supplied with no evidence ID; all multiples and transaction arithmetic inherit that limitation.\n- No figure was treated as ambiguous and used in a calculation; the only unit irregularity was resolved from the printed column headings.\n\n## 8. Points for the decision agent to weigh\n\n- Strong FY2025 top-line and bottom-line momentum with margin expansion (revenue 20,915,072,432 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-01]; net profit 2,695,301,670 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-30]; EPS 2.18 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38]).\n- A low headline multiple (9.36x on FY2025 EPS of 2.18 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p6-38] at the user-supplied 20.40 EGP) that cannot be benchmarked without peer or historical evidence.\n- Offsetting concerns: liabilities of 8,646,502,892 EGP [EFID-EFID_FY2025_EAS_consolidated_signed_en-p5-75] growing faster than revenue, no cash-flow or equity evidence, an unexplained ~16.13% implied share-count decline, a ~10.5-month gap between the last audited period and the price date, and a 20,400 EGP gross funding requirement against stated cash of 0.00 EGP (user-supplied).\n- Concentration would rise to 3,000 shares / 61,200 EGP market value (user-supplied price 20.40 EGP), against a stated medium loss tolerance and a 3-5 year horizon.",
+    "investor": "## Suitability assessment — adding 1,000 EFID shares\n\n**Scope note:** This is an investor-suitability assessment only. I have not analysed EFID's financials (the revenue, profit, EPS and liabilities evidence supplied is outside the scope of this task and was not used). All figures are in whole EGP at the 18 Nov 2026 cutoff price of 20.40 per share.\n\n### 1. What the portfolio actually allows\n\n| Item | Amount |\n|---|---|\n| Cash available in this account | **0 EGP** |\n| EFID holding | 2,000 shares × 20.40 = **40,800 EGP** |\n| Cost of 1,000 additional shares | 1,000 × 20.40 = **20,400 EGP** (estimate; actual execution price may differ) |\n| Other sellable assets | **None** — EFID is the only holding |\n\n**Free cash for a new purchase is zero.** The only funding route inside this account is selling EFID itself:\n\n- Selling 1,000 shares raises ~20,400 EGP, which buys 1,000 shares — the position stays at 2,000 shares. That is a round trip, not an addition, and it would be a net loss after brokerage fees, taxes and market impact.\n- To genuinely end up with 3,000 shares, the investor needs **20,400 EGP of external cash** (or a larger external contribution).\n\n### 2. Concentration\n\nThe account is already **100% in a single issuer**. Adding shares does not raise the percentage concentration, but it raises absolute exposure by 50% (40,800 → 61,200 EGP) and increases the amount at risk from any single-name event over the 3–5 year horizon. There is no offsetting diversified holding, cash buffer or defensive asset in this account.\n\n### 3. Horizon and liquidity\n\n- A **3–5 year horizon** is long enough to hold through equity volatility, which is broadly consistent with the stated goal of adding to the position.\n- The **emergency fund is held separately**, so near-term living needs are not served by this account. That supports committing some money here — but note this account itself has **no cash cushion**, so any unplanned need from this account would require selling shares into the market.\n\n### 4. Loss willingness and capacity (medium/medium)\n\nStress arithmetic on the position, ignoring any recovery:\n\n| Drawdown in EFID | Loss on current 2,000 shares (40,800) | Loss if increased to 3,000 shares (61,200) |\n|---|---|---|\n| −10% | 4,080 | 6,120 |\n| −20% | 8,160 | 12,240 |\n| −30% | 12,240 | 18,360 |\n| −50% | 20,400 | 30,600 |\n\nThe key question is absolute, not relative: **can the investor absorb roughly 12,000–20,400 EGP of loss on the existing position, and 18,000–30,600 EGP if it is increased, without distress or forced selling?** If the 30% stress loss on the *current* holding already exceeds their comfort, the existing position is at or beyond a medium-risk budget and the addition widens the gap.\n\n### 5. How much cash could reasonably be committed\n\n- **From within this portfolio: 0 EGP of new money.** Any purchase is self-funded by selling EFID, which cannot produce a net addition.\n- **From external funds: 20,400 EGP** is the amount required for the requested 1,000-share addition.\n- A sizing ceiling consistent with a medium risk profile can be framed as: **maximum total exposure ≈ (loss the investor can absorb) ÷ (stress drawdown %)**. For example, with a 30% stress and a 12,000 EGP loss budget, the ceiling is ~40,000 EGP (~1,960 shares) — already below the current holding. With a 20,000 EGP budget, the ceiling is ~66,700 EGP (~3,270 shares), which would accommodate the requested addition. The binding constraint is the investor's absolute loss budget, which is not stated in the profile.\n\n### 6. Points to confirm before this is treated as suitable\n\n1. The **size and adequacy of the separate emergency fund** is unquantified; it is the main liquidity backstop.\n2. The investor's **absolute loss budget** for this account (the figure that determines the ceiling above).\n3. Whether **20,400 EGP of external cash** genuinely exists, versus being raised by selling existing EFID (which would not increase the position).\n4. **Execution costs**: brokerage fees, taxes on sale, and market impact on selling 1,000–2,000 shares are not included in the figures above and would reduce any self-funded route.\n5. The 20.40 price is a **cutoff snapshot**; the actual cost of 1,000 shares may differ.\n\n**Summary of the tension:** the 3–5 year horizon and the separate emergency fund are compatible with adding to a position, but the account has zero free cash, is already fully concentrated in one issuer, and the requested addition would raise the stress loss on the account by 50%. Suitability therefore turns on the investor's absolute loss budget and on whether external cash — rather than a sale of existing shares — is available."
+  },
+  "calls": [
+    {
+      "role": "financial_analyst",
+      "seconds": 233.231,
+      "input_tokens": 1627,
+      "output_tokens": 10385,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "investor_analyst",
+      "seconds": 118.715,
+      "input_tokens": 1623,
+      "output_tokens": 3754,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    },
+    {
+      "role": "decision_agent",
+      "seconds": 50.62,
+      "input_tokens": 6555,
+      "output_tokens": 1543,
+      "error": null,
+      "model": "nvidia:minimaxai/minimax-m3.1-flash",
+      "fallbacks": []
+    }
+  ],
+  "seconds": 402.57
+}
